@@ -2,6 +2,10 @@
 
 SECANT는 서버 지표 하나의 시계열에서 값이 순간적으로 튀는 이상, 여러 시점에 걸친 이상, 평소 시간대 패턴을 벗어난 이상을 통계 기법과 딥러닝으로 비교한다.
 
+## 최종 보고서와 후속 실험
+
+[최종 보고서 PDF](reports/SECANT_최종보고서.pdf)와 [Word](reports/SECANT_최종보고서.docx)에 STL 잔차, 통계 두 점수, 전체 Hybrid를 같은 조건에서 비교한 결과가 있다. [후속 실험 재현 안내](followup/README.md)에서 Git에 포함된 점수로 오탐 상한 곡선, 구성요소별 결과, 입력 변경 실험의 요약과 그림을 다시 만들 수 있다. 원자료에서 점수를 다시 만드는 명령도 함께 제공한다.
+
 ## 요구 환경과 설치
 
 실험 환경은 Python 3.11.18, macOS 27.0(arm64), Apple M5, 메모리 24 GiB였다. 학습에는 CPU를 사용하며, MPS를 쓸 수 있는 Mac에서는 일부 학습을 Apple GPU에서 실행한다. **MPS**는 PyTorch가 Apple GPU를 쓰는 기능이다. 저장된 점수로 표와 그림을 만드는 데에는 GPU가 필요 없다.
@@ -115,7 +119,7 @@ SECANT_OPEN_EVAL=1 .venv/bin/python -I -B scripts/p3_final.py --dataset final
 | `results/scores/` | 합성 개발·평가와 실제 자료의 모델별 저장 점수. P3 실제 점수는 `real_nab_v3/`, `real_microsoft_v3/`에 있다. |
 | `results/stat_compare/pr_auc.json`, `event_recall_fpr.json`, `verify/comparison.json` | 통계·신경망 교차 비교, 경보 성능, 통계 점수 독립 검증 |
 | `results/stat_compare/breakdown/`, `periodicity/`, `figures/` | 세부 유형별 PR-AUC와 사건 재현율, 원천 성질 분해, 사례 그림 |
-| `reports/REPORT_ko.md`, `reports/figures/` | 최종 보고서 본문과 그림 |
+| `reports/REPORT_ko.md`, `reports/figures/` | 초기 보고서 본문과 그림 |
 
 ## 테스트
 

@@ -1,0 +1,361 @@
+type,policy,candidate,baseline,metric,sources,wins,difference,low,high
+Collective,test_normal_5pct,Hybrid,Learned pair,ap,9,6,0.07291298500125452,3.5094559165770056e-05,0.17408070633148293
+Collective,test_normal_5pct,Hybrid,Learned pair,fpr,9,7,0.0022466813184968313,0.0009637936926166344,0.003829954097950965
+Collective,test_normal_5pct,Hybrid,Learned pair,event_recall,9,6,0.05191002413224634,-0.023441388858055547,0.13930922986478528
+Collective,test_normal_5pct,Hybrid,Learned pair,first_sample_recall,9,3,-0.009905937683715461,-0.04664902998236331,0.015608465608465608
+Collective,test_normal_5pct,Hybrid,Learned pair,false_starts_per_day,9,4,-0.0046503552364335465,-0.13643010313215786,0.12909040238446992
+Collective,test_normal_5pct,Hybrid,Calendar,ap,9,6,0.06023454604186074,-0.010047903854592026,0.15130840112377072
+Collective,test_normal_5pct,Hybrid,Calendar,fpr,9,0,0.0,0.0,0.0
+Collective,test_normal_5pct,Hybrid,Calendar,event_recall,9,5,0.040126797071241484,-0.06363716530383204,0.1415262579498689
+Collective,test_normal_5pct,Hybrid,Calendar,first_sample_recall,9,2,-0.014492503381392269,-0.04605312383090161,0.011163219496552829
+Collective,test_normal_5pct,Hybrid,Calendar,false_starts_per_day,9,3,-0.020549705280646802,-0.0939833474781895,0.06657444676903801
+Collective,test_normal_5pct,Hybrid,STL,ap,9,9,0.11553967215627509,0.04749887112021444,0.20362474649026616
+Collective,test_normal_5pct,Hybrid,STL,fpr,9,0,0.0,0.0,0.0
+Collective,test_normal_5pct,Hybrid,STL,event_recall,9,8,0.16346436485325375,0.01042938542938543,0.32311310089087864
+Collective,test_normal_5pct,Hybrid,STL,first_sample_recall,9,6,0.019954839399283844,-0.03622601678157234,0.06125845091122868
+Collective,test_normal_5pct,Hybrid,STL,false_starts_per_day,9,4,0.10104725395020325,-0.024107545965469393,0.29468212961167195
+Collective,test_normal_5pct,Hybrid,Stats,ap,9,5,0.01614956297470935,-0.023104495581576148,0.0532760090776605
+Collective,test_normal_5pct,Hybrid,Stats,fpr,9,0,0.0,0.0,0.0
+Collective,test_normal_5pct,Hybrid,Stats,event_recall,9,7,0.0883444230666453,0.0019067660734327452,0.1784470532039976
+Collective,test_normal_5pct,Hybrid,Stats,first_sample_recall,9,2,-0.008435288990844546,-0.0442992192992193,0.022210464432686646
+Collective,test_normal_5pct,Hybrid,Stats,false_starts_per_day,9,3,0.33324867395133917,-0.09344288724999213,0.9300655654266845
+Collective,test_normal_5pct,Hybrid,Statistical trio,ap,9,7,0.028084565688113572,-0.0029643936249584093,0.055468124223367096
+Collective,test_normal_5pct,Hybrid,Statistical trio,fpr,9,0,0.0,0.0,0.0
+Collective,test_normal_5pct,Hybrid,Statistical trio,event_recall,9,6,0.08553427025649246,0.004454281572337147,0.1624459735223624
+Collective,test_normal_5pct,Hybrid,Statistical trio,first_sample_recall,9,6,0.030987787932232374,-0.0020555254930254953,0.07197971781305115
+Collective,test_normal_5pct,Hybrid,Statistical trio,false_starts_per_day,9,3,0.14870467289117298,-0.11861317770915164,0.49171395331673945
+Collective,test_normal_5pct,Hybrid,Random pair + stats,ap,9,9,0.0435159944859488,0.014977042801703791,0.08351493227382294
+Collective,test_normal_5pct,Hybrid,Random pair + stats,fpr,9,0,0.0,0.0,0.0
+Collective,test_normal_5pct,Hybrid,Random pair + stats,event_recall,9,7,0.10474854363743252,0.01106835551279998,0.20344062316284536
+Collective,test_normal_5pct,Hybrid,Random pair + stats,first_sample_recall,9,3,-0.0029461279461279566,-0.04568435679546792,0.039212228101116985
+Collective,test_normal_5pct,Hybrid,Random pair + stats,false_starts_per_day,9,2,-0.06560840378438224,-0.1256700590186636,-0.0077715145766329066
+Collective,test_normal_5pct,Forecast + stats,Random forecast + stats,ap,9,7,0.030453106682623528,0.009611690373332074,0.06035069873386239
+Collective,test_normal_5pct,Forecast + stats,Random forecast + stats,fpr,9,1,0.00012860082304526807,0.0,0.0003858024691358042
+Collective,test_normal_5pct,Forecast + stats,Random forecast + stats,event_recall,9,7,0.10350128266794933,0.02931597723264393,0.1870811287477954
+Collective,test_normal_5pct,Forecast + stats,Random forecast + stats,first_sample_recall,9,2,-0.012692400192400187,-0.0431550959328737,0.007789535567313351
+Collective,test_normal_5pct,Forecast + stats,Random forecast + stats,false_starts_per_day,9,2,-0.0025854207647003358,-0.15174760887687194,0.18132522559447545
+Collective,test_normal_5pct,Calendar + stats,Random calendar + stats,ap,9,8,0.03577087627942085,0.008911021364561926,0.07305178598631833
+Collective,test_normal_5pct,Calendar + stats,Random calendar + stats,fpr,9,0,0.0,0.0,0.0
+Collective,test_normal_5pct,Calendar + stats,Random calendar + stats,event_recall,9,7,0.09206683234461016,0.03234547859547865,0.17455320399764845
+Collective,test_normal_5pct,Calendar + stats,Random calendar + stats,first_sample_recall,9,2,-0.007163207163207163,-0.02527020304798082,0.010376249265138155
+Collective,test_normal_5pct,Calendar + stats,Random calendar + stats,false_starts_per_day,9,4,0.08053221978106882,-0.041869705287981306,0.27958509634505585
+Collective,test_normal_5pct,Hybrid,Forecast + stats,ap,9,5,-0.004324890600342999,-0.02524615502415274,0.013316414609156137
+Collective,test_normal_5pct,Hybrid,Forecast + stats,fpr,9,0,0.0,0.0,0.0
+Collective,test_normal_5pct,Hybrid,Forecast + stats,event_recall,9,5,-0.007585778419111745,-0.04299877077654854,0.01738295654962322
+Collective,test_normal_5pct,Hybrid,Forecast + stats,first_sample_recall,9,5,0.010765726043503818,-0.008461015579071139,0.03104791299235743
+Collective,test_normal_5pct,Hybrid,Forecast + stats,false_starts_per_day,9,2,0.10596771883893889,-0.009714632665452349,0.28689105993094954
+Collective,test_normal_5pct,Hybrid,Calendar + stats,ap,9,5,-0.009459723994914928,-0.030240648030533293,0.0074305869537569375
+Collective,test_normal_5pct,Hybrid,Calendar + stats,fpr,9,0,0.0,0.0,0.0
+Collective,test_normal_5pct,Hybrid,Calendar + stats,event_recall,9,4,-0.0021130618352840727,-0.04321787651648764,0.03518571963016404
+Collective,test_normal_5pct,Hybrid,Calendar + stats,first_sample_recall,9,4,0.0034287728732173162,-0.02339833520389076,0.025682093112648664
+Collective,test_normal_5pct,Hybrid,Calendar + stats,false_starts_per_day,9,3,0.040015651749150144,-0.04175756505499606,0.15736026747623358
+Collective,test_normal_5pct,Forecast + stats,Stats,ap,9,6,0.02047445357505235,-0.0013808024711008306,0.04407097483215767
+Collective,test_normal_5pct,Forecast + stats,Stats,fpr,9,0,0.0,0.0,0.0
+Collective,test_normal_5pct,Forecast + stats,Stats,event_recall,9,7,0.09593020148575704,0.03129175351397576,0.16970097803431133
+Collective,test_normal_5pct,Forecast + stats,Stats,first_sample_recall,9,2,-0.019201015034348363,-0.05154275251497473,0.0025646678424456285
+Collective,test_normal_5pct,Forecast + stats,Stats,false_starts_per_day,9,3,0.22728095511240026,-0.08488195659992574,0.6455811659329564
+Collective,test_normal_5pct,Calendar + stats,Stats,ap,9,6,0.02560928696962428,0.002063963206159044,0.05286234612894493
+Collective,test_normal_5pct,Calendar + stats,Stats,fpr,9,0,0.0,0.0,0.0
+Collective,test_normal_5pct,Calendar + stats,Stats,event_recall,9,7,0.09045748490192936,0.02771070493292714,0.16787798621131952
+Collective,test_normal_5pct,Calendar + stats,Stats,first_sample_recall,9,1,-0.011864061864061862,-0.02304571971238638,-8.818342151675025e-05
+Collective,test_normal_5pct,Calendar + stats,Stats,false_starts_per_day,9,2,0.29323302220218894,-0.058447865131933056,0.7744326333377209
+Collective,validation_5pct,Hybrid,Learned pair,ap,9,6,0.07291298500125452,3.5094559165770056e-05,0.17408070633148293
+Collective,validation_5pct,Hybrid,Learned pair,fpr,9,3,-0.0018271569964352372,-0.018729858190252836,0.016220152613793015
+Collective,validation_5pct,Hybrid,Learned pair,event_recall,9,4,0.06640211640211643,-0.01587301587301589,0.1709876543209877
+Collective,validation_5pct,Hybrid,Learned pair,first_sample_recall,9,2,-0.006747727581060913,-0.030439899606566265,0.01668701668701668
+Collective,validation_5pct,Hybrid,Learned pair,false_starts_per_day,9,4,-0.014786458406752035,-0.26190097806218604,0.24692685668131423
+Collective,validation_5pct,Hybrid,Calendar,ap,9,6,0.06023454604186074,-0.010047903854592026,0.15130840112377072
+Collective,validation_5pct,Hybrid,Calendar,fpr,9,6,0.037164071138681254,-0.011546024903037152,0.08770859231599748
+Collective,validation_5pct,Hybrid,Calendar,event_recall,9,5,0.07275132275132278,-0.007936507936507908,0.17627865961199302
+Collective,validation_5pct,Hybrid,Calendar,first_sample_recall,9,3,-0.0023589065255731918,-0.04902998236331568,0.0514636610817166
+Collective,validation_5pct,Hybrid,Calendar,false_starts_per_day,9,5,0.028926108979612675,-0.34930336555163305,0.43441908093472204
+Collective,validation_5pct,Hybrid,STL,ap,9,9,0.11553967215627509,0.04749887112021444,0.20362474649026616
+Collective,validation_5pct,Hybrid,STL,fpr,9,6,0.051061850650084034,0.00013801054499717422,0.1118504593865572
+Collective,validation_5pct,Hybrid,STL,event_recall,9,8,0.06697530864197529,0.03368606701940031,0.10639329805996474
+Collective,validation_5pct,Hybrid,STL,first_sample_recall,9,6,0.12852790213901322,0.05164665581332248,0.21209398883009986
+Collective,validation_5pct,Hybrid,STL,false_starts_per_day,9,9,0.5389239938925975,0.26808070979347237,0.8850192298356804
+Collective,validation_5pct,Hybrid,Stats,ap,9,5,0.01614956297470935,-0.023104495581576148,0.0532760090776605
+Collective,validation_5pct,Hybrid,Stats,fpr,9,6,0.06942482781333159,0.014826407517737276,0.12859259721655408
+Collective,validation_5pct,Hybrid,Stats,event_recall,9,5,0.14609788359788356,0.04726410934744268,0.24951995149911804
+Collective,validation_5pct,Hybrid,Stats,first_sample_recall,9,5,0.0670911907023018,-0.006608103830326061,0.14316670340975893
+Collective,validation_5pct,Hybrid,Stats,false_starts_per_day,9,6,0.6032893170957503,-0.011855803411401366,1.460974841447941
+Collective,validation_5pct,Hybrid,Statistical trio,ap,9,7,0.028084565688113572,-0.0029643936249584093,0.055468124223367096
+Collective,validation_5pct,Hybrid,Statistical trio,fpr,9,4,0.009496083250513607,-0.039438881722854875,0.06381801705408571
+Collective,validation_5pct,Hybrid,Statistical trio,event_recall,9,2,-0.04504569504569506,-0.11838223504890173,0.009259259259259238
+Collective,validation_5pct,Hybrid,Statistical trio,first_sample_recall,9,6,0.07142327836772282,-0.012463990484823826,0.15266897068980398
+Collective,validation_5pct,Hybrid,Statistical trio,false_starts_per_day,9,3,-0.3022056045815584,-0.7964648707690337,0.10872399072007585
+Collective,validation_5pct,Hybrid,Random pair + stats,ap,9,9,0.0435159944859488,0.014977042801703791,0.08351493227382294
+Collective,validation_5pct,Hybrid,Random pair + stats,fpr,9,7,0.08290510757137998,0.03379283931645081,0.1375353503329229
+Collective,validation_5pct,Hybrid,Random pair + stats,event_recall,9,7,0.1464713270268826,0.05101277323499545,0.25030880898936453
+Collective,validation_5pct,Hybrid,Random pair + stats,first_sample_recall,9,7,0.10471385610274497,0.043057194862750406,0.16660612535612532
+Collective,validation_5pct,Hybrid,Random pair + stats,false_starts_per_day,9,6,0.4646957561331971,-0.31696401626401116,1.5294604036615216
+Collective,validation_5pct,Forecast + stats,Random forecast + stats,ap,9,7,0.030453106682623528,0.009611690373332074,0.06035069873386239
+Collective,validation_5pct,Forecast + stats,Random forecast + stats,fpr,9,9,0.08073181066485896,0.04195515756786467,0.1260762933314557
+Collective,validation_5pct,Forecast + stats,Random forecast + stats,event_recall,9,7,0.1310906685906686,0.05120437175992733,0.2156846741221741
+Collective,validation_5pct,Forecast + stats,Random forecast + stats,first_sample_recall,9,6,0.07551722968389635,0.024798124971736092,0.13192294973544977
+Collective,validation_5pct,Forecast + stats,Random forecast + stats,false_starts_per_day,9,9,0.38539936261189,0.12225954497149545,0.8005775899784792
+Collective,validation_5pct,Calendar + stats,Random calendar + stats,ap,9,8,0.03577087627942085,0.008911021364561926,0.07305178598631833
+Collective,validation_5pct,Calendar + stats,Random calendar + stats,fpr,9,6,0.0433016571450394,0.007969454029705914,0.08371883236833538
+Collective,validation_5pct,Calendar + stats,Random calendar + stats,event_recall,9,7,0.13147279675057455,0.049438765966543737,0.22098912404467957
+Collective,validation_5pct,Calendar + stats,Random calendar + stats,first_sample_recall,9,6,0.050436960159182385,0.01461583683805906,0.08733520723104056
+Collective,validation_5pct,Calendar + stats,Random calendar + stats,false_starts_per_day,9,7,0.36961259968008364,-0.09660222940745325,1.0375164484880715
+Collective,validation_5pct,Hybrid,Forecast + stats,ap,9,5,-0.004324890600342999,-0.02524615502415274,0.013316414609156137
+Collective,validation_5pct,Hybrid,Forecast + stats,fpr,9,6,-0.00020543101817381868,-0.017504801686590007,0.014372387230040876
+Collective,validation_5pct,Hybrid,Forecast + stats,event_recall,9,4,0.01025867136978246,-0.011405055849500294,0.03433348030570246
+Collective,validation_5pct,Hybrid,Forecast + stats,first_sample_recall,9,3,0.02678627956405733,-0.014633445258445281,0.08077417695473244
+Collective,validation_5pct,Hybrid,Forecast + stats,false_starts_per_day,9,4,0.35098395678817323,-0.05259217888388443,0.902990604969633
+Collective,validation_5pct,Hybrid,Calendar + stats,ap,9,5,-0.009459723994914928,-0.030240648030533293,0.0074305869537569375
+Collective,validation_5pct,Hybrid,Calendar + stats,fpr,9,5,0.03344204946815091,-0.003378399353757852,0.070514425470948
+Collective,validation_5pct,Hybrid,Calendar + stats,event_recall,9,4,0.00940623162845385,-0.009112286890064677,0.031571134626690193
+Collective,validation_5pct,Hybrid,Calendar + stats,first_sample_recall,9,5,0.045508298286076054,-0.0020169131280242513,0.09671530886808663
+Collective,validation_5pct,Hybrid,Calendar + stats,false_starts_per_day,9,5,0.33039107927410843,-0.03182263278099054,0.785824072369452
+Collective,validation_5pct,Forecast + stats,Stats,ap,9,6,0.02047445357505235,-0.0013808024711008306,0.04407097483215767
+Collective,validation_5pct,Forecast + stats,Stats,fpr,9,6,0.0696302588315054,0.023289562671116995,0.12142322544885442
+Collective,validation_5pct,Forecast + stats,Stats,event_recall,9,6,0.13583921222810108,0.05470954585537918,0.2193930041152263
+Collective,validation_5pct,Forecast + stats,Stats,first_sample_recall,9,6,0.04030491113824448,-0.013817904060959623,0.10116616922172479
+Collective,validation_5pct,Forecast + stats,Stats,false_starts_per_day,9,6,0.25230536030757705,-0.10593061402486495,0.7317189404594059
+Collective,validation_5pct,Calendar + stats,Stats,ap,9,6,0.02560928696962428,0.002063963206159044,0.05286234612894493
+Collective,validation_5pct,Calendar + stats,Stats,fpr,9,6,0.03598277834518069,0.010705604283685305,0.06326558398027146
+Collective,validation_5pct,Calendar + stats,Stats,event_recall,9,6,0.13669165196942973,0.05105820105820102,0.22683935920047027
+Collective,validation_5pct,Calendar + stats,Stats,first_sample_recall,9,4,0.021582892416225748,-0.020342261904761908,0.06224279835390947
+Collective,validation_5pct,Calendar + stats,Stats,false_starts_per_day,9,6,0.2728982378216418,-0.09177558815513928,0.810922890788146
+Contextual,test_normal_5pct,Hybrid,Learned pair,ap,7,4,0.0025391020327426095,-0.017932298082398934,0.021286129223503005
+Contextual,test_normal_5pct,Hybrid,Learned pair,fpr,7,4,0.0019915893868353374,0.00037712484520995216,0.0040847343371231476
+Contextual,test_normal_5pct,Hybrid,Learned pair,event_recall,7,1,-0.07826908541194254,-0.15062358276643992,-0.011904761904761847
+Contextual,test_normal_5pct,Hybrid,Learned pair,first_sample_recall,7,3,-0.05777588813303098,-0.1253779289493575,0.00496858465608454
+Contextual,test_normal_5pct,Hybrid,Learned pair,false_starts_per_day,7,2,-0.09424196840361057,-0.20229612392810994,0.002100975558378286
+Contextual,test_normal_5pct,Hybrid,Calendar,ap,7,2,-0.020456573574123154,-0.051776309197074155,0.00745786291008644
+Contextual,test_normal_5pct,Hybrid,Calendar,fpr,7,0,0.0,0.0,0.0
+Contextual,test_normal_5pct,Hybrid,Calendar,event_recall,7,1,-0.11993575207860922,-0.19524470899470905,-0.030045351473922923
+Contextual,test_normal_5pct,Hybrid,Calendar,first_sample_recall,7,2,-0.04757180650037792,-0.12433862433862432,0.024140211640211635
+Contextual,test_normal_5pct,Hybrid,Calendar,false_starts_per_day,7,2,-0.10423294502654538,-0.22312211977937815,0.0037683173627873845
+Contextual,test_normal_5pct,Hybrid,STL,ap,7,3,-0.025264421358214734,-0.0743813833732925,0.012628720832386578
+Contextual,test_normal_5pct,Hybrid,STL,fpr,7,0,0.0,0.0,0.0
+Contextual,test_normal_5pct,Hybrid,STL,event_recall,7,1,-0.15319349962207104,-0.27171201814058954,-0.03930461073318216
+Contextual,test_normal_5pct,Hybrid,STL,first_sample_recall,7,4,0.0254724111866969,-0.014777494331065762,0.06991685563114133
+Contextual,test_normal_5pct,Hybrid,STL,false_starts_per_day,7,2,-0.03555411625465575,-0.12341987337917197,0.03487880238550251
+Contextual,test_normal_5pct,Hybrid,Stats,ap,7,6,0.052051520361908736,0.02618714637778701,0.0757843143648642
+Contextual,test_normal_5pct,Hybrid,Stats,fpr,7,1,0.0005668934240362801,0.0,0.0017006802721088404
+Contextual,test_normal_5pct,Hybrid,Stats,event_recall,7,4,0.09377362055933484,-0.00429894179894181,0.199124858276644
+Contextual,test_normal_5pct,Hybrid,Stats,first_sample_recall,7,2,-0.0008030990173847312,-0.023951247165532877,0.01870748299319728
+Contextual,test_normal_5pct,Hybrid,Stats,false_starts_per_day,7,2,-0.015993581127753127,-0.08785498213095365,0.0516303072953319
+Contextual,test_normal_5pct,Hybrid,Statistical trio,ap,7,6,0.046398400487674255,0.018051465803277173,0.075102357190109
+Contextual,test_normal_5pct,Hybrid,Statistical trio,fpr,7,0,0.0,0.0,0.0
+Contextual,test_normal_5pct,Hybrid,Statistical trio,event_recall,7,3,0.021126228269085397,-0.019973544973544977,0.06368102796674222
+Contextual,test_normal_5pct,Hybrid,Statistical trio,first_sample_recall,7,3,-0.026313303099017384,-0.10487528344671203,0.043998015873015626
+Contextual,test_normal_5pct,Hybrid,Statistical trio,false_starts_per_day,7,2,-0.06387871149840149,-0.15084722113156848,0.03569675836239189
+Contextual,test_normal_5pct,Hybrid,Random pair + stats,ap,7,7,0.07782989655692472,0.04292538615972204,0.1105632106545495
+Contextual,test_normal_5pct,Hybrid,Random pair + stats,fpr,7,0,0.0,0.0,0.0
+Contextual,test_normal_5pct,Hybrid,Random pair + stats,event_recall,7,6,0.18911564625850336,0.08432775888133033,0.2921390778533635
+Contextual,test_normal_5pct,Hybrid,Random pair + stats,first_sample_recall,7,2,-0.012707860922146633,-0.047760770975056675,0.015873015873015872
+Contextual,test_normal_5pct,Hybrid,Random pair + stats,false_starts_per_day,7,3,0.04149605679089545,-0.027497121990937377,0.11295117056260873
+Contextual,test_normal_5pct,Forecast + stats,Random forecast + stats,ap,7,6,0.039999872421559224,0.01737778150349215,0.05873888893529914
+Contextual,test_normal_5pct,Forecast + stats,Random forecast + stats,fpr,7,0,-0.00018896447467876037,-0.0005668934240362812,0.0
+Contextual,test_normal_5pct,Forecast + stats,Random forecast + stats,event_recall,7,4,0.10120937263794406,0.005952380952380916,0.1988095238095238
+Contextual,test_normal_5pct,Forecast + stats,Random forecast + stats,first_sample_recall,7,1,-0.00042517006802721136,-0.008928571428571433,0.007653061224489798
+Contextual,test_normal_5pct,Forecast + stats,Random forecast + stats,false_starts_per_day,7,4,0.0021621303444882872,-0.0708256038768995,0.06746537466758405
+Contextual,test_normal_5pct,Calendar + stats,Random calendar + stats,ap,7,7,0.06531204664880083,0.03654742107827058,0.09566615161893818
+Contextual,test_normal_5pct,Calendar + stats,Random calendar + stats,fpr,7,0,-0.00018896447467876037,-0.0005668934240362812,0.0
+Contextual,test_normal_5pct,Calendar + stats,Random calendar + stats,event_recall,7,7,0.19041950113378683,0.09848828420256993,0.28083900226757363
+Contextual,test_normal_5pct,Calendar + stats,Random calendar + stats,first_sample_recall,7,1,-0.016203703703703703,-0.04993386243386243,0.007936507936507936
+Contextual,test_normal_5pct,Calendar + stats,Random calendar + stats,false_starts_per_day,7,4,0.026394934767250855,-0.02644883089847962,0.07923870043298133
+Contextual,test_normal_5pct,Hybrid,Forecast + stats,ap,7,7,0.027519403300427236,0.01349328231308177,0.04219685873687364
+Contextual,test_normal_5pct,Hybrid,Forecast + stats,fpr,7,1,0.00018896447467876037,0.0,0.0005668934240362812
+Contextual,test_normal_5pct,Hybrid,Forecast + stats,event_recall,7,4,0.03799130763416475,-0.025939153439153463,0.09430272108843532
+Contextual,test_normal_5pct,Hybrid,Forecast + stats,first_sample_recall,7,2,-0.0033541194255479975,-0.026502267573696146,0.015873015873015872
+Contextual,test_normal_5pct,Hybrid,Forecast + stats,false_starts_per_day,7,2,0.002520605797655181,-0.015575001294464874,0.019450182742729964
+Contextual,test_normal_5pct,Hybrid,Calendar + stats,ap,7,4,0.0003236255894907677,-0.011720343557476006,0.011666866012514265
+Contextual,test_normal_5pct,Hybrid,Calendar + stats,fpr,7,1,0.00018896447467876037,0.0,0.0005668934240362812
+Contextual,test_normal_5pct,Hybrid,Calendar + stats,event_recall,7,2,-0.04762849584278156,-0.10549886621315192,0.014455782312925214
+Contextual,test_normal_5pct,Hybrid,Calendar + stats,first_sample_recall,7,2,0.0011810279667422519,-0.013038548752834472,0.0162509448223734
+Contextual,test_normal_5pct,Hybrid,Calendar + stats,false_starts_per_day,7,2,-0.017021478671527066,-0.07719775377099546,0.041730030952666995
+Contextual,test_normal_5pct,Forecast + stats,Stats,ap,7,6,0.0245321170614815,0.007999930501615213,0.038811731664906486
+Contextual,test_normal_5pct,Forecast + stats,Stats,fpr,7,1,0.00037792894935751977,0.0,0.0011337868480725594
+Contextual,test_normal_5pct,Forecast + stats,Stats,event_recall,7,4,0.0557823129251701,-0.01587301587301588,0.12641723356009077
+Contextual,test_normal_5pct,Forecast + stats,Stats,first_sample_recall,7,1,0.002551020408163266,0.0,0.007653061224489798
+Contextual,test_normal_5pct,Forecast + stats,Stats,false_starts_per_day,7,3,-0.01851418692540831,-0.0943652371140108,0.04870785199007927
+Contextual,test_normal_5pct,Calendar + stats,Stats,ap,7,7,0.051727894772417966,0.02951549359375938,0.07531654406229049
+Contextual,test_normal_5pct,Calendar + stats,Stats,fpr,7,1,0.00037792894935751977,0.0,0.0011337868480725594
+Contextual,test_normal_5pct,Calendar + stats,Stats,event_recall,7,6,0.14140211640211642,0.07142857142857142,0.21944444444444441
+Contextual,test_normal_5pct,Calendar + stats,Stats,first_sample_recall,7,1,-0.001984126984126983,-0.017857142857142853,0.011904761904761904
+Contextual,test_normal_5pct,Calendar + stats,Stats,false_starts_per_day,7,2,0.0010278975437739385,-0.016108105197986507,0.01656454002963673
+Contextual,validation_5pct,Hybrid,Learned pair,ap,7,4,0.0025391020327426095,-0.017932298082398934,0.021286129223503005
+Contextual,validation_5pct,Hybrid,Learned pair,fpr,7,4,0.001924679024603296,-0.01487819384203153,0.0178429764618488
+Contextual,validation_5pct,Hybrid,Learned pair,event_recall,7,2,-0.012226001511715791,-0.05461073318216171,0.034599395313680996
+Contextual,validation_5pct,Hybrid,Learned pair,first_sample_recall,7,2,-0.01875472411186696,-0.07275132275132272,0.024240599017384647
+Contextual,validation_5pct,Hybrid,Learned pair,false_starts_per_day,7,2,-0.010388708051331361,-0.22930282822701578,0.23176765326839904
+Contextual,validation_5pct,Hybrid,Calendar,ap,7,2,-0.020456573574123154,-0.051776309197074155,0.00745786291008644
+Contextual,validation_5pct,Hybrid,Calendar,fpr,7,5,0.021858199528059268,-0.008289357191304718,0.05278151692010655
+Contextual,validation_5pct,Hybrid,Calendar,event_recall,7,4,-0.018792517006802734,-0.10119047619047623,0.05850340136054424
+Contextual,validation_5pct,Hybrid,Calendar,first_sample_recall,7,3,-0.029856386999244124,-0.11923658352229781,0.053287981859410465
+Contextual,validation_5pct,Hybrid,Calendar,false_starts_per_day,7,5,0.06127035909008616,-0.12076759844236455,0.22314473187809977
+Contextual,validation_5pct,Hybrid,STL,ap,7,3,-0.025264421358214734,-0.0743813833732925,0.012628720832386578
+Contextual,validation_5pct,Hybrid,STL,fpr,7,7,0.07589716839052245,0.0258730903121057,0.14042473552949827
+Contextual,validation_5pct,Hybrid,STL,event_recall,7,7,0.1398431594860166,0.08074452003023429,0.21231103552532107
+Contextual,validation_5pct,Hybrid,STL,first_sample_recall,7,4,0.0797996976568405,0.0013983371126228173,0.16572420634920634
+Contextual,validation_5pct,Hybrid,STL,false_starts_per_day,7,7,0.5050330305340862,0.28698630746570203,0.7824791674045521
+Contextual,validation_5pct,Hybrid,Stats,ap,7,6,0.052051520361908736,0.02618714637778701,0.0757843143648642
+Contextual,validation_5pct,Hybrid,Stats,fpr,7,5,0.03956702940584867,-0.012242118951661043,0.0940765075078088
+Contextual,validation_5pct,Hybrid,Stats,event_recall,7,6,0.22014361300075588,0.11507936507936507,0.33191609977324266
+Contextual,validation_5pct,Hybrid,Stats,first_sample_recall,7,3,0.023762282690854123,-0.06977513227513227,0.1126228269085412
+Contextual,validation_5pct,Hybrid,Stats,false_starts_per_day,7,5,0.21964176333774424,-0.185528330768324,0.5876824341582217
+Contextual,validation_5pct,Hybrid,Statistical trio,ap,7,6,0.046398400487674255,0.018051465803277173,0.075102357190109
+Contextual,validation_5pct,Hybrid,Statistical trio,fpr,7,6,0.037456318888534304,0.0009156404704976937,0.08150402951383827
+Contextual,validation_5pct,Hybrid,Statistical trio,event_recall,7,5,0.07258125472411185,0.013218065003779261,0.1461262282690854
+Contextual,validation_5pct,Hybrid,Statistical trio,first_sample_recall,7,3,0.02347883597883598,-0.031462585034013606,0.08810468631897203
+Contextual,validation_5pct,Hybrid,Statistical trio,false_starts_per_day,7,5,0.13838181923391304,-0.09359957937043961,0.3685690222972085
+Contextual,validation_5pct,Hybrid,Random pair + stats,ap,7,7,0.07782989655692472,0.04292538615972204,0.1105632106545495
+Contextual,validation_5pct,Hybrid,Random pair + stats,fpr,7,5,0.041809901593150345,0.00789462780988205,0.08610863051531939
+Contextual,validation_5pct,Hybrid,Random pair + stats,event_recall,7,7,0.34892290249433106,0.25547996976568405,0.44019274376417233
+Contextual,validation_5pct,Hybrid,Random pair + stats,first_sample_recall,7,4,0.055508314436885864,0.008928571428571428,0.12155139833711263
+Contextual,validation_5pct,Hybrid,Random pair + stats,false_starts_per_day,7,7,0.38706264810358043,0.19718972543300278,0.5864785915642037
+Contextual,validation_5pct,Forecast + stats,Random forecast + stats,ap,7,6,0.039999872421559224,0.01737778150349215,0.05873888893529914
+Contextual,validation_5pct,Forecast + stats,Random forecast + stats,fpr,7,6,0.0488979364714826,0.016646417752935936,0.08874376709228235
+Contextual,validation_5pct,Forecast + stats,Random forecast + stats,event_recall,7,7,0.20769085411942556,0.12936507936507935,0.29263038548752834
+Contextual,validation_5pct,Forecast + stats,Random forecast + stats,first_sample_recall,7,2,0.028202947845804984,-0.026785714285714295,0.10246598639455781
+Contextual,validation_5pct,Forecast + stats,Random forecast + stats,false_starts_per_day,7,7,0.34234299713481614,0.18613213269039125,0.49474556847828727
+Contextual,validation_5pct,Calendar + stats,Random calendar + stats,ap,7,7,0.06531204664880083,0.03654742107827058,0.09566615161893818
+Contextual,validation_5pct,Calendar + stats,Random calendar + stats,fpr,7,4,0.023927998446777725,-0.004504665752415036,0.05653671422536478
+Contextual,validation_5pct,Calendar + stats,Random calendar + stats,event_recall,7,6,0.21907596371882082,0.09679705215419498,0.328656462585034
+Contextual,validation_5pct,Calendar + stats,Random calendar + stats,first_sample_recall,7,3,0.03528911564625851,0.005952380952380953,0.07610544217687075
+Contextual,validation_5pct,Calendar + stats,Random calendar + stats,false_starts_per_day,7,5,0.21620689429938242,0.03777664335176657,0.4093118498171732
+Contextual,validation_5pct,Hybrid,Forecast + stats,ap,7,7,0.027519403300427236,0.01349328231308177,0.04219685873687364
+Contextual,validation_5pct,Hybrid,Forecast + stats,fpr,7,3,-0.006392274185513005,-0.022647419601904226,0.010353851434662676
+Contextual,validation_5pct,Hybrid,Forecast + stats,event_recall,7,5,0.05253212396069538,-0.01388888888888892,0.11044973544973545
+Contextual,validation_5pct,Hybrid,Forecast + stats,first_sample_recall,7,2,0.001511715797430087,-0.02380952380952381,0.03146258503401361
+Contextual,validation_5pct,Hybrid,Forecast + stats,false_starts_per_day,7,3,0.005547964902011323,-0.21124447156255624,0.24616537409613734
+Contextual,validation_5pct,Hybrid,Calendar + stats,ap,7,4,0.0003236255894907677,-0.011720343557476006,0.011666866012514265
+Contextual,validation_5pct,Hybrid,Calendar + stats,fpr,7,5,0.017725258981227635,-0.007270677205565352,0.04659358193529044
+Contextual,validation_5pct,Hybrid,Calendar + stats,event_recall,7,5,0.013936130007558587,-0.038265306122448974,0.05560279667422526
+Contextual,validation_5pct,Hybrid,Calendar + stats,first_sample_recall,7,2,0.006330309901738474,-0.03571428571428571,0.04837490551776267
+Contextual,validation_5pct,Hybrid,Calendar + stats,false_starts_per_day,7,4,0.13218089872733232,-0.06119955501813796,0.34023053067734566
+Contextual,validation_5pct,Forecast + stats,Stats,ap,7,6,0.0245321170614815,0.007999930501615213,0.038811731664906486
+Contextual,validation_5pct,Forecast + stats,Stats,fpr,7,5,0.04595930359136168,0.003264523547667852,0.09303377162118523
+Contextual,validation_5pct,Forecast + stats,Stats,event_recall,7,6,0.16761148904006054,0.07142857142857144,0.27607709750566894
+Contextual,validation_5pct,Forecast + stats,Stats,first_sample_recall,7,2,0.02225056689342404,-0.05654761904761903,0.10700113378684808
+Contextual,validation_5pct,Forecast + stats,Stats,false_starts_per_day,7,6,0.21409379843573292,-0.0760554479881466,0.4720774780579493
+Contextual,validation_5pct,Calendar + stats,Stats,ap,7,7,0.051727894772417966,0.02951549359375938,0.07531654406229049
+Contextual,validation_5pct,Calendar + stats,Stats,fpr,7,6,0.021841770424621036,-0.005901491390899839,0.053253623247136964
+Contextual,validation_5pct,Calendar + stats,Stats,event_recall,7,7,0.2062074829931973,0.13789682539682543,0.2874362244897956
+Contextual,validation_5pct,Calendar + stats,Stats,first_sample_recall,7,2,0.01743197278911565,-0.03869047619047618,0.07610544217687075
+Contextual,validation_5pct,Calendar + stats,Stats,false_starts_per_day,7,5,0.0874608646104119,-0.16738782842999264,0.33188715268635993
+Point,test_normal_5pct,Hybrid,Learned pair,ap,9,1,-0.055441595984712815,-0.08230761175748746,-0.022906896914065628
+Point,test_normal_5pct,Hybrid,Learned pair,fpr,9,9,0.0019806203758892357,0.0010839526137610756,0.0031308222464581257
+Point,test_normal_5pct,Hybrid,Learned pair,event_recall,9,2,-0.033237311385459566,-0.08318244170096024,0.0012697187928669275
+Point,test_normal_5pct,Hybrid,Learned pair,first_sample_recall,9,2,-0.033237311385459566,-0.08318244170096024,0.0012697187928669275
+Point,test_normal_5pct,Hybrid,Learned pair,false_starts_per_day,9,3,-0.045292126153230264,-0.21059185816081527,0.1509369353568491
+Point,test_normal_5pct,Hybrid,Calendar,ap,9,3,-0.033361808289251185,-0.07362943559378689,0.009138520642793493
+Point,test_normal_5pct,Hybrid,Calendar,fpr,9,0,0.0,0.0,0.0
+Point,test_normal_5pct,Hybrid,Calendar,event_recall,9,3,-0.02164266117969825,-0.07157450274348422,0.03162937242798345
+Point,test_normal_5pct,Hybrid,Calendar,first_sample_recall,9,3,-0.02164266117969825,-0.07157450274348422,0.03162937242798345
+Point,test_normal_5pct,Hybrid,Calendar,false_starts_per_day,9,3,-0.13244333328635735,-0.36423542026569483,0.10012978528134801
+Point,test_normal_5pct,Hybrid,STL,ap,9,2,-0.06714337111920998,-0.12642798570913566,-0.007972506821264805
+Point,test_normal_5pct,Hybrid,STL,fpr,9,0,0.0,0.0,0.0
+Point,test_normal_5pct,Hybrid,STL,event_recall,9,3,-0.04345679012345685,-0.09920610425240059,0.01656584362139897
+Point,test_normal_5pct,Hybrid,STL,first_sample_recall,9,3,-0.04345679012345685,-0.09920610425240059,0.01656584362139897
+Point,test_normal_5pct,Hybrid,STL,false_starts_per_day,9,0,-0.20794696384630149,-0.3194546734205323,-0.11621509449816608
+Point,test_normal_5pct,Hybrid,Stats,ap,9,9,0.23761434159435973,0.18162432453358301,0.2978186486706882
+Point,test_normal_5pct,Hybrid,Stats,fpr,9,2,5.893825953223587e-05,0.0,0.00013774617412726
+Point,test_normal_5pct,Hybrid,Stats,event_recall,9,9,0.26929012345679015,0.15515980795610423,0.4108422496570644
+Point,test_normal_5pct,Hybrid,Stats,first_sample_recall,9,9,0.26929012345679015,0.15515980795610423,0.4108422496570644
+Point,test_normal_5pct,Hybrid,Stats,false_starts_per_day,9,5,0.6394921138031557,-0.09467010329688147,1.6179926515959977
+Point,test_normal_5pct,Hybrid,Statistical trio,ap,9,6,0.016805842919438634,-0.03783072192055602,0.06571154460514395
+Point,test_normal_5pct,Hybrid,Statistical trio,fpr,9,0,0.0,0.0,0.0
+Point,test_normal_5pct,Hybrid,Statistical trio,event_recall,9,7,0.0347222222222222,-0.012167781207133018,0.074531292866941
+Point,test_normal_5pct,Hybrid,Statistical trio,first_sample_recall,9,7,0.0347222222222222,-0.012167781207133018,0.074531292866941
+Point,test_normal_5pct,Hybrid,Statistical trio,false_starts_per_day,9,2,-0.12076409729750075,-0.2884769544756779,0.06854773380644458
+Point,test_normal_5pct,Hybrid,Random pair + stats,ap,9,9,0.15726947015966805,0.09668468215075939,0.2197435096902116
+Point,test_normal_5pct,Hybrid,Random pair + stats,fpr,9,0,0.0,0.0,0.0
+Point,test_normal_5pct,Hybrid,Random pair + stats,event_recall,9,9,0.1835253772290809,0.10924125514403289,0.2578189300411522
+Point,test_normal_5pct,Hybrid,Random pair + stats,first_sample_recall,9,9,0.1835253772290809,0.10924125514403289,0.2578189300411522
+Point,test_normal_5pct,Hybrid,Random pair + stats,false_starts_per_day,9,4,-0.06737799666542194,-0.22500906820324668,0.057328373695461614
+Point,test_normal_5pct,Forecast + stats,Random forecast + stats,ap,9,9,0.12869559203807446,0.07188560731654978,0.18618096895292244
+Point,test_normal_5pct,Forecast + stats,Random forecast + stats,fpr,9,0,-4.4730721059223676e-05,-0.00013419216317767102,0.0
+Point,test_normal_5pct,Forecast + stats,Random forecast + stats,event_recall,9,9,0.14230109739368998,0.0916298868312757,0.19370027434842252
+Point,test_normal_5pct,Forecast + stats,Random forecast + stats,first_sample_recall,9,9,0.14230109739368998,0.0916298868312757,0.19370027434842252
+Point,test_normal_5pct,Forecast + stats,Random forecast + stats,false_starts_per_day,9,4,-0.0785368044778399,-0.2903868742905761,0.08312409108594256
+Point,test_normal_5pct,Calendar + stats,Random calendar + stats,ap,9,9,0.11997300732350608,0.07223837140295257,0.1694974559387032
+Point,test_normal_5pct,Calendar + stats,Random calendar + stats,fpr,9,0,0.0,0.0,0.0
+Point,test_normal_5pct,Calendar + stats,Random calendar + stats,event_recall,9,9,0.1321570644718793,0.08599794238683131,0.17831618655692727
+Point,test_normal_5pct,Calendar + stats,Random calendar + stats,first_sample_recall,9,9,0.1321570644718793,0.08599794238683131,0.17831618655692727
+Point,test_normal_5pct,Calendar + stats,Random calendar + stats,false_starts_per_day,9,5,0.06645201246195781,-0.14241293248893486,0.3335175488854972
+Point,test_normal_5pct,Hybrid,Forecast + stats,ap,9,9,0.05203287176845535,0.029586258015777436,0.07919044337221058
+Point,test_normal_5pct,Hybrid,Forecast + stats,fpr,9,1,4.4730721059223676e-05,0.0,0.00013419216317767102
+Point,test_normal_5pct,Hybrid,Forecast + stats,event_recall,9,7,0.0606755829903978,0.017142575445816193,0.11704895404663919
+Point,test_normal_5pct,Hybrid,Forecast + stats,first_sample_recall,9,7,0.0606755829903978,0.017142575445816193,0.11704895404663919
+Point,test_normal_5pct,Hybrid,Forecast + stats,false_starts_per_day,9,3,0.1836815940912629,-0.06421998248318242,0.6235241345260564
+Point,test_normal_5pct,Hybrid,Calendar + stats,ap,9,9,0.05792431682966163,0.04186798804769669,0.07585762796982634
+Point,test_normal_5pct,Hybrid,Calendar + stats,fpr,9,0,0.0,0.0,0.0
+Point,test_normal_5pct,Hybrid,Calendar + stats,event_recall,9,9,0.06538408779149515,0.03489626200274344,0.1044924554183813
+Point,test_normal_5pct,Hybrid,Calendar + stats,first_sample_recall,9,9,0.06538408779149515,0.03489626200274344,0.1044924554183813
+Point,test_normal_5pct,Hybrid,Calendar + stats,false_starts_per_day,9,2,0.09669735413306865,-0.2910179064461497,0.6284902000523247
+Point,test_normal_5pct,Forecast + stats,Stats,ap,9,9,0.1855814698259044,0.1452797959558827,0.22414121403079967
+Point,test_normal_5pct,Forecast + stats,Stats,fpr,9,2,1.4207538473012198e-05,-0.00011432250811488276,0.0001370754684711311
+Point,test_normal_5pct,Forecast + stats,Stats,event_recall,9,9,0.20861454046639233,0.1333227023319616,0.2991838134430727
+Point,test_normal_5pct,Forecast + stats,Stats,first_sample_recall,9,9,0.20861454046639233,0.1333227023319616,0.2991838134430727
+Point,test_normal_5pct,Forecast + stats,Stats,false_starts_per_day,9,5,0.45581051971189296,-0.0758382097200082,1.1752969641833675
+Point,test_normal_5pct,Calendar + stats,Stats,ap,9,9,0.1796900247646981,0.1364735751975461,0.2264244291797085
+Point,test_normal_5pct,Calendar + stats,Stats,fpr,9,2,5.893825953223587e-05,0.0,0.00013774617412726
+Point,test_normal_5pct,Calendar + stats,Stats,event_recall,9,9,0.20390603566529497,0.11564188957475996,0.309752743484225
+Point,test_normal_5pct,Calendar + stats,Stats,first_sample_recall,9,9,0.20390603566529497,0.11564188957475996,0.309752743484225
+Point,test_normal_5pct,Calendar + stats,Stats,false_starts_per_day,9,5,0.5427947596700871,-0.04830697039278273,1.3248845910906577
+Point,validation_5pct,Hybrid,Learned pair,ap,9,1,-0.055441595984712815,-0.08230761175748746,-0.022906896914065628
+Point,validation_5pct,Hybrid,Learned pair,fpr,9,6,0.0098099120135589,-0.004187922546067583,0.025454760187780014
+Point,validation_5pct,Hybrid,Learned pair,event_recall,9,3,-0.01511659807956103,-0.05596810699588477,0.020254629629629654
+Point,validation_5pct,Hybrid,Learned pair,first_sample_recall,9,3,-0.01511659807956103,-0.05596810699588477,0.020254629629629654
+Point,validation_5pct,Hybrid,Learned pair,false_starts_per_day,9,5,-0.2037816760161137,-0.6441878600025528,0.1645559293856816
+Point,validation_5pct,Hybrid,Calendar,ap,9,3,-0.033361808289251185,-0.07362943559378689,0.009138520642793493
+Point,validation_5pct,Hybrid,Calendar,fpr,9,6,0.02356208111028706,-0.007393391712249842,0.05627161177603101
+Point,validation_5pct,Hybrid,Calendar,event_recall,9,6,0.014533607681755885,-0.019862997256515746,0.04903978052126206
+Point,validation_5pct,Hybrid,Calendar,first_sample_recall,9,6,0.014533607681755885,-0.019862997256515746,0.04903978052126206
+Point,validation_5pct,Hybrid,Calendar,false_starts_per_day,9,6,0.047493522802266645,-0.36228245319762586,0.44134708222208086
+Point,validation_5pct,Hybrid,STL,ap,9,2,-0.06714337111920998,-0.12642798570913566,-0.007972506821264805
+Point,validation_5pct,Hybrid,STL,fpr,9,9,0.0693511656942098,0.02251372579815473,0.12720143505759743
+Point,validation_5pct,Hybrid,STL,event_recall,9,7,0.036951303155006845,0.002273576817558329,0.0746709533607682
+Point,validation_5pct,Hybrid,STL,first_sample_recall,9,7,0.036951303155006845,0.002273576817558329,0.0746709533607682
+Point,validation_5pct,Hybrid,STL,false_starts_per_day,9,8,0.5170915015120912,0.09639815603213504,0.9400007795709732
+Point,validation_5pct,Hybrid,Stats,ap,9,9,0.23761434159435973,0.18162432453358301,0.2978186486706882
+Point,validation_5pct,Hybrid,Stats,fpr,9,5,0.023609035654613968,-0.021330435516713275,0.07574842108580557
+Point,validation_5pct,Hybrid,Stats,event_recall,9,9,0.2789883401920439,0.19251148834019205,0.3792203360768175
+Point,validation_5pct,Hybrid,Stats,first_sample_recall,9,9,0.2789883401920439,0.19251148834019205,0.3792203360768175
+Point,validation_5pct,Hybrid,Stats,false_starts_per_day,9,4,0.03537481477849612,-0.5304789743928066,0.5499980914089412
+Point,validation_5pct,Hybrid,Statistical trio,ap,9,6,0.016805842919438634,-0.03783072192055602,0.06571154460514395
+Point,validation_5pct,Hybrid,Statistical trio,fpr,9,7,0.04560697768213485,0.009460693916101253,0.08867323088584594
+Point,validation_5pct,Hybrid,Statistical trio,event_recall,9,8,0.065860768175583,0.02283247599451309,0.10392035322359393
+Point,validation_5pct,Hybrid,Statistical trio,first_sample_recall,9,8,0.065860768175583,0.02283247599451309,0.10392035322359393
+Point,validation_5pct,Hybrid,Statistical trio,false_starts_per_day,9,7,0.43417768242746746,-0.07299503180078651,1.0353144069306048
+Point,validation_5pct,Hybrid,Random pair + stats,ap,9,9,0.15726947015966805,0.09668468215075939,0.2197435096902116
+Point,validation_5pct,Hybrid,Random pair + stats,fpr,9,7,0.04004066978038087,0.011404284151216955,0.0733973283386182
+Point,validation_5pct,Hybrid,Random pair + stats,event_recall,9,9,0.2173559670781893,0.14103909465020578,0.29135905349794233
+Point,validation_5pct,Hybrid,Random pair + stats,first_sample_recall,9,9,0.2173559670781893,0.14103909465020578,0.29135905349794233
+Point,validation_5pct,Hybrid,Random pair + stats,false_starts_per_day,9,7,0.4935930263857278,-0.45520653564469654,1.4129781947605087
+Point,validation_5pct,Forecast + stats,Random forecast + stats,ap,9,9,0.12869559203807446,0.07188560731654978,0.18618096895292244
+Point,validation_5pct,Forecast + stats,Random forecast + stats,fpr,9,9,0.04011098096474196,0.016016517590081023,0.06972925560744818
+Point,validation_5pct,Forecast + stats,Random forecast + stats,event_recall,9,9,0.1799965706447188,0.12123002400548695,0.23846150548696843
+Point,validation_5pct,Forecast + stats,Random forecast + stats,first_sample_recall,9,9,0.1799965706447188,0.12123002400548695,0.23846150548696843
+Point,validation_5pct,Forecast + stats,Random forecast + stats,false_starts_per_day,9,8,0.701437963106935,0.3009716193875101,1.2611385878709354
+Point,validation_5pct,Calendar + stats,Random calendar + stats,ap,9,9,0.11997300732350608,0.07223837140295257,0.1694974559387032
+Point,validation_5pct,Calendar + stats,Random calendar + stats,fpr,9,6,0.02660251772702528,0.005394419876938392,0.05215011119599127
+Point,validation_5pct,Calendar + stats,Random calendar + stats,event_recall,9,8,0.16119684499314127,0.09984310699588476,0.22086642661179703
+Point,validation_5pct,Calendar + stats,Random calendar + stats,first_sample_recall,9,8,0.16119684499314127,0.09984310699588476,0.22086642661179703
+Point,validation_5pct,Calendar + stats,Random calendar + stats,false_starts_per_day,9,7,0.5866624842445065,-0.0248836225381658,1.3690106667456714
+Point,validation_5pct,Hybrid,Forecast + stats,ap,9,9,0.05203287176845535,0.029586258015777436,0.07919044337221058
+Point,validation_5pct,Hybrid,Forecast + stats,fpr,9,3,-0.0029299300993226216,-0.016584055239688957,0.011528771962958899
+Point,validation_5pct,Hybrid,Forecast + stats,event_recall,9,7,0.043707133058984916,0.0062205075445815935,0.08704406721536352
+Point,validation_5pct,Hybrid,Forecast + stats,first_sample_recall,9,7,0.043707133058984916,0.0062205075445815935,0.08704406721536352
+Point,validation_5pct,Hybrid,Forecast + stats,false_starts_per_day,9,4,-0.060124113039253,-0.5649976391539636,0.3818796490809554
+Point,validation_5pct,Hybrid,Calendar + stats,ap,9,9,0.05792431682966163,0.04186798804769669,0.07585762796982634
+Point,validation_5pct,Hybrid,Calendar + stats,fpr,9,4,0.008317551033004862,-0.015108464739995525,0.03704022758918482
+Point,validation_5pct,Hybrid,Calendar + stats,event_recall,9,7,0.05964334705075448,0.02156310013717421,0.09993175582990398
+Point,validation_5pct,Hybrid,Calendar + stats,first_sample_recall,9,7,0.05964334705075448,0.02156310013717421,0.09993175582990398
+Point,validation_5pct,Hybrid,Calendar + stats,false_starts_per_day,9,4,-0.06205218261203013,-0.5827027398804656,0.3735640637611882
+Point,validation_5pct,Forecast + stats,Stats,ap,9,9,0.1855814698259044,0.1452797959558827,0.22414121403079967
+Point,validation_5pct,Forecast + stats,Stats,fpr,9,6,0.02653896575393659,-0.0083365754419231,0.06768220742919297
+Point,validation_5pct,Forecast + stats,Stats,event_recall,9,9,0.23528120713305897,0.16146639231824417,0.327068587105624
+Point,validation_5pct,Forecast + stats,Stats,first_sample_recall,9,9,0.23528120713305897,0.16146639231824417,0.327068587105624
+Point,validation_5pct,Forecast + stats,Stats,false_starts_per_day,9,5,0.09549892781774916,-0.26328507331775747,0.43384184926609964
+Point,validation_5pct,Calendar + stats,Stats,ap,9,9,0.1796900247646981,0.1364735751975461,0.2264244291797085
+Point,validation_5pct,Calendar + stats,Stats,fpr,9,6,0.015291484621609107,-0.008503544877540587,0.04277388060992948
+Point,validation_5pct,Calendar + stats,Stats,event_recall,9,9,0.2193449931412894,0.15138777434842252,0.3131515775034293
+Point,validation_5pct,Calendar + stats,Stats,first_sample_recall,9,9,0.2193449931412894,0.15138777434842252,0.3131515775034293
+Point,validation_5pct,Calendar + stats,Stats,false_starts_per_day,9,6,0.09742699739052628,-0.22221262575444076,0.4136969224251221
