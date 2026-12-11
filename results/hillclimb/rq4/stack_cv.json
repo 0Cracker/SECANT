@@ -1,0 +1,2810 @@
+{
+  "dataset": "synth_dev2",
+  "folds": [
+    {
+      "coefficients": [
+        0.027727184387237806,
+        -0.0030116637236264057,
+        0.0498327611420681
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "api-01",
+      "intercept": -2.5090108376442246,
+      "seed": 0,
+      "test_anomalies": 712,
+      "test_points": 4575,
+      "train_anomalies": 8602,
+      "train_points": 93403,
+      "train_sources": [
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.006907132982905094,
+        -0.0009224506634692243,
+        0.054053074295889694
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "aws_24ae8d",
+      "intercept": -2.4617982890359404,
+      "seed": 0,
+      "test_anomalies": 1272,
+      "test_points": 15192,
+      "train_anomalies": 8042,
+      "train_points": 82786,
+      "train_sources": [
+        "api-01",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.007500168838972409,
+        -0.0010352533580365267,
+        0.05819119698631542
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "aws_77c1ca",
+      "intercept": -2.40254129469851,
+      "seed": 0,
+      "test_anomalies": 528,
+      "test_points": 11648,
+      "train_anomalies": 8786,
+      "train_points": 86330,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.00764061771126589,
+        -0.0010280978770800262,
+        0.05606140078839618
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "aws_825cc2",
+      "intercept": -2.4210062226001483,
+      "seed": 0,
+      "test_anomalies": 738,
+      "test_points": 12552,
+      "train_anomalies": 8576,
+      "train_points": 85426,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.0050690181076831955,
+        -0.0007270087824161306,
+        0.052229598522405336
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "aws_c6585a",
+      "intercept": -2.449243563956042,
+      "seed": 0,
+      "test_anomalies": 1488,
+      "test_points": 18144,
+      "train_anomalies": 7826,
+      "train_points": 79834,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.020415720418539632,
+        -0.0019574319310535007,
+        0.021424794233981526
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "nyc_taxi",
+      "intercept": -2.4262563480294568,
+      "seed": 0,
+      "test_anomalies": 2211,
+      "test_points": 21900,
+      "train_anomalies": 7103,
+      "train_points": 76078,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.008116482807732925,
+        -0.0010596011395510216,
+        0.05640993606562585
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "outbound-10",
+      "intercept": -2.500263405707752,
+      "seed": 0,
+      "test_anomalies": 401,
+      "test_points": 2002,
+      "train_anomalies": 8913,
+      "train_points": 95976,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.009205010390937608,
+        -0.0011360346701844606,
+        0.05233158623864207
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "outbound-13",
+      "intercept": -2.4879116465840605,
+      "seed": 0,
+      "test_anomalies": 481,
+      "test_points": 2170,
+      "train_anomalies": 8833,
+      "train_points": 95808,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.035225362591054035,
+        0.049696204628613516,
+        0.19996778874896937
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "outbound-22",
+      "intercept": -2.7829360660532165,
+      "seed": 0,
+      "test_anomalies": 178,
+      "test_points": 1530,
+      "train_anomalies": 9136,
+      "train_points": 96448,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.008710725032419436,
+        -0.001094202204564693,
+        0.054723539049394504
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "purchase-02",
+      "intercept": -2.506725206787417,
+      "seed": 0,
+      "test_anomalies": 605,
+      "test_points": 3765,
+      "train_anomalies": 8709,
+      "train_points": 94213,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.005129723772751998,
+        -0.0007685978237688817,
+        0.056069643050525406
+      ],
+      "composition": "learned",
+      "fit_seed": 0,
+      "held_out": "purchase-03",
+      "intercept": -2.500225154709016,
+      "seed": 0,
+      "test_anomalies": 700,
+      "test_points": 4500,
+      "train_anomalies": 8614,
+      "train_points": 93478,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.010672887881683695,
+        0.009645565594982156,
+        0.12065644759980264
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "api-01",
+      "intercept": -2.6041896793013444,
+      "seed": 1,
+      "test_anomalies": 712,
+      "test_points": 4575,
+      "train_anomalies": 8602,
+      "train_points": 93403,
+      "train_sources": [
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.007566761062726205,
+        0.009993920597038651,
+        0.07351645042018518
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "aws_24ae8d",
+      "intercept": -2.509957914287537,
+      "seed": 1,
+      "test_anomalies": 1272,
+      "test_points": 15192,
+      "train_anomalies": 8042,
+      "train_points": 82786,
+      "train_sources": [
+        "api-01",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.00831587509159074,
+        0.011062384819242125,
+        0.07907154046005356
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "aws_77c1ca",
+      "intercept": -2.445521673356227,
+      "seed": 1,
+      "test_anomalies": 528,
+      "test_points": 11648,
+      "train_anomalies": 8786,
+      "train_points": 86330,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.007755597043854368,
+        0.010185017923097615,
+        0.0754455409420343
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "aws_825cc2",
+      "intercept": -2.4589768807540806,
+      "seed": 1,
+      "test_anomalies": 738,
+      "test_points": 12552,
+      "train_anomalies": 8576,
+      "train_points": 85426,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.0073895456809925575,
+        0.00974091603041345,
+        0.0700526101151266
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "aws_c6585a",
+      "intercept": -2.4956175856402782,
+      "seed": 1,
+      "test_anomalies": 1488,
+      "test_points": 18144,
+      "train_anomalies": 7826,
+      "train_points": 79834,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.004706011147333381,
+        0.007312263419012033,
+        0.04966222645248689
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "nyc_taxi",
+      "intercept": -2.461544993241803,
+      "seed": 1,
+      "test_anomalies": 2211,
+      "test_points": 21900,
+      "train_anomalies": 7103,
+      "train_points": 76078,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.007941702958038442,
+        0.010748104294127162,
+        0.07648503101573759
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "outbound-10",
+      "intercept": -2.540193549931955,
+      "seed": 1,
+      "test_anomalies": 401,
+      "test_points": 2002,
+      "train_anomalies": 8913,
+      "train_points": 95976,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.007860858585440207,
+        0.009706073107225906,
+        0.08028630405870762
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "outbound-13",
+      "intercept": -2.5382329072032084,
+      "seed": 1,
+      "test_anomalies": 481,
+      "test_points": 2170,
+      "train_anomalies": 8833,
+      "train_points": 95808,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.014227894981178324,
+        0.15168273436472846,
+        0.07849949949399412
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "outbound-22",
+      "intercept": -2.724476499590596,
+      "seed": 1,
+      "test_anomalies": 178,
+      "test_points": 1530,
+      "train_anomalies": 9136,
+      "train_points": 96448,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.007749360869586111,
+        0.010572901330704994,
+        0.0750143706214308
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "purchase-02",
+      "intercept": -2.5468749644048563,
+      "seed": 1,
+      "test_anomalies": 605,
+      "test_points": 3765,
+      "train_anomalies": 8709,
+      "train_points": 94213,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.007366202450159105,
+        0.009633398856270348,
+        0.07335547447944812
+      ],
+      "composition": "learned",
+      "fit_seed": 1,
+      "held_out": "purchase-03",
+      "intercept": -2.538623305653074,
+      "seed": 1,
+      "test_anomalies": 700,
+      "test_points": 4500,
+      "train_anomalies": 8614,
+      "train_points": 93478,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.020736304897664246,
+        0.0969630821231371,
+        0.04308063537299448
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "api-01",
+      "intercept": -2.5582002766790395,
+      "seed": 2,
+      "test_anomalies": 712,
+      "test_points": 4575,
+      "train_anomalies": 8602,
+      "train_points": 93403,
+      "train_sources": [
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.017857389998352156,
+        0.08344307356897875,
+        0.03964466900878513
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "aws_24ae8d",
+      "intercept": -2.5116736171263,
+      "seed": 2,
+      "test_anomalies": 1272,
+      "test_points": 15192,
+      "train_anomalies": 8042,
+      "train_points": 82786,
+      "train_sources": [
+        "api-01",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.02129991409728693,
+        0.09961919300788054,
+        0.042316019123156336
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "aws_77c1ca",
+      "intercept": -2.464569086942091,
+      "seed": 2,
+      "test_anomalies": 528,
+      "test_points": 11648,
+      "train_anomalies": 8786,
+      "train_points": 86330,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.01836283037907346,
+        0.08574978416649855,
+        0.041045675592671686
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "aws_825cc2",
+      "intercept": -2.469942929463837,
+      "seed": 2,
+      "test_anomalies": 738,
+      "test_points": 12552,
+      "train_anomalies": 8576,
+      "train_points": 85426,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.016872454885605227,
+        0.07878408193808781,
+        0.0384479869452613
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "aws_c6585a",
+      "intercept": -2.4960389074905827,
+      "seed": 2,
+      "test_anomalies": 1488,
+      "test_points": 18144,
+      "train_anomalies": 7826,
+      "train_points": 79834,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.014649047947615654,
+        0.06949002848728564,
+        0.024101656682028412
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "nyc_taxi",
+      "intercept": -2.469593033896115,
+      "seed": 2,
+      "test_anomalies": 2211,
+      "test_points": 21900,
+      "train_anomalies": 7103,
+      "train_points": 76078,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.020359794433810422,
+        0.09518743131037063,
+        0.04258699612274272
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "outbound-10",
+      "intercept": -2.55934214469282,
+      "seed": 2,
+      "test_anomalies": 401,
+      "test_points": 2002,
+      "train_anomalies": 8913,
+      "train_points": 95976,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.02027123055099532,
+        0.09494982992524749,
+        0.03967791299401401
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "outbound-13",
+      "intercept": -2.5483293996674234,
+      "seed": 2,
+      "test_anomalies": 481,
+      "test_points": 2170,
+      "train_anomalies": 8833,
+      "train_points": 95808,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.03892411676379004,
+        0.11874566292265806,
+        0.1301967582364123
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "outbound-22",
+      "intercept": -2.729502038363037,
+      "seed": 2,
+      "test_anomalies": 178,
+      "test_points": 1530,
+      "train_anomalies": 9136,
+      "train_points": 96448,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.019390754286976685,
+        0.09067164142444617,
+        0.041249548238962305
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "purchase-02",
+      "intercept": -2.5622277023002735,
+      "seed": 2,
+      "test_anomalies": 605,
+      "test_points": 3765,
+      "train_anomalies": 8709,
+      "train_points": 94213,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.020905679269541663,
+        0.09790980322610172,
+        0.04039222668277614
+      ],
+      "composition": "learned",
+      "fit_seed": 2,
+      "held_out": "purchase-03",
+      "intercept": -2.5619971237295984,
+      "seed": 2,
+      "test_anomalies": 700,
+      "test_points": 4500,
+      "train_anomalies": 8614,
+      "train_points": 93478,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.590522916262667e-05,
+        0.029368862991913786,
+        0.28857631835928516
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "api-01",
+      "intercept": -2.8644250150586177,
+      "seed": 0,
+      "test_anomalies": 712,
+      "test_points": 4575,
+      "train_anomalies": 8602,
+      "train_points": 93403,
+      "train_sources": [
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -6.654024778156151e-05,
+        0.02456169231330186,
+        0.3326011036194327
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_24ae8d",
+      "intercept": -2.9149841238374186,
+      "seed": 0,
+      "test_anomalies": 1272,
+      "test_points": 15192,
+      "train_anomalies": 8042,
+      "train_points": 82786,
+      "train_sources": [
+        "api-01",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -9.934367078942889e-05,
+        0.028470064618297958,
+        0.4637622957621752
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_77c1ca",
+      "intercept": -3.0337627713911375,
+      "seed": 0,
+      "test_anomalies": 528,
+      "test_points": 11648,
+      "train_anomalies": 8786,
+      "train_points": 86330,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -8.505981701111757e-05,
+        0.030117841598774602,
+        0.3247314901664393
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_825cc2",
+      "intercept": -2.8271986574448476,
+      "seed": 0,
+      "test_anomalies": 738,
+      "test_points": 12552,
+      "train_anomalies": 8576,
+      "train_points": 85426,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -5.3621091041789715e-05,
+        0.0234469908346422,
+        0.2646550888533741
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_c6585a",
+      "intercept": -2.7793308293549464,
+      "seed": 0,
+      "test_anomalies": 1488,
+      "test_points": 18144,
+      "train_anomalies": 7826,
+      "train_points": 79834,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.039480581082451e-05,
+        0.031963366224725856,
+        0.20362753237197684
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "nyc_taxi",
+      "intercept": -2.70229164745132,
+      "seed": 0,
+      "test_anomalies": 2211,
+      "test_points": 21900,
+      "train_anomalies": 7103,
+      "train_points": 76078,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.445912347607667e-05,
+        0.02811909881482303,
+        0.3061742162286532
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "outbound-10",
+      "intercept": -2.8890041399082165,
+      "seed": 0,
+      "test_anomalies": 401,
+      "test_points": 2002,
+      "train_anomalies": 8913,
+      "train_points": 95976,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.974596038138037e-05,
+        0.030130056821436553,
+        0.29897241999911744
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "outbound-13",
+      "intercept": -2.870086959665947,
+      "seed": 0,
+      "test_anomalies": 481,
+      "test_points": 2170,
+      "train_anomalies": 8833,
+      "train_points": 95808,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.01174089972515359,
+        0.06937924711417884,
+        0.2907424179035416
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "outbound-22",
+      "intercept": -2.927339700575896,
+      "seed": 0,
+      "test_anomalies": 178,
+      "test_points": 1530,
+      "train_anomalies": 9136,
+      "train_points": 96448,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.625066076675764e-05,
+        0.028777193669773275,
+        0.3045725290410316
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "purchase-02",
+      "intercept": -2.8875327426186748,
+      "seed": 0,
+      "test_anomalies": 605,
+      "test_points": 3765,
+      "train_anomalies": 8709,
+      "train_points": 94213,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.671139915882737e-05,
+        0.028962870207423264,
+        0.3043641574851033
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "purchase-03",
+      "intercept": -2.895580385940897,
+      "seed": 0,
+      "test_anomalies": 700,
+      "test_points": 4500,
+      "train_anomalies": 8614,
+      "train_points": 93478,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.590522916262667e-05,
+        0.029368862991913786,
+        0.28857631835928516
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "api-01",
+      "intercept": -2.8644250150586177,
+      "seed": 1,
+      "test_anomalies": 712,
+      "test_points": 4575,
+      "train_anomalies": 8602,
+      "train_points": 93403,
+      "train_sources": [
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -6.654024778156151e-05,
+        0.02456169231330186,
+        0.3326011036194327
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_24ae8d",
+      "intercept": -2.9149841238374186,
+      "seed": 1,
+      "test_anomalies": 1272,
+      "test_points": 15192,
+      "train_anomalies": 8042,
+      "train_points": 82786,
+      "train_sources": [
+        "api-01",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -9.934367078942889e-05,
+        0.028470064618297958,
+        0.4637622957621752
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_77c1ca",
+      "intercept": -3.0337627713911375,
+      "seed": 1,
+      "test_anomalies": 528,
+      "test_points": 11648,
+      "train_anomalies": 8786,
+      "train_points": 86330,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -8.505981701111757e-05,
+        0.030117841598774602,
+        0.3247314901664393
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_825cc2",
+      "intercept": -2.8271986574448476,
+      "seed": 1,
+      "test_anomalies": 738,
+      "test_points": 12552,
+      "train_anomalies": 8576,
+      "train_points": 85426,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -5.3621091041789715e-05,
+        0.0234469908346422,
+        0.2646550888533741
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_c6585a",
+      "intercept": -2.7793308293549464,
+      "seed": 1,
+      "test_anomalies": 1488,
+      "test_points": 18144,
+      "train_anomalies": 7826,
+      "train_points": 79834,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.039480581082451e-05,
+        0.031963366224725856,
+        0.20362753237197684
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "nyc_taxi",
+      "intercept": -2.70229164745132,
+      "seed": 1,
+      "test_anomalies": 2211,
+      "test_points": 21900,
+      "train_anomalies": 7103,
+      "train_points": 76078,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.445912347607667e-05,
+        0.02811909881482303,
+        0.3061742162286532
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "outbound-10",
+      "intercept": -2.8890041399082165,
+      "seed": 1,
+      "test_anomalies": 401,
+      "test_points": 2002,
+      "train_anomalies": 8913,
+      "train_points": 95976,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.974596038138037e-05,
+        0.030130056821436553,
+        0.29897241999911744
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "outbound-13",
+      "intercept": -2.870086959665947,
+      "seed": 1,
+      "test_anomalies": 481,
+      "test_points": 2170,
+      "train_anomalies": 8833,
+      "train_points": 95808,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.01174089972515359,
+        0.06937924711417884,
+        0.2907424179035416
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "outbound-22",
+      "intercept": -2.927339700575896,
+      "seed": 1,
+      "test_anomalies": 178,
+      "test_points": 1530,
+      "train_anomalies": 9136,
+      "train_points": 96448,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.625066076675764e-05,
+        0.028777193669773275,
+        0.3045725290410316
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "purchase-02",
+      "intercept": -2.8875327426186748,
+      "seed": 1,
+      "test_anomalies": 605,
+      "test_points": 3765,
+      "train_anomalies": 8709,
+      "train_points": 94213,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.671139915882737e-05,
+        0.028962870207423264,
+        0.3043641574851033
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "purchase-03",
+      "intercept": -2.895580385940897,
+      "seed": 1,
+      "test_anomalies": 700,
+      "test_points": 4500,
+      "train_anomalies": 8614,
+      "train_points": 93478,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.590522916262667e-05,
+        0.029368862991913786,
+        0.28857631835928516
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "api-01",
+      "intercept": -2.8644250150586177,
+      "seed": 2,
+      "test_anomalies": 712,
+      "test_points": 4575,
+      "train_anomalies": 8602,
+      "train_points": 93403,
+      "train_sources": [
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -6.654024778156151e-05,
+        0.02456169231330186,
+        0.3326011036194327
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_24ae8d",
+      "intercept": -2.9149841238374186,
+      "seed": 2,
+      "test_anomalies": 1272,
+      "test_points": 15192,
+      "train_anomalies": 8042,
+      "train_points": 82786,
+      "train_sources": [
+        "api-01",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -9.934367078942889e-05,
+        0.028470064618297958,
+        0.4637622957621752
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_77c1ca",
+      "intercept": -3.0337627713911375,
+      "seed": 2,
+      "test_anomalies": 528,
+      "test_points": 11648,
+      "train_anomalies": 8786,
+      "train_points": 86330,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -8.505981701111757e-05,
+        0.030117841598774602,
+        0.3247314901664393
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_825cc2",
+      "intercept": -2.8271986574448476,
+      "seed": 2,
+      "test_anomalies": 738,
+      "test_points": 12552,
+      "train_anomalies": 8576,
+      "train_points": 85426,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -5.3621091041789715e-05,
+        0.0234469908346422,
+        0.2646550888533741
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "aws_c6585a",
+      "intercept": -2.7793308293549464,
+      "seed": 2,
+      "test_anomalies": 1488,
+      "test_points": 18144,
+      "train_anomalies": 7826,
+      "train_points": 79834,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.039480581082451e-05,
+        0.031963366224725856,
+        0.20362753237197684
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "nyc_taxi",
+      "intercept": -2.70229164745132,
+      "seed": 2,
+      "test_anomalies": 2211,
+      "test_points": 21900,
+      "train_anomalies": 7103,
+      "train_points": 76078,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.445912347607667e-05,
+        0.02811909881482303,
+        0.3061742162286532
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "outbound-10",
+      "intercept": -2.8890041399082165,
+      "seed": 2,
+      "test_anomalies": 401,
+      "test_points": 2002,
+      "train_anomalies": 8913,
+      "train_points": 95976,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.974596038138037e-05,
+        0.030130056821436553,
+        0.29897241999911744
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "outbound-13",
+      "intercept": -2.870086959665947,
+      "seed": 2,
+      "test_anomalies": 481,
+      "test_points": 2170,
+      "train_anomalies": 8833,
+      "train_points": 95808,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.01174089972515359,
+        0.06937924711417884,
+        0.2907424179035416
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "outbound-22",
+      "intercept": -2.927339700575896,
+      "seed": 2,
+      "test_anomalies": 178,
+      "test_points": 1530,
+      "train_anomalies": 9136,
+      "train_points": 96448,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.625066076675764e-05,
+        0.028777193669773275,
+        0.3045725290410316
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "purchase-02",
+      "intercept": -2.8875327426186748,
+      "seed": 2,
+      "test_anomalies": 605,
+      "test_points": 3765,
+      "train_anomalies": 8709,
+      "train_points": 94213,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -7.671139915882737e-05,
+        0.028962870207423264,
+        0.3043641574851033
+      ],
+      "composition": "no_training",
+      "fit_seed": 0,
+      "held_out": "purchase-03",
+      "intercept": -2.895580385940897,
+      "seed": 2,
+      "test_anomalies": 700,
+      "test_points": 4500,
+      "train_anomalies": 8614,
+      "train_points": 93478,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02"
+      ]
+    },
+    {
+      "coefficients": [
+        0.02293067886118315,
+        -0.0008058681280215576,
+        0.0074215456567773685,
+        0.2646847068846708
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "api-01",
+      "intercept": -2.8485512537533775,
+      "seed": 0,
+      "test_anomalies": 712,
+      "test_points": 4575,
+      "train_anomalies": 8602,
+      "train_points": 93403,
+      "train_sources": [
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.015899953895327827,
+        -0.00047292631381965703,
+        0.0040836890563105245,
+        0.30915957833287067
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "aws_24ae8d",
+      "intercept": -2.895525863909758,
+      "seed": 0,
+      "test_anomalies": 1272,
+      "test_points": 15192,
+      "train_anomalies": 8042,
+      "train_points": 82786,
+      "train_sources": [
+        "api-01",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.014071921973344273,
+        -0.00041992175409934706,
+        0.008560203707646616,
+        0.4475345122467193
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "aws_77c1ca",
+      "intercept": -3.0188026232853336,
+      "seed": 0,
+      "test_anomalies": 528,
+      "test_points": 11648,
+      "train_anomalies": 8786,
+      "train_points": 86330,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.01588395054592246,
+        -0.00048802731321475706,
+        0.0074221670337084435,
+        0.30298753997820366
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "aws_825cc2",
+      "intercept": -2.8151875448279355,
+      "seed": 0,
+      "test_anomalies": 738,
+      "test_points": 12552,
+      "train_anomalies": 8576,
+      "train_points": 85426,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.016022050021492963,
+        -0.0004731154248065596,
+        0.00175810811314662,
+        0.23868647021244904
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "aws_c6585a",
+      "intercept": -2.755985767817416,
+      "seed": 0,
+      "test_anomalies": 1488,
+      "test_points": 18144,
+      "train_anomalies": 7826,
+      "train_points": 79834,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.015707958399173917,
+        -0.00048433932242217134,
+        0.00884032502928606,
+        0.17987407884203696
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "nyc_taxi",
+      "intercept": -2.674605355091696,
+      "seed": 0,
+      "test_anomalies": 2211,
+      "test_points": 21900,
+      "train_anomalies": 7103,
+      "train_points": 76078,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.016800017289930268,
+        -0.0005149030990107396,
+        0.007082349490906122,
+        0.28339240439490077
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "outbound-10",
+      "intercept": -2.869910383460602,
+      "seed": 0,
+      "test_anomalies": 401,
+      "test_points": 2002,
+      "train_anomalies": 8913,
+      "train_points": 95976,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.016804119310024748,
+        -0.0005194394549285034,
+        0.008464993504410628,
+        0.2766885484270827
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "outbound-13",
+      "intercept": -2.850269071505345,
+      "seed": 0,
+      "test_anomalies": 481,
+      "test_points": 2170,
+      "train_anomalies": 8833,
+      "train_points": 95808,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.003826940041469657,
+        0.06361828054319814,
+        0.06100384169153512,
+        0.22477800543788357
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "outbound-22",
+      "intercept": -2.936006785714695,
+      "seed": 0,
+      "test_anomalies": 178,
+      "test_points": 1530,
+      "train_anomalies": 9136,
+      "train_points": 96448,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.017220279330639077,
+        -0.000532758099601281,
+        0.007407773701326872,
+        0.279680143097161
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "purchase-02",
+      "intercept": -2.867120318613754,
+      "seed": 0,
+      "test_anomalies": 605,
+      "test_points": 3765,
+      "train_anomalies": 8709,
+      "train_points": 94213,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.014683423882038518,
+        -0.0004266082877195612,
+        0.008349373403691877,
+        0.28310993843945986
+      ],
+      "composition": "mixed",
+      "fit_seed": 0,
+      "held_out": "purchase-03",
+      "intercept": -2.8711102110924935,
+      "seed": 0,
+      "test_anomalies": 700,
+      "test_points": 4500,
+      "train_anomalies": 8614,
+      "train_points": 93478,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02"
+      ]
+    },
+    {
+      "coefficients": [
+        0.0015371951498938398,
+        -4.3821534404633074e-05,
+        0.017346536112830806,
+        0.2872419384543863
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "api-01",
+      "intercept": -2.8488727499786535,
+      "seed": 1,
+      "test_anomalies": 712,
+      "test_points": 4575,
+      "train_anomalies": 8602,
+      "train_points": 93403,
+      "train_sources": [
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.0018648044661210403,
+        -7.267361852570862e-05,
+        0.01356124157012133,
+        0.328643236621906
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "aws_24ae8d",
+      "intercept": -2.9008320258255536,
+      "seed": 1,
+      "test_anomalies": 1272,
+      "test_points": 15192,
+      "train_anomalies": 8042,
+      "train_points": 82786,
+      "train_sources": [
+        "api-01",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.0014442765496418734,
+        -4.1387183529561715e-05,
+        0.015163893167344863,
+        0.46195260932488025
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "aws_77c1ca",
+      "intercept": -3.0167910313708184,
+      "seed": 1,
+      "test_anomalies": 528,
+      "test_points": 11648,
+      "train_anomalies": 8786,
+      "train_points": 86330,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.0017786894103717947,
+        -7.586225650582985e-05,
+        0.01627403887260855,
+        0.32155830304739075
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "aws_825cc2",
+      "intercept": -2.813637313867452,
+      "seed": 1,
+      "test_anomalies": 738,
+      "test_points": 12552,
+      "train_anomalies": 8576,
+      "train_points": 85426,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.0020361279249068126,
+        -8.691476704747044e-05,
+        0.012997220453681598,
+        0.2593603236889293
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "aws_c6585a",
+      "intercept": -2.7648426305490363,
+      "seed": 1,
+      "test_anomalies": 1488,
+      "test_points": 18144,
+      "train_anomalies": 7826,
+      "train_points": 79834,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.001757978029429715,
+        -6.773174411578492e-05,
+        0.018912572329968142,
+        0.19906095589926448
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "nyc_taxi",
+      "intercept": -2.6815207917925554,
+      "seed": 1,
+      "test_anomalies": 2211,
+      "test_points": 21900,
+      "train_anomalies": 7103,
+      "train_points": 76078,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.00195195892555646,
+        -8.710417618313016e-05,
+        0.015851598731378272,
+        0.30219417085365147
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "outbound-10",
+      "intercept": -2.872197732673651,
+      "seed": 1,
+      "test_anomalies": 401,
+      "test_points": 2002,
+      "train_anomalies": 8913,
+      "train_points": 95976,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.0019444702577193734,
+        -9.04364331599264e-05,
+        0.01706274845283466,
+        0.2951871871415766
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "outbound-13",
+      "intercept": -2.851941429183069,
+      "seed": 1,
+      "test_anomalies": 481,
+      "test_points": 2170,
+      "train_anomalies": 8833,
+      "train_points": 95808,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.00606304307864579,
+        0.06746710974324996,
+        0.05360021147967208,
+        0.22199691515605222
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "outbound-22",
+      "intercept": -2.9256655928660833,
+      "seed": 1,
+      "test_anomalies": 178,
+      "test_points": 1530,
+      "train_anomalies": 9136,
+      "train_points": 96448,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.001990081867247674,
+        -9.251789162448276e-05,
+        0.01619801408783778,
+        0.30024274833289416
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "purchase-02",
+      "intercept": -2.8699642163860437,
+      "seed": 1,
+      "test_anomalies": 605,
+      "test_points": 3765,
+      "train_anomalies": 8709,
+      "train_points": 94213,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.001820604722336966,
+        -7.208967414989809e-05,
+        0.01652789737686237,
+        0.30081983630534265
+      ],
+      "composition": "mixed",
+      "fit_seed": 1,
+      "held_out": "purchase-03",
+      "intercept": -2.8782416878861574,
+      "seed": 1,
+      "test_anomalies": 700,
+      "test_points": 4500,
+      "train_anomalies": 8614,
+      "train_points": 93478,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02"
+      ]
+    },
+    {
+      "coefficients": [
+        8.859990750871101e-05,
+        0.0004240082109088029,
+        0.01872233832430098,
+        0.2887412280028086
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "api-01",
+      "intercept": -2.8490973780866637,
+      "seed": 2,
+      "test_anomalies": 712,
+      "test_points": 4575,
+      "train_anomalies": 8602,
+      "train_points": 93403,
+      "train_sources": [
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        8.763221795620296e-05,
+        0.0005622988953409974,
+        0.014693792983945046,
+        0.3315884688642008
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "aws_24ae8d",
+      "intercept": -2.901033666700704,
+      "seed": 2,
+      "test_anomalies": 1272,
+      "test_points": 15192,
+      "train_anomalies": 8042,
+      "train_points": 82786,
+      "train_sources": [
+        "api-01",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        0.00010865294963578527,
+        0.0003401427853677496,
+        0.016615573501701626,
+        0.4638775067826129
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "aws_77c1ca",
+      "intercept": -3.0174556938828223,
+      "seed": 2,
+      "test_anomalies": 528,
+      "test_points": 11648,
+      "train_anomalies": 8786,
+      "train_points": 86330,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        8.22199080935956e-05,
+        0.0004901327677370667,
+        0.01773267033194469,
+        0.3243469270565993
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "aws_825cc2",
+      "intercept": -2.813619644290984,
+      "seed": 2,
+      "test_anomalies": 738,
+      "test_points": 12552,
+      "train_anomalies": 8576,
+      "train_points": 85426,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        5.5625872078193036e-05,
+        0.0007423951761934036,
+        0.013659401823878986,
+        0.2624613454157924
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "aws_c6585a",
+      "intercept": -2.7637030757083147,
+      "seed": 2,
+      "test_anomalies": 1488,
+      "test_points": 18144,
+      "train_anomalies": 7826,
+      "train_points": 79834,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        7.311490005819881e-05,
+        0.0005281963944395356,
+        0.020231004687782772,
+        0.20235248121015137
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "nyc_taxi",
+      "intercept": -2.682491688052786,
+      "seed": 2,
+      "test_anomalies": 2211,
+      "test_points": 21900,
+      "train_anomalies": 7103,
+      "train_points": 76078,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        8.19558256183092e-05,
+        0.0005774244287897575,
+        0.01704335093939232,
+        0.3051828761677486
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "outbound-10",
+      "intercept": -2.8725568830179764,
+      "seed": 2,
+      "test_anomalies": 401,
+      "test_points": 2002,
+      "train_anomalies": 8913,
+      "train_points": 95976,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        8.25504407545986e-05,
+        0.0005496204373191589,
+        0.018371301566811524,
+        0.2982748504029331
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "outbound-13",
+      "intercept": -2.8526277664807997,
+      "seed": 2,
+      "test_anomalies": 481,
+      "test_points": 2170,
+      "train_anomalies": 8833,
+      "train_points": 95808,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-22",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        -0.01075347268440514,
+        0.09162824539961371,
+        0.05829391770541683,
+        0.20720950753014022
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "outbound-22",
+      "intercept": -2.943108585520112,
+      "seed": 2,
+      "test_anomalies": 178,
+      "test_points": 1530,
+      "train_anomalies": 9136,
+      "train_points": 96448,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "purchase-02",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        8.18106397877369e-05,
+        0.0005797516786175336,
+        0.0174207775871553,
+        0.30354920432535937
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "purchase-02",
+      "intercept": -2.870535501616223,
+      "seed": 2,
+      "test_anomalies": 605,
+      "test_points": 3765,
+      "train_anomalies": 8709,
+      "train_points": 94213,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-03"
+      ]
+    },
+    {
+      "coefficients": [
+        8.433599739592858e-05,
+        0.0005309762036898381,
+        0.017785676334260918,
+        0.3036381877262297
+      ],
+      "composition": "mixed",
+      "fit_seed": 2,
+      "held_out": "purchase-03",
+      "intercept": -2.878860466633108,
+      "seed": 2,
+      "test_anomalies": 700,
+      "test_points": 4500,
+      "train_anomalies": 8614,
+      "train_points": 93478,
+      "train_sources": [
+        "api-01",
+        "aws_24ae8d",
+        "aws_77c1ca",
+        "aws_825cc2",
+        "aws_c6585a",
+        "nyc_taxi",
+        "outbound-10",
+        "outbound-13",
+        "outbound-22",
+        "purchase-02"
+      ]
+    }
+  ]
+}

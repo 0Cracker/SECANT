@@ -1,0 +1,117 @@
+[
+  {
+    "key": "level_shift",
+    "stat": "stat_hybrid_fisher",
+    "deep": "mixed__fuse_fisher",
+    "stat_pr_auc": 0.6987367868584988,
+    "deep_pr_auc": 0.8843558627464421,
+    "difference": -0.18561907588794324,
+    "paired_difference": -0.18561907588794324,
+    "paired_ci95": [
+      -0.2561212295393779,
+      -0.10271784361948753
+    ],
+    "paired_sources": 9,
+    "series_id": "app1-07__level_shift",
+    "event_id": "3",
+    "seed": 0,
+    "start": 453,
+    "stop": 461,
+    "cutoffs": {
+      "stat_hybrid_fisher": 18.690313984759108,
+      "mixed__fuse_fisher": 23.93759391688753
+    },
+    "maxima": {
+      "stat_hybrid_fisher": 18.223876482127444,
+      "mixed__fuse_fisher": 137.40912552936476
+    },
+    "hits": {
+      "stat_hybrid_fisher": false,
+      "mixed__fuse_fisher": true
+    },
+    "injection": {
+      "length_samples": 8,
+      "strength": 2.6,
+      "taper_hours": 1
+    },
+    "peak_diagnostics": {
+      "stat_hybrid_fisher": {
+        "peak_index": 455,
+        "window_steps": 24,
+        "fisher_contributions": {
+          "rolling_z": 0.3277757102102333,
+          "stl_resid": 14.876284137743077,
+          "rolling_stats": 3.0198166341741346
+        }
+      },
+      "mixed__fuse_fisher": {
+        "peak_index": 455,
+        "window_steps": 24,
+        "fisher_contributions": {
+          "lstm": 35.84719350430872,
+          "context_lstm_calendar": 31.348150872872576,
+          "segment_statistics": 6.711470015170796,
+          "calendar_median": 63.50231113701267
+        }
+      }
+    },
+    "figure": "results/stat_compare/figures/level_shift.png"
+  },
+  {
+    "key": "amplitude_reduction",
+    "stat": "rolling_stats",
+    "deep": "mixed__fuse_fisher",
+    "stat_pr_auc": 0.8308989200743616,
+    "deep_pr_auc": 0.6526411928943953,
+    "difference": 0.17825772717996635,
+    "paired_difference": 0.17825772717996635,
+    "paired_ci95": [
+      0.13228077370488994,
+      0.23284710496952987
+    ],
+    "paired_sources": 9,
+    "series_id": "aws_ac20cd__amplitude_reduction",
+    "event_id": "5",
+    "seed": 0,
+    "start": 1789,
+    "stop": 1861,
+    "cutoffs": {
+      "rolling_stats": 0.6081979929891985,
+      "mixed__fuse_fisher": 24.395056727511804
+    },
+    "maxima": {
+      "rolling_stats": 3.891929033518949,
+      "mixed__fuse_fisher": 24.237433200422235
+    },
+    "hits": {
+      "rolling_stats": true,
+      "mixed__fuse_fisher": false
+    },
+    "injection": {
+      "length_samples": 72,
+      "strength": 0.02,
+      "taper_hours": 1
+    },
+    "peak_diagnostics": {
+      "rolling_stats": {
+        "peak_index": 1824,
+        "window_steps": 24,
+        "recent_std": 0.012369836205830043,
+        "reference_std": 0.6061878845813069,
+        "level_term": 0.0212446541787124,
+        "dispersion_term": 3.891929033505672
+      },
+      "mixed__fuse_fisher": {
+        "peak_index": 1816,
+        "window_steps": 96,
+        "fisher_contributions": {
+          "lstm": 0.6601739438650819,
+          "context_lstm_calendar": 0.16305321526841612,
+          "segment_statistics": 16.029317000731872,
+          "calendar_median": 7.384889040556865
+        }
+      }
+    },
+    "figure": "results/stat_compare/figures/amplitude_reduction.png"
+  }
+]

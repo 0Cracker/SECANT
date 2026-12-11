@@ -1,0 +1,13 @@
+PASS synth_dev: 114 non-seasonal series files, identical file sets and bytes
+PASS synth_dev/events.csv: 453 non-seasonal rows, unchanged SHA-256 45f4e45fb573c45024f14801d7c9a86a6b6a7dde6b33a28fa57a7f62f9e03d4c
+PASS synth_dev/manifest.json: 114 non-seasonal rows, unchanged SHA-256 dc744b0db2e382458fb3938a04e0b94a93e4954123de01a98f4aac2cbeb8e844
+PASS synth_eval: 28 non-seasonal series files, identical file sets and bytes
+PASS synth_eval/events.csv: 381 non-seasonal rows, unchanged SHA-256 6b5a7288ad9e39ff43173bc8b7fb316ad556ceeed8dff35460911fbd9ba007f2
+PASS synth_eval/manifest.json: 28 non-seasonal rows, unchanged SHA-256 f95eef8a630946b88fb3b3ebbae6023ada2b85be80782aa809ed1356ecc6786c
+PASS synth_mixed: all 6 files unchanged
+PASS archived v2 and final v3 generator digests match their locks; all seven source digests match
+PASS seasonal dev: all 33 events match the frozen taper, end near the train mean and stay in the train range
+PASS seasonal eval: all 29 events match the frozen taper, end near the train mean and stay in the train range
+PASS contract data/eval/synth_dev: 123 series, 486 events
+PASS contract data/eval/synth_eval: 31 series, 410 events
+PASS all 18 report rows match the recorded detector scores; all added artifact links resolve

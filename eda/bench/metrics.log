@@ -1,0 +1,12 @@
+vus==0.0.7; scikit-learn==1.9.1
+partial {"VUS-PR": 0.6271053775432346, "PR-AUC": 0.6095238095238096, "Event Recall": 0.5, "FPR": 0.2}
+perfect {"VUS-PR": 1.0, "PR-AUC": 1.0, "Event Recall": 1.0, "FPR": 0.0}
+PASS: partial hit, perfect ranking, single-class inputs, invalid labels
+legacy partial: max absolute difference=0
+legacy disjoint: max absolute difference=0
+legacy edges: max absolute difference=0
+legacy nearby: max absolute difference=0
+legacy ties: max absolute difference=0
+legacy constant: max absolute difference=0
+legacy perfect: max absolute difference=0
+PASS: 28 legacy comparisons; max absolute difference=0

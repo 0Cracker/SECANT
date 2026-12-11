@@ -1,0 +1,111 @@
+{
+  "rolling_stats": {
+    "independent_raw64": {
+      "ci95": [
+        0.5854559307667825,
+        0.7354891037536293
+      ],
+      "sources": 9,
+      "value": 0.6561966942270625
+    },
+    "independent_standardized32": {
+      "ci95": [
+        0.5854559307667825,
+        0.7354891048356081
+      ],
+      "sources": 9,
+      "value": 0.6561967375062148
+    },
+    "independent_standardized64": {
+      "ci95": [
+        0.5854559307667825,
+        0.7354891037536293
+      ],
+      "sources": 9,
+      "value": 0.6561966942270625
+    },
+    "lead_raw64": {
+      "ci95": [
+        0.5854559307667825,
+        0.7354891048356081
+      ],
+      "sources": 9,
+      "value": 0.6561967375062148
+    },
+    "lead_standardized32": {
+      "ci95": [
+        0.5854559307667825,
+        0.7354891048356081
+      ],
+      "sources": 9,
+      "value": 0.6561967375062148
+    },
+    "series_with_ap_differences": {
+      "aws_cc0c53__amplitude_reduction": {
+        "independent_raw64": 0.9443502321275212,
+        "independent_standardized32": 0.9443510111522616,
+        "independent_standardized64": 0.9443502321275212,
+        "lead_raw64": 0.9443510111522616,
+        "lead_standardized32": 0.9443510111522616
+      }
+    }
+  },
+  "stl_resid": {
+    "independent_raw64": {
+      "ci95": [
+        0.5669873063953176,
+        0.739145324492959
+      ],
+      "sources": 9,
+      "value": 0.6558144909287992
+    },
+    "independent_standardized32": {
+      "ci95": [
+        0.5669873063953176,
+        0.739145324492959
+      ],
+      "sources": 9,
+      "value": 0.6558129048960382
+    },
+    "independent_standardized64": {
+      "ci95": [
+        0.5669873063953176,
+        0.739145324492959
+      ],
+      "sources": 9,
+      "value": 0.6558153229641575
+    },
+    "lead_raw64": {
+      "ci95": [
+        0.5669873063953176,
+        0.739145324492959
+      ],
+      "sources": 9,
+      "value": 0.6558144909287992
+    },
+    "lead_standardized32": {
+      "ci95": [
+        0.5669873063953176,
+        0.739145324492959
+      ],
+      "sources": 9,
+      "value": 0.6558137369313963
+    },
+    "series_with_ap_differences": {
+      "purchase-04__amplitude_reduction": {
+        "independent_raw64": 0.6022139294049923,
+        "independent_standardized32": 0.6021711065204427,
+        "independent_standardized64": 0.6022139294049924,
+        "lead_raw64": 0.6022139294049923,
+        "lead_standardized32": 0.6021711065204427
+      },
+      "purchase-04__level_shift": {
+        "independent_raw64": 0.7074169681019349,
+        "independent_standardized32": 0.707416968101935,
+        "independent_standardized64": 0.7074394330566056,
+        "lead_raw64": 0.7074169681019349,
+        "lead_standardized32": 0.7074394330566056
+      }
+    }
+  }
+}

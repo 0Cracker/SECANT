@@ -1,0 +1,5 @@
+TAB archive=1,990,510,896 bytes; univariate=1,635; remaining=0; ranges=0; transfer=0 bytes
+TAB stored 1,635 univariate series
+tab: 1,635 series, 57,627,687 samples, 13,989 events, 2.9444% anomalous samples
+tsb_ad: 870 series, 33,768,217 samples, 34,554 events, 2.7045% anomalous samples
+ucr: 250 series, 19,353,766 samples, 250 events, 0.2551% anomalous samples

@@ -1,0 +1,8 @@
+review_id,event,type,assessment,visual_read,reason
+1,da10a69f-d836-3baa-ad40-3e548ecf1fbd:3,Contextual,supported,Missing daytime peaks,관측값은 저활동 시간과 비슷하고 원래 기대되는 두 봉우리가 여러 시간 약해짐
+2,da10a69f-d836-3baa-ad40-3e548ecf1fbd:12,Contextual,supported,Missing daytime peaks,평상시 저점 수준이 이어져 같은 시간대의 두 봉우리가 사라지고 사건 뒤 정상 곡선을 다시 따름
+3,da10a69f-d836-3baa-ad40-3e548ecf1fbd:20,Contextual,uncertain,Short trough,같은 시간대보다 낮지만 직전과 직후의 작은 요동보다 낮은 수준이 연속해 국소 구간 통계로도 탐지할 여지가 있음
+4,da10a69f-d836-3baa-ad40-3e548ecf1fbd:26,Contextual,uncertain,Short trough,경계 점프는 정상 차분 범위에 있으나 안쪽이 직전 관측보다 더 낮고 평평해 국소 구간 탐지 가능성이 남음
+5,da10a69f-d836-3baa-ad40-3e548ecf1fbd:28,Contextual,uncertain,Trough near another event,시간대 기대보다 낮지만 시작 부근의 하락과 바로 뒤 별도 고변동 라벨이 가까워 국소 전이 여부를 보류
+6,da10a69f-d836-3baa-ad40-3e548ecf1fbd:33,Contextual,supported,Missing daytime peaks,앞뒤 정상일의 활동 상승에 비해 사건 안의 오랜 저수준이 시간대 기대와 어긋남
+7,da10a69f-d836-3baa-ad40-3e548ecf1fbd:49,Contextual,supported,Missing daytime peaks,test의 저수준은 평소 야간 관측에서도 보이지만 같은 시간대의 상승 구간을 따라가지 않음

@@ -1,0 +1,22 @@
+2026-12-10 12:22:52,554 INFO Ineligible synth_dev/api-01/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,556 INFO Ineligible synth_dev/api-01/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,558 INFO Ineligible synth_dev/nyc_taxi/mlp_ae at 30 min with latent=8: 2h
+2026-12-10 12:22:52,558 INFO Ineligible synth_dev/nyc_taxi/lstm_ae at 30 min with latent=8: 2h
+2026-12-10 12:22:52,558 INFO Ineligible synth_dev/outbound-13/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,559 INFO Ineligible synth_dev/outbound-13/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,559 INFO Ineligible synth_dev/purchase-03/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,559 INFO Ineligible synth_dev/purchase-03/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/api-01/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/api-01/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/app1-01/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/app1-01/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/app1-02/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/app1-02/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/app1-04/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/app1-04/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/app1-05/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/app1-05/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/app2-04/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,572 INFO Ineligible real_microsoft/app2-04/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:22:52,602 INFO partitions=229 ready=229 pending CPU=0 MPS=0
+2026-12-10 12:22:52,603 INFO Finished in 0.000s; failure records=0

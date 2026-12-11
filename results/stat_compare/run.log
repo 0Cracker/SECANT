@@ -1,0 +1,14 @@
+dev windows {'rolling_z': '24h', 'stl_resid': '2h', 'rolling_stats': '2h'}
+type                   Collective  Contextual  Point
+model                                               
+calendar_median             0.663       0.430  0.371
+context_lstm_calendar       0.711       0.464  0.655
+lstm                        0.677       0.400  0.667
+lstm_ae                     0.677       0.377  0.616
+mixed__fuse_fisher          0.771       0.444  0.622
+moving_average              0.620       0.371  0.670
+rolling_stats               0.656       0.285  0.037
+rolling_z                   0.592       0.333  0.517
+segment_statistics          0.733       0.310  0.189
+stat_hybrid_fisher          0.743       0.397  0.605
+stl_resid                   0.656       0.469  0.689

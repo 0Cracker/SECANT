@@ -1,0 +1,14 @@
+nyc_taxi: source rows [0, 5839); 0 days 00:30:00; train/val/test=3503/876/1460
+nyc_taxi: weekly cell counts [10, 11]; weekly cells used=336
+art_daily_small_noise: source rows [0, 4032); 0 days 00:05:00; train/val/test=2419/605/1008
+art_daily_small_noise: weekly cell counts [1, 2]; weekly cells used=0
+art_daily_small_noise/peak_missing: 1728 values; train percentiles [0.25, 59.65]; clean-full percentiles [0.27, 58.04]
+  difference: PR-AUC=0.380, Event Recall=0.000
+  moving_average: PR-AUC=0.367, Event Recall=0.000
+  calendar_median: PR-AUC=0.943, Event Recall=1.000
+nyc_taxi/day_profile_swap: 288 values; train percentiles [3.43, 77.70]; clean-full percentiles [3.65, 74.24]
+  difference: PR-AUC=0.053, Event Recall=0.000
+  moving_average: PR-AUC=0.059, Event Recall=0.000
+  calendar_median: PR-AUC=0.508, Event Recall=1.000
+seed=20261209; cases=42; events=144
+PASS: test-only placement, normal values unchanged, event labels, spike size, variance increase, contextual bounds, zero added boundary jumps and capped blend slopes and curvature, exact same-seed regeneration

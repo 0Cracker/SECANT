@@ -1,0 +1,198 @@
+{
+  "version": "2.0.0",
+  "sha256": "4bb80a2389660d6c80d6db52b19db7d6f7acde9c2dd6b42f69b9c09d9d195378",
+  "sources": {
+    "nyc_taxi": "e13c75fd9b41bc3bbb644650f9bf87fadde038389f35dcd63b591624faef4b83",
+    "api-01": "42b26a0c2ba91b8aba4f43be135017bd9e7a59d6d9c5015c74b10aa6e11c2ead",
+    "purchase-03": "3fe26a7b1bfc0c8aeef7627c7b67ffc6f9a80c35de2de42b296e9b62e77435ad",
+    "outbound-13": "187abfa849d96afc19c9cdc1cb3de7be72372120c4a54612c8f6a7d481b97af7",
+    "aws_24ae8d": "fd06d9aaf79f671700f6bfab8d62494c1bd88d73d6c6627263efb1fdf0d3c4de",
+    "aws_c6585a": "7af698951c761862dbcd442bb0645209f98bb3b02b243aa9b9ae7ee3d9350da1",
+    "art_daily_small_noise": "e03c48919aca9d0ab3ec253452eb6a5dbb9f5be44ee44067f676ed00853eef24"
+  },
+  "dev_seeds": [
+    47131,
+    47237,
+    47431
+  ],
+  "eval_seeds": [
+    84131,
+    84239,
+    84431
+  ],
+  "mixed_seeds": [
+    94217,
+    94321,
+    94421
+  ],
+  "recipes": {
+    "nyc_taxi": {
+      "global_spike": [
+        1,
+        5.0,
+        0
+      ],
+      "level_shift": [
+        8,
+        2.6,
+        1
+      ],
+      "amplitude_reduction": [
+        8,
+        0.05,
+        1
+      ],
+      "variance_increase": [
+        6,
+        3.0,
+        0
+      ],
+      "seasonal_removal": [
+        7,
+        1.5,
+        1
+      ],
+      "peak_missing": [
+        10,
+        0.65,
+        2
+      ],
+      "offpeak_peak": [
+        8,
+        0.6,
+        2
+      ],
+      "day_profile_swap": [
+        6,
+        0.25,
+        2
+      ]
+    },
+    "api-01": {
+      "global_spike": [
+        1,
+        5.0,
+        0
+      ],
+      "level_shift": [
+        8,
+        2.6,
+        1
+      ],
+      "amplitude_reduction": [
+        6,
+        0.02,
+        1
+      ],
+      "variance_increase": [
+        6,
+        3.0,
+        1
+      ],
+      "offpeak_peak": [
+        8,
+        0.6,
+        2
+      ]
+    },
+    "purchase-03": {
+      "global_spike": [
+        1,
+        5.0,
+        0
+      ],
+      "amplitude_reduction": [
+        6,
+        0.02,
+        1
+      ],
+      "variance_increase": [
+        5,
+        2.1,
+        1
+      ],
+      "seasonal_removal": [
+        8,
+        1.0,
+        1
+      ],
+      "peak_missing": [
+        10,
+        0.65,
+        2
+      ]
+    },
+    "outbound-13": {
+      "global_spike": [
+        1,
+        5.0,
+        0
+      ],
+      "level_shift": [
+        8,
+        2.6,
+        1
+      ],
+      "amplitude_reduction": [
+        6,
+        0.15,
+        1
+      ],
+      "variance_increase": [
+        4,
+        1.4,
+        1
+      ],
+      "seasonal_removal": [
+        7,
+        1.5,
+        1
+      ],
+      "peak_missing": [
+        10,
+        0.65,
+        2
+      ],
+      "offpeak_peak": [
+        8,
+        0.6,
+        2
+      ]
+    },
+    "aws_24ae8d": {
+      "global_spike": [
+        1,
+        5.0,
+        0
+      ],
+      "level_shift": [
+        4,
+        1.5,
+        1
+      ],
+      "amplitude_reduction": [
+        6,
+        0.02,
+        1
+      ]
+    },
+    "aws_c6585a": {
+      "global_spike": [
+        1,
+        5.0,
+        0
+      ],
+      "level_shift": [
+        6,
+        2.6,
+        1
+      ],
+      "amplitude_reduction": [
+        6,
+        0.02,
+        1
+      ]
+    },
+    "art_daily_small_noise": {}
+  }
+}

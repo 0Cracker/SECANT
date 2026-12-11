@@ -1,0 +1,246 @@
+{
+  "overlap_groups": [
+    {
+      "scope": "dataset",
+      "exclude_series_edge": false,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Collective",
+      "groups": 14
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": false,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Contextual",
+      "groups": 1
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": false,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Point",
+      "groups": 11
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": false,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Unclear",
+      "groups": 3
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": false,
+      "dataset": "real_nab",
+      "anomaly_type": "Collective",
+      "groups": 16
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": false,
+      "dataset": "real_nab",
+      "anomaly_type": "Contextual",
+      "groups": 3
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": false,
+      "dataset": "real_nab",
+      "anomaly_type": "Point",
+      "groups": 6
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": false,
+      "dataset": "real_nab",
+      "anomaly_type": "Unclear",
+      "groups": 8
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": true,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Collective",
+      "groups": 13
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": true,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Contextual",
+      "groups": 1
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": true,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Point",
+      "groups": 11
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": true,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Unclear",
+      "groups": 3
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": true,
+      "dataset": "real_nab",
+      "anomaly_type": "Collective",
+      "groups": 16
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": true,
+      "dataset": "real_nab",
+      "anomaly_type": "Contextual",
+      "groups": 3
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": true,
+      "dataset": "real_nab",
+      "anomaly_type": "Point",
+      "groups": 6
+    },
+    {
+      "scope": "dataset",
+      "exclude_series_edge": true,
+      "dataset": "real_nab",
+      "anomaly_type": "Unclear",
+      "groups": 8
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": false,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Collective",
+      "groups": 15
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": false,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Contextual",
+      "groups": 1
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": false,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Point",
+      "groups": 11
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": false,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Unclear",
+      "groups": 3
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": false,
+      "dataset": "real_nab",
+      "anomaly_type": "Collective",
+      "groups": 21
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": false,
+      "dataset": "real_nab",
+      "anomaly_type": "Contextual",
+      "groups": 3
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": false,
+      "dataset": "real_nab",
+      "anomaly_type": "Point",
+      "groups": 6
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": false,
+      "dataset": "real_nab",
+      "anomaly_type": "Unclear",
+      "groups": 8
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": true,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Collective",
+      "groups": 14
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": true,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Contextual",
+      "groups": 1
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": true,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Point",
+      "groups": 11
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": true,
+      "dataset": "real_microsoft",
+      "anomaly_type": "Unclear",
+      "groups": 3
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": true,
+      "dataset": "real_nab",
+      "anomaly_type": "Collective",
+      "groups": 21
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": true,
+      "dataset": "real_nab",
+      "anomaly_type": "Contextual",
+      "groups": 3
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": true,
+      "dataset": "real_nab",
+      "anomaly_type": "Point",
+      "groups": 6
+    },
+    {
+      "scope": "domain",
+      "exclude_series_edge": true,
+      "dataset": "real_nab",
+      "anomaly_type": "Unclear",
+      "groups": 8
+    }
+  ],
+  "resampling_totals": {
+    "ingress-02": {
+      "source_rows": 15840,
+      "coarse_rows": 3170,
+      "source_test_events": 1,
+      "coarse_test_events": 1
+    },
+    "machine-01": {
+      "source_rows": 20160,
+      "coarse_rows": 4034,
+      "source_test_events": 6,
+      "coarse_test_events": 5
+    }
+  },
+  "24ae8d": {
+    "normal_train_q99": 0.20199999999999999,
+    "test_normal_1_or_2_row_excursions": 2
+  }
+}

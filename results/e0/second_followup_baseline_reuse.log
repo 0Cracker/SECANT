@@ -1,0 +1,15 @@
+results/scores/synth_dev/calendar_median/w2/seed0.parquet: OK
+results/scores/synth_dev/calendar_median/w24/seed0.parquet: OK
+results/scores/synth_dev/calendar_median/w4/seed0.parquet: OK
+results/scores/synth_dev/moving_average/w12/seed0.parquet: OK
+results/scores/synth_dev/moving_average/w2/seed0.parquet: OK
+results/scores/synth_dev/moving_average/w24/seed0.parquet: OK
+results/scores/synth_dev/moving_average/w4/seed0.parquet: OK
+results/scores/synth_dev/moving_average/w48/seed0.parquet: OK
+results/scores/synth_dev/moving_average/w96/seed0.parquet: OK
+results/scores/synth_dev/persistence/w2/seed0.parquet: OK
+results/scores/synth_dev/persistence/w24/seed0.parquet: OK
+results/scores/synth_dev/persistence/w4/seed0.parquet: OK
+results/scores/synth_dev/segment_statistics/w2/seed0.parquet: OK
+results/scores/synth_dev/segment_statistics/w24/seed0.parquet: OK
+results/scores/synth_dev/segment_statistics/w4/seed0.parquet: OK

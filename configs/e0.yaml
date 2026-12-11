@@ -1,0 +1,41 @@
+experiment: e0
+datasets:
+  - synth_dev
+  - id: real_microsoft
+    fit_only: true
+    val_anomalies_only: true
+    seeds: [0]
+models:
+  - {id: persistence, horizons: [2h]}
+  - moving_average
+  - {id: calendar_median, horizons: [2h]}
+  - {id: segment_statistics, horizons: [2h]}
+  - mlp
+  - rnn
+  - lstm
+  - mlp_ae
+  - lstm_ae
+  - context_lstm
+horizons: [2h, 12h, 24h]
+seeds: [0, 1, 2]
+untrained: true
+devices:
+  cpu_workers: 3
+  mps_workers: 1
+  cpu_fallback_workers: 8
+training:
+  hidden: 32
+  layers: 2
+  dropout: 0.1
+  epochs: 40
+  patience: 5
+  batch_size: 128  # Validation, scoring, and checkpoint loss measurements.
+  train_cap: 5000
+  learning_rate: 0.001
+evaluation:
+  aggregation: {horizon: 2h, min_steps: 4, sensitivity_horizons: [12h]}
+  select_windows: true
+  e0_diagnostics: true
+  bootstrap_samples: 1000
+  bootstrap_seed: 0
+  vus_window: 100

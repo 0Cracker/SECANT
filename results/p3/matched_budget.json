@@ -1,0 +1,894 @@
+[
+  {
+    "best_across_models": {
+      "detected_mean": 517.6666666666666,
+      "false_alerts_mean": 546.0,
+      "fpr": 0.009885573580533024,
+      "model": "context_lstm_calendar",
+      "recall": 0.4474214923653126
+    },
+    "best_single": {
+      "detected_mean": 495.3333333333333,
+      "false_alerts_mean": 418.3333333333333,
+      "fpr": 0.007574111626110467,
+      "model": "lstm",
+      "recall": 0.42811869778161915
+    },
+    "composition": "learned",
+    "events": 1157,
+    "fpr_delta": 0.0024019891850135203,
+    "intervals": {
+      "context_lstm": {
+        "fpr_ci95": [
+          0.0022081157411523123,
+          0.025458542353451026
+        ],
+        "recall_ci95": [
+          0.31883740147470124,
+          0.5065466483776501
+        ]
+      },
+      "lstm": {
+        "fpr_ci95": [
+          0.002337938071873428,
+          0.022009373785617237
+        ],
+        "recall_ci95": [
+          0.32951672672876864,
+          0.5221526823077257
+        ]
+      },
+      "lstm_ae": {
+        "fpr_ci95": [
+          0.0022808191146733155,
+          0.031203561219750285
+        ],
+        "recall_ci95": [
+          0.3290819476528411,
+          0.49402938557435444
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.0021498501867690026,
+          0.0324255183217859
+        ],
+        "recall_ci95": [
+          0.34636151395637316,
+          0.5056026029640994
+        ]
+      }
+    },
+    "normal_points": 55232,
+    "recall_delta": -0.0034572169403630504,
+    "regime": "one_percent_matched",
+    "scope": "overall",
+    "union": {
+      "detected_mean": 491.3333333333333,
+      "false_alerts_mean": 551.0,
+      "fpr": 0.009976100811123987,
+      "recall": 0.4246614808412561
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 337.6666666666667,
+      "false_alerts_mean": 474.6666666666667,
+      "fpr": 0.00942902736669249,
+      "model": "context_lstm_calendar",
+      "recall": 0.46510560146923785
+    },
+    "best_single": {
+      "detected_mean": 324.0,
+      "false_alerts_mean": 289.0,
+      "fpr": 0.005740847420591566,
+      "model": "lstm",
+      "recall": 0.4462809917355372
+    },
+    "composition": "learned",
+    "events": 726,
+    "fpr_delta": 0.0017878071552015259,
+    "intervals": {
+      "context_lstm": {
+        "fpr_ci95": [
+          0.0019458565161130246,
+          0.024086860591771155
+        ],
+        "recall_ci95": [
+          0.3534166324575807,
+          0.49864598693150597
+        ]
+      },
+      "lstm": {
+        "fpr_ci95": [
+          0.0018401322503950781,
+          0.017487959267280688
+        ],
+        "recall_ci95": [
+          0.3529600791002348,
+          0.5404412982281834
+        ]
+      },
+      "lstm_ae": {
+        "fpr_ci95": [
+          0.0015772947414687262,
+          0.027813583977503768
+        ],
+        "recall_ci95": [
+          0.3539051971326165,
+          0.49683468439988554
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.001385055396153776,
+          0.028018814887597283
+        ],
+        "recall_ci95": [
+          0.36198247354497354,
+          0.5061740740740741
+        ]
+      }
+    },
+    "normal_points": 50341,
+    "recall_delta": -0.017906336088154284,
+    "regime": "one_percent_matched",
+    "scope": "Point",
+    "union": {
+      "detected_mean": 311.0,
+      "false_alerts_mean": 379.0,
+      "fpr": 0.007528654575793092,
+      "recall": 0.4283746556473829
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 158.66666666666666,
+      "false_alerts_mean": 48.333333333333336,
+      "fpr": 0.016170402587264415,
+      "model": "context_lstm_calendar",
+      "recall": 0.45990338164251204
+    },
+    "best_single": {
+      "detected_mean": 154.33333333333334,
+      "false_alerts_mean": 92.33333333333333,
+      "fpr": 0.030891044942567187,
+      "model": "lstm",
+      "recall": 0.4473429951690821
+    },
+    "composition": "learned",
+    "events": 345,
+    "fpr_delta": 0.005576000892160152,
+    "intervals": {
+      "context_lstm": {
+        "fpr_ci95": [
+          0.0040135943700396835,
+          0.040000982559567674
+        ],
+        "recall_ci95": [
+          0.27014701173456895,
+          0.5741273243147388
+        ]
+      },
+      "lstm": {
+        "fpr_ci95": [
+          0.007052503787333717,
+          0.0671051736457044
+        ],
+        "recall_ci95": [
+          0.291002886002886,
+          0.5710535669743078
+        ]
+      },
+      "lstm_ae": {
+        "fpr_ci95": [
+          0.010003385387189976,
+          0.056040658018939746
+        ],
+        "recall_ci95": [
+          0.31185188088944643,
+          0.5584609116373823
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.007763018186259446,
+          0.07674329167952816
+        ],
+        "recall_ci95": [
+          0.3233521819692033,
+          0.5808176172225806
+        ]
+      }
+    },
+    "normal_points": 2989,
+    "recall_delta": 0.003864734299516892,
+    "regime": "one_percent_matched",
+    "scope": "Collective",
+    "union": {
+      "detected_mean": 155.66666666666666,
+      "false_alerts_mean": 109.0,
+      "fpr": 0.03646704583472734,
+      "recall": 0.451207729468599
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 38.0,
+      "false_alerts_mean": 29.0,
+      "fpr": 0.015247108307045216,
+      "model": "calendar_median",
+      "recall": 0.44186046511627913
+    },
+    "best_single": {
+      "detected_mean": 24.666666666666668,
+      "false_alerts_mean": 41.0,
+      "fpr": 0.021556256572029444,
+      "model": "context_lstm",
+      "recall": 0.2868217054263566
+    },
+    "composition": "learned",
+    "events": 86,
+    "fpr_delta": 0.011566771819137744,
+    "intervals": {
+      "context_lstm": {
+        "fpr_ci95": [
+          0.004800954851918528,
+          0.03807444222387503
+        ],
+        "recall_ci95": [
+          0.12229292790313705,
+          0.43302992735656176
+        ]
+      },
+      "lstm": {
+        "fpr_ci95": [
+          0.002449585092897195,
+          0.042630385487528344
+        ],
+        "recall_ci95": [
+          0.07715672990063234,
+          0.31902150537634405
+        ]
+      },
+      "lstm_ae": {
+        "fpr_ci95": [
+          0.004429783950617285,
+          0.06758331260464126
+        ],
+        "recall_ci95": [
+          0.046744791666666674,
+          0.3259259259259259
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.0066194420360702715,
+          0.06061501893192866
+        ],
+        "recall_ci95": [
+          0.11251803751803753,
+          0.41872954281490865
+        ]
+      }
+    },
+    "normal_points": 1902,
+    "recall_delta": 0.0,
+    "regime": "one_percent_matched",
+    "scope": "Contextual",
+    "union": {
+      "detected_mean": 24.666666666666668,
+      "false_alerts_mean": 63.0,
+      "fpr": 0.03312302839116719,
+      "recall": 0.2868217054263566
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 517.6666666666666,
+      "false_alerts_mean": 546.0,
+      "fpr": 0.009885573580533024,
+      "model": "context_lstm_calendar",
+      "recall": 0.4474214923653126
+    },
+    "best_single": {
+      "detected_mean": 468.0,
+      "false_alerts_mean": 532.0,
+      "fpr": 0.00963209733487833,
+      "model": "moving_average",
+      "recall": 0.40449438202247184
+    },
+    "composition": "no_training",
+    "events": 1157,
+    "fpr_delta": 0.00036210892236384837,
+    "intervals": {
+      "calendar_median": {
+        "fpr_ci95": [
+          0.004281119207356089,
+          0.01821397911891211
+        ],
+        "recall_ci95": [
+          0.17019027484143764,
+          0.41298911691844703
+        ]
+      },
+      "moving_average": {
+        "fpr_ci95": [
+          0.006172188421382944,
+          0.015892655083680922
+        ],
+        "recall_ci95": [
+          0.30546365848614065,
+          0.5098813556878631
+        ]
+      },
+      "segment_statistics": {
+        "fpr_ci95": [
+          0.0026536674452966717,
+          0.012956928551790836
+        ],
+        "recall_ci95": [
+          0.0869886046617643,
+          0.16919331395348833
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.006502015341950683,
+          0.019064042580179408
+        ],
+        "recall_ci95": [
+          0.312836356661369,
+          0.48121321254098465
+        ]
+      }
+    },
+    "normal_points": 55232,
+    "recall_delta": -0.006914433880725934,
+    "regime": "one_percent_matched",
+    "scope": "overall",
+    "union": {
+      "detected_mean": 460.0,
+      "false_alerts_mean": 552.0,
+      "fpr": 0.00999420625724218,
+      "recall": 0.3975799481417459
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 337.6666666666667,
+      "false_alerts_mean": 474.6666666666667,
+      "fpr": 0.00942902736669249,
+      "model": "context_lstm_calendar",
+      "recall": 0.46510560146923785
+    },
+    "best_single": {
+      "detected_mean": 334.0,
+      "false_alerts_mean": 493.0,
+      "fpr": 0.009793210305715023,
+      "model": "moving_average",
+      "recall": 0.4600550964187328
+    },
+    "composition": "no_training",
+    "events": 726,
+    "fpr_delta": 0.0004966130986670918,
+    "intervals": {
+      "calendar_median": {
+        "fpr_ci95": [
+          0.0041194627117354925,
+          0.018255814094508327
+        ],
+        "recall_ci95": [
+          0.15956920903954802,
+          0.39685655253837065
+        ]
+      },
+      "moving_average": {
+        "fpr_ci95": [
+          0.006268209673363942,
+          0.017244542068071883
+        ],
+        "recall_ci95": [
+          0.3491791474654377,
+          0.5862732418653471
+        ]
+      },
+      "segment_statistics": {
+        "fpr_ci95": [
+          0.003189202286672437,
+          0.013354975435833067
+        ],
+        "recall_ci95": [
+          0.09339080459770115,
+          0.1723684210526316
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.0065714132320330385,
+          0.021218132658353595
+        ],
+        "recall_ci95": [
+          0.30910087719298246,
+          0.4943078324225866
+        ]
+      }
+    },
+    "normal_points": 50341,
+    "recall_delta": -0.059228650137741035,
+    "regime": "one_percent_matched",
+    "scope": "Point",
+    "union": {
+      "detected_mean": 291.0,
+      "false_alerts_mean": 518.0,
+      "fpr": 0.010289823404382115,
+      "recall": 0.4008264462809918
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 158.66666666666666,
+      "false_alerts_mean": 48.333333333333336,
+      "fpr": 0.016170402587264415,
+      "model": "context_lstm_calendar",
+      "recall": 0.45990338164251204
+    },
+    "best_single": {
+      "detected_mean": 131.0,
+      "false_alerts_mean": 39.0,
+      "fpr": 0.013047842087654735,
+      "model": "moving_average",
+      "recall": 0.37971014492753624
+    },
+    "composition": "no_training",
+    "events": 345,
+    "fpr_delta": -0.006356641017062564,
+    "intervals": {
+      "calendar_median": {
+        "fpr_ci95": [
+          0.004538313617183538,
+          0.01842077218364489
+        ],
+        "recall_ci95": [
+          0.1526851925288496,
+          0.4342302631578948
+        ]
+      },
+      "moving_average": {
+        "fpr_ci95": [
+          0.0058813709123048214,
+          0.022106669737767513
+        ],
+        "recall_ci95": [
+          0.24340625549112635,
+          0.5
+        ]
+      },
+      "segment_statistics": {
+        "fpr_ci95": [
+          0.0,
+          0.010975124952969024
+        ],
+        "recall_ci95": [
+          0.06633500144529555,
+          0.2511028583136974
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.0030256016327176467,
+          0.011426019994894501
+        ],
+        "recall_ci95": [
+          0.3215466273170539,
+          0.5126888911406086
+        ]
+      }
+    },
+    "normal_points": 2989,
+    "recall_delta": 0.04057971014492745,
+    "regime": "one_percent_matched",
+    "scope": "Collective",
+    "union": {
+      "detected_mean": 145.0,
+      "false_alerts_mean": 20.0,
+      "fpr": 0.006691201070592171,
+      "recall": 0.4202898550724637
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 38.0,
+      "false_alerts_mean": 29.0,
+      "fpr": 0.015247108307045216,
+      "model": "calendar_median",
+      "recall": 0.44186046511627913
+    },
+    "best_single": {
+      "detected_mean": 38.0,
+      "false_alerts_mean": 29.0,
+      "fpr": 0.015247108307045216,
+      "model": "calendar_median",
+      "recall": 0.44186046511627913
+    },
+    "composition": "no_training",
+    "events": 86,
+    "fpr_delta": -0.007886435331230283,
+    "intervals": {
+      "calendar_median": {
+        "fpr_ci95": [
+          0.007520289855072464,
+          0.023059256227719677
+        ],
+        "recall_ci95": [
+          0.21149691358024691,
+          0.5977070742979026
+        ]
+      },
+      "moving_average": {
+        "fpr_ci95": [
+          0.0,
+          0.0
+        ],
+        "recall_ci95": [
+          0.009706404032860343,
+          0.06896551724137931
+        ]
+      },
+      "segment_statistics": {
+        "fpr_ci95": [
+          0.0,
+          0.0
+        ],
+        "recall_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.0030165912518853697,
+          0.01356352507951611
+        ],
+        "recall_ci95": [
+          0.11998507462686567,
+          0.38144329896907214
+        ]
+      }
+    },
+    "normal_points": 1902,
+    "recall_delta": -0.16279069767441867,
+    "regime": "one_percent_matched",
+    "scope": "Contextual",
+    "union": {
+      "detected_mean": 24.0,
+      "false_alerts_mean": 14.0,
+      "fpr": 0.007360672975814932,
+      "recall": 0.27906976744186046
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 517.6666666666666,
+      "false_alerts_mean": 546.0,
+      "fpr": 0.009885573580533024,
+      "model": "context_lstm_calendar",
+      "recall": 0.4474214923653126
+    },
+    "best_single": {
+      "detected_mean": 517.6666666666666,
+      "false_alerts_mean": 546.0,
+      "fpr": 0.009885573580533024,
+      "model": "context_lstm_calendar",
+      "recall": 0.4474214923653126
+    },
+    "composition": "mixed",
+    "events": 1157,
+    "fpr_delta": 0.00010863267670915486,
+    "intervals": {
+      "calendar_median": {
+        "fpr_ci95": [
+          0.004281119207356089,
+          0.01821397911891211
+        ],
+        "recall_ci95": [
+          0.17019027484143764,
+          0.41298911691844703
+        ]
+      },
+      "context_lstm_calendar": {
+        "fpr_ci95": [
+          0.003535193156121829,
+          0.02030690970666237
+        ],
+        "recall_ci95": [
+          0.34340990541652583,
+          0.5427834246109101
+        ]
+      },
+      "lstm": {
+        "fpr_ci95": [
+          0.002337938071873428,
+          0.022009373785617237
+        ],
+        "recall_ci95": [
+          0.32951672672876864,
+          0.5221526823077257
+        ]
+      },
+      "segment_statistics": {
+        "fpr_ci95": [
+          0.0026536674452966717,
+          0.012956928551790836
+        ],
+        "recall_ci95": [
+          0.0869886046617643,
+          0.16919331395348833
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.005188154431824897,
+          0.022690924936165945
+        ],
+        "recall_ci95": [
+          0.3409854824292161,
+          0.5220262238112406
+        ]
+      }
+    },
+    "normal_points": 55232,
+    "recall_delta": -0.017862287525208853,
+    "regime": "one_percent_matched",
+    "scope": "overall",
+    "union": {
+      "detected_mean": 497.0,
+      "false_alerts_mean": 552.0,
+      "fpr": 0.00999420625724218,
+      "recall": 0.42955920484010374
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 337.6666666666667,
+      "false_alerts_mean": 474.6666666666667,
+      "fpr": 0.00942902736669249,
+      "model": "context_lstm_calendar",
+      "recall": 0.46510560146923785
+    },
+    "best_single": {
+      "detected_mean": 337.6666666666667,
+      "false_alerts_mean": 474.6666666666667,
+      "fpr": 0.00942902736669249,
+      "model": "context_lstm_calendar",
+      "recall": 0.46510560146923785
+    },
+    "composition": "mixed",
+    "events": 726,
+    "fpr_delta": -0.0007085013540983828,
+    "intervals": {
+      "calendar_median": {
+        "fpr_ci95": [
+          0.0041194627117354925,
+          0.018255814094508327
+        ],
+        "recall_ci95": [
+          0.15956920903954802,
+          0.39685655253837065
+        ]
+      },
+      "context_lstm_calendar": {
+        "fpr_ci95": [
+          0.003439447328455502,
+          0.01925956312516244
+        ],
+        "recall_ci95": [
+          0.379251498325401,
+          0.5584366391184572
+        ]
+      },
+      "lstm": {
+        "fpr_ci95": [
+          0.0018401322503950781,
+          0.017487959267280688
+        ],
+        "recall_ci95": [
+          0.3529600791002348,
+          0.5404412982281834
+        ]
+      },
+      "segment_statistics": {
+        "fpr_ci95": [
+          0.003189202286672437,
+          0.013354975435833067
+        ],
+        "recall_ci95": [
+          0.09339080459770115,
+          0.1723684210526316
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.005005385287780228,
+          0.019272286603322964
+        ],
+        "recall_ci95": [
+          0.3377919441081518,
+          0.5284444444444444
+        ]
+      }
+    },
+    "normal_points": 50341,
+    "recall_delta": -0.03673094582185493,
+    "regime": "one_percent_matched",
+    "scope": "Point",
+    "union": {
+      "detected_mean": 311.0,
+      "false_alerts_mean": 439.0,
+      "fpr": 0.008720526012594107,
+      "recall": 0.4283746556473829
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 158.66666666666666,
+      "false_alerts_mean": 48.333333333333336,
+      "fpr": 0.016170402587264415,
+      "model": "context_lstm_calendar",
+      "recall": 0.45990338164251204
+    },
+    "best_single": {
+      "detected_mean": 158.66666666666666,
+      "false_alerts_mean": 48.333333333333336,
+      "fpr": 0.016170402587264415,
+      "model": "context_lstm_calendar",
+      "recall": 0.45990338164251204
+    },
+    "composition": "mixed",
+    "events": 345,
+    "fpr_delta": 0.01014832162373146,
+    "intervals": {
+      "calendar_median": {
+        "fpr_ci95": [
+          0.004538313617183538,
+          0.01842077218364489
+        ],
+        "recall_ci95": [
+          0.1526851925288496,
+          0.4342302631578948
+        ]
+      },
+      "context_lstm_calendar": {
+        "fpr_ci95": [
+          0.005045289721312955,
+          0.03244816878474637
+        ],
+        "recall_ci95": [
+          0.2922173274596182,
+          0.603842535343333
+        ]
+      },
+      "lstm": {
+        "fpr_ci95": [
+          0.007052503787333717,
+          0.0671051736457044
+        ],
+        "recall_ci95": [
+          0.291002886002886,
+          0.5710535669743078
+        ]
+      },
+      "segment_statistics": {
+        "fpr_ci95": [
+          0.0,
+          0.010975124952969024
+        ],
+        "recall_ci95": [
+          0.06633500144529555,
+          0.2511028583136974
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.0050904377846073675,
+          0.057017457706322626
+        ],
+        "recall_ci95": [
+          0.34841202601209015,
+          0.5634036251322145
+        ]
+      }
+    },
+    "normal_points": 2989,
+    "recall_delta": -0.006763285024154575,
+    "regime": "one_percent_matched",
+    "scope": "Collective",
+    "union": {
+      "detected_mean": 156.33333333333334,
+      "false_alerts_mean": 78.66666666666667,
+      "fpr": 0.026318724210995875,
+      "recall": 0.45314009661835747
+    }
+  },
+  {
+    "best_across_models": {
+      "detected_mean": 38.0,
+      "false_alerts_mean": 29.0,
+      "fpr": 0.015247108307045216,
+      "model": "calendar_median",
+      "recall": 0.44186046511627913
+    },
+    "best_single": {
+      "detected_mean": 38.0,
+      "false_alerts_mean": 29.0,
+      "fpr": 0.015247108307045216,
+      "model": "calendar_median",
+      "recall": 0.44186046511627913
+    },
+    "composition": "mixed",
+    "events": 86,
+    "fpr_delta": 0.0028040658955485447,
+    "intervals": {
+      "calendar_median": {
+        "fpr_ci95": [
+          0.007520289855072464,
+          0.023059256227719677
+        ],
+        "recall_ci95": [
+          0.21149691358024691,
+          0.5977070742979026
+        ]
+      },
+      "context_lstm_calendar": {
+        "fpr_ci95": [
+          0.0012639942217407005,
+          0.02651894255615186
+        ],
+        "recall_ci95": [
+          0.12497577519379845,
+          0.3713080168776372
+        ]
+      },
+      "lstm": {
+        "fpr_ci95": [
+          0.002449585092897195,
+          0.042630385487528344
+        ],
+        "recall_ci95": [
+          0.07715672990063234,
+          0.31902150537634405
+        ]
+      },
+      "segment_statistics": {
+        "fpr_ci95": [
+          0.0,
+          0.0
+        ],
+        "recall_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "union": {
+        "fpr_ci95": [
+          0.0045982095557781585,
+          0.03877551020408163
+        ],
+        "recall_ci95": [
+          0.16666666666666666,
+          0.48301186328189816
+        ]
+      }
+    },
+    "normal_points": 1902,
+    "recall_delta": -0.09689922480620161,
+    "regime": "one_percent_matched",
+    "scope": "Contextual",
+    "union": {
+      "detected_mean": 29.666666666666668,
+      "false_alerts_mean": 34.333333333333336,
+      "fpr": 0.01805117420259376,
+      "recall": 0.3449612403100775
+    }
+  }
+]

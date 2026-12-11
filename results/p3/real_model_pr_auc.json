@@ -1,0 +1,2312 @@
+[
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "persistence",
+    "ci95": [
+      0.11943622297910245,
+      0.3502351940199243
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.22817513104009182,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.22817513104009182
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.22817513104009182
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "persistence",
+    "ci95": [
+      0.5311785558537688,
+      0.7632808189081266
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6571934408146931,
+    "excluded_series": [],
+    "model_values": [
+      0.6571934408146931
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6571934408146931
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "moving_average",
+    "ci95": [
+      0.13270453316354464,
+      0.32955972455061255
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.23032222067015545,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.23032222067015545
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.23032222067015545
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "moving_average",
+    "ci95": [
+      0.6100123329481408,
+      0.7688788046753957
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6947938463221095,
+    "excluded_series": [],
+    "model_values": [
+      0.6947938463221095
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6947938463221095
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "calendar_median",
+    "ci95": [
+      0.12488806231877736,
+      0.35619964830130496
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.23413280567699243,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.23413280567699243
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.23413280567699243
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "calendar_median",
+    "ci95": [
+      0.4152196177703079,
+      0.6953871618467219
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.5566422362370842,
+    "excluded_series": [],
+    "model_values": [
+      0.5566422362370842
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.5566422362370842
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "segment_statistics",
+    "ci95": [
+      0.008895193652337595,
+      0.055949690004469935
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.02592359763864157,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.02592359763864157
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.02592359763864157
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "segment_statistics",
+    "ci95": [
+      0.5594480430995914,
+      0.8412113327565497
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.7194050346744876,
+    "excluded_series": [],
+    "model_values": [
+      0.7194050346744876
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.7194050346744876
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "segstat_calres",
+    "ci95": [
+      0.0032921697020755966,
+      0.03494757153040874
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.016348784719988314,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.016348784719988314
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.016348784719988314
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "segstat_calres",
+    "ci95": [
+      0.49990151028625107,
+      0.796170515576383
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6583648300664231,
+    "excluded_series": [],
+    "model_values": [
+      0.6583648300664231
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6583648300664231
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "mlp",
+    "ci95": [
+      0.15401772993773316,
+      0.3518186455101478
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.2501188462200058,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.2501188462200058
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.2501188462200058
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "mlp",
+    "ci95": [
+      0.5179191802948163,
+      0.716184640609067
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6243925091945522,
+    "excluded_series": [],
+    "model_values": [
+      0.6243925091945522
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6243925091945522
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "rnn",
+    "ci95": [
+      0.2163653605191369,
+      0.42318712041888507
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.31379423181107635,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.31379423181107635
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.31379423181107635
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "rnn",
+    "ci95": [
+      0.56699583729484,
+      0.7938140775775877
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6889697873510513,
+    "excluded_series": [],
+    "model_values": [
+      0.6889697873510513
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6889697873510513
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "lstm",
+    "ci95": [
+      0.1758414550305182,
+      0.424652020042037
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.28888548769416594,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.28888548769416594
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.28888548769416594
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "lstm",
+    "ci95": [
+      0.5640116496133417,
+      0.7947922171348657
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6882770653783337,
+    "excluded_series": [],
+    "model_values": [
+      0.6882770653783337
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6882770653783337
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "mlp_ae",
+    "ci95": [
+      0.15743077945576253,
+      0.35242647753930206
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.25185877741272694,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.25185877741272694
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.25185877741272694
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "mlp_ae",
+    "ci95": [
+      0.506081863261457,
+      0.7057523007284738
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6139532710012028,
+    "excluded_series": [],
+    "model_values": [
+      0.6139532710012028
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6139532710012028
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "lstm_ae",
+    "ci95": [
+      0.1639531014523698,
+      0.4049939739142061
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.27643480150915534,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.27643480150915534
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.27643480150915534
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "lstm_ae",
+    "ci95": [
+      0.5605523644216119,
+      0.8022574041692879
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6892432544044754,
+    "excluded_series": [],
+    "model_values": [
+      0.6892432544044754
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6892432544044754
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm",
+    "ci95": [
+      0.16447234245955292,
+      0.3763113577752545
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.2622439074314372,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.2622439074314372
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.2622439074314372
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm",
+    "ci95": [
+      0.5471465738641835,
+      0.78207755975988
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6737108514922097,
+    "excluded_series": [],
+    "model_values": [
+      0.6737108514922097
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6737108514922097
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm_calendar",
+    "ci95": [
+      0.16509131882825168,
+      0.38214987352207613
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.2646744386756833,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.2646744386756833
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.2646744386756833
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm_calendar",
+    "ci95": [
+      0.5613208470388312,
+      0.7909950551412842
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6841947274462264,
+    "excluded_series": [],
+    "model_values": [
+      0.6841947274462264
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6841947274462264
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm_lags",
+    "ci95": [
+      0.16841053207852696,
+      0.3777518525594237
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.26853196480735075,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.26853196480735075
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.26853196480735075
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm_lags",
+    "ci95": [
+      0.5516981126791861,
+      0.7833851508666972
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6731556287363095,
+    "excluded_series": [],
+    "model_values": [
+      0.6731556287363095
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6731556287363095
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "ae_timecond",
+    "ci95": [
+      0.16377623292722981,
+      0.38819671041057785
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.26507070286738393,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.26507070286738393
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.26507070286738393
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "ae_timecond",
+    "ci95": [
+      0.5356322797284058,
+      0.7820739060573257
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6681173449581661,
+    "excluded_series": [],
+    "model_values": [
+      0.6681173449581661
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6681173449581661
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "ctx_lstm_ens",
+    "ci95": [
+      0.16200064971148964,
+      0.3616147936462721
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.25323789626347193,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.25323789626347193
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.25323789626347193
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "ctx_lstm_ens",
+    "ci95": [
+      0.5525695829557467,
+      0.7810683296596344
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6741467071276722,
+    "excluded_series": [],
+    "model_values": [
+      0.6741467071276722
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6741467071276722
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "ctx_calres_mse",
+    "ci95": [
+      0.022814864945384355,
+      0.1718786579987292
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.08906781800770582,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.08906781800770582
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.08906781800770582
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "ctx_calres_mse",
+    "ci95": [
+      0.4482486485940762,
+      0.725700493042263
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.5919137556835696,
+    "excluded_series": [],
+    "model_values": [
+      0.5919137556835696
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.5919137556835696
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "ae_calres",
+    "ci95": [
+      0.0225745429513022,
+      0.1724764072403465
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.08892289315151626,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.08892289315151626
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.08892289315151626
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "ae_calres",
+    "ci95": [
+      0.4500796794116031,
+      0.7262266170770181
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.5946916565534996,
+    "excluded_series": [],
+    "model_values": [
+      0.5946916565534996
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.5946916565534996
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "mlp_untrained",
+    "ci95": [
+      0.18665785870537469,
+      0.42501491382032053
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.2939305174445041,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.2939305174445041
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.2939305174445041
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "mlp_untrained",
+    "ci95": [
+      0.4823000088008896,
+      0.7621273336949242
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6288612289268325,
+    "excluded_series": [],
+    "model_values": [
+      0.6288612289268325
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6288612289268325
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "rnn_untrained",
+    "ci95": [
+      0.17533385365502052,
+      0.42456111155747045
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.2915747067977893,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.2915747067977893
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.2915747067977893
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "rnn_untrained",
+    "ci95": [
+      0.4777332737069764,
+      0.7507904884011132
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6196661613095087,
+    "excluded_series": [],
+    "model_values": [
+      0.6196661613095087
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6196661613095087
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "lstm_untrained",
+    "ci95": [
+      0.1741170908776466,
+      0.4216549487226714
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.28777107453084777,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.28777107453084777
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.28777107453084777
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "lstm_untrained",
+    "ci95": [
+      0.484822111225686,
+      0.7584184533130882
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.627177032855315,
+    "excluded_series": [],
+    "model_values": [
+      0.627177032855315
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.627177032855315
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "mlp_ae_untrained",
+    "ci95": [
+      0.17222377742975367,
+      0.4200609381113768
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.2865041823041969,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.2865041823041969
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.2865041823041969
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "mlp_ae_untrained",
+    "ci95": [
+      0.4837183517928655,
+      0.7552643462316825
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6266502638989,
+    "excluded_series": [],
+    "model_values": [
+      0.6266502638989
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6266502638989
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "lstm_ae_untrained",
+    "ci95": [
+      0.17394517534132042,
+      0.414667544999908
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.285469029878242,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.285469029878242
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.285469029878242
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "lstm_ae_untrained",
+    "ci95": [
+      0.48401656344859273,
+      0.760704529040454
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6279581289567969,
+    "excluded_series": [],
+    "model_values": [
+      0.6279581289567969
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6279581289567969
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm_untrained",
+    "ci95": [
+      0.1648690900151874,
+      0.39452838395390855
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.2703581948495736,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.2703581948495736
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.2703581948495736
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm_untrained",
+    "ci95": [
+      0.47912704526533645,
+      0.7538786935279836
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6222505859675497,
+    "excluded_series": [],
+    "model_values": [
+      0.6222505859675497
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6222505859675497
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm_calendar_untrained",
+    "ci95": [
+      0.17481244037767887,
+      0.4155665310526408
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.28831696240146365,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.28831696240146365
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.28831696240146365
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm_calendar_untrained",
+    "ci95": [
+      0.484397139071319,
+      0.7587069916561171
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6271320132603602,
+    "excluded_series": [],
+    "model_values": [
+      0.6271320132603602
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6271320132603602
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm_lags_untrained",
+    "ci95": [
+      0.17429764779406154,
+      0.4199518729206788
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.2894602929193981,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.2894602929193981
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.2894602929193981
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "context_lstm_lags_untrained",
+    "ci95": [
+      0.4819254467824398,
+      0.7574566709682569
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.624781058448781,
+    "excluded_series": [],
+    "model_values": [
+      0.624781058448781
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.624781058448781
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "ae_timecond_untrained",
+    "ci95": [
+      0.17505069389282224,
+      0.41592349433300013
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.28626710243154785,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.28626710243154785
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.28626710243154785
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "ae_timecond_untrained",
+    "ci95": [
+      0.4841903648009046,
+      0.7609181491500939
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6284816656627743,
+    "excluded_series": [],
+    "model_values": [
+      0.6284816656627743
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6284816656627743
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "ctx_lstm_ens_untrained",
+    "ci95": [
+      0.17963634029025186,
+      0.4257153674098233
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.2913914833316367,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.2913914833316367
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.2913914833316367
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "ctx_lstm_ens_untrained",
+    "ci95": [
+      0.4850443991399863,
+      0.7597291944205617
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.6283119638578265,
+    "excluded_series": [],
+    "model_values": [
+      0.6283119638578265
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.6283119638578265
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "ctx_calres_mse_untrained",
+    "ci95": [
+      0.023129677990229986,
+      0.17326696292305124
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.0896232658811799,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.0896232658811799
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.0896232658811799
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "ctx_calres_mse_untrained",
+    "ci95": [
+      0.44191784553546887,
+      0.7324355051662067
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.5993527322323248,
+    "excluded_series": [],
+    "model_values": [
+      0.5993527322323248
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.5993527322323248
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "ae_calres_untrained",
+    "ci95": [
+      0.023027931315413145,
+      0.17301031559007823
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.08955684895201622,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.08955684895201622
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.08955684895201622
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "ae_calres_untrained",
+    "ci95": [
+      0.4422035488577854,
+      0.7340130177774847
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.59955383645897,
+    "excluded_series": [],
+    "model_values": [
+      0.59955383645897
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.59955383645897
+  },
+  {
+    "available_test_points": 225414,
+    "bootstrap_draws": 1000,
+    "candidate": "mixed__fuse_fisher",
+    "ci95": [
+      0.13736798855822308,
+      0.3662755322157151
+    ],
+    "common_points": 225414,
+    "comparators": [],
+    "dataset": "real_nab",
+    "difference": 0.2426902334716603,
+    "excluded_series": [
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 0,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 1,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      },
+      {
+        "points": 807,
+        "positives": 0,
+        "seed": 2,
+        "series_id": "ec2_cpu_utilization_c6585a"
+      }
+    ],
+    "model_values": [
+      0.2426902334716603
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 3,
+    "positive_points": 147,
+    "reference": null,
+    "rq": null,
+    "scored_points": 222993,
+    "series": 22,
+    "series_available": 23,
+    "series_seed": 66,
+    "series_seed_available": 69,
+    "sources": 22,
+    "value": 0.2426902334716603
+  },
+  {
+    "available_test_points": 32316,
+    "bootstrap_draws": 1000,
+    "candidate": "mixed__fuse_fisher",
+    "ci95": [
+      0.6070541185178703,
+      0.8337279328659315
+    ],
+    "common_points": 32316,
+    "comparators": [],
+    "dataset": "real_microsoft",
+    "difference": 0.7276619225960035,
+    "excluded_series": [],
+    "model_values": [
+      0.7276619225960035
+    ],
+    "no_common_score_series_seed": 0,
+    "no_positive_series_seed": 0,
+    "positive_points": 1299,
+    "reference": null,
+    "rq": null,
+    "scored_points": 32316,
+    "series": 17,
+    "series_available": 17,
+    "series_seed": 51,
+    "series_seed_available": 51,
+    "sources": 17,
+    "value": 0.7276619225960035
+  }
+]

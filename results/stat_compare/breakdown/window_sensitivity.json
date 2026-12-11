@@ -1,0 +1,191 @@
+[
+  {
+    "model": "rolling_z",
+    "window": "2h",
+    "scope": "Point",
+    "pr_auc": 0.34988078837863396,
+    "sources": 9
+  },
+  {
+    "model": "rolling_z",
+    "window": "2h",
+    "scope": "Collective",
+    "pr_auc": 0.6308082857223621,
+    "sources": 9
+  },
+  {
+    "model": "rolling_z",
+    "window": "2h",
+    "scope": "Contextual",
+    "pr_auc": 0.32154582685531835,
+    "sources": 7
+  },
+  {
+    "model": "rolling_z",
+    "window": "12h",
+    "scope": "Point",
+    "pr_auc": 0.47702080881477,
+    "sources": 9
+  },
+  {
+    "model": "rolling_z",
+    "window": "12h",
+    "scope": "Collective",
+    "pr_auc": 0.5812329001115812,
+    "sources": 9
+  },
+  {
+    "model": "rolling_z",
+    "window": "12h",
+    "scope": "Contextual",
+    "pr_auc": 0.3293024840850683,
+    "sources": 7
+  },
+  {
+    "model": "rolling_z",
+    "window": "24h",
+    "scope": "Point",
+    "pr_auc": 0.5166395576662004,
+    "sources": 9
+  },
+  {
+    "model": "rolling_z",
+    "window": "24h",
+    "scope": "Collective",
+    "pr_auc": 0.5918394058766099,
+    "sources": 9
+  },
+  {
+    "model": "rolling_z",
+    "window": "24h",
+    "scope": "Contextual",
+    "pr_auc": 0.3333213334868263,
+    "sources": 7
+  },
+  {
+    "model": "stl_resid",
+    "window": "2h",
+    "scope": "Point",
+    "pr_auc": 0.6887692590590953,
+    "sources": 9
+  },
+  {
+    "model": "stl_resid",
+    "window": "2h",
+    "scope": "Collective",
+    "pr_auc": 0.6558137369313963,
+    "sources": 9
+  },
+  {
+    "model": "stl_resid",
+    "window": "2h",
+    "scope": "Contextual",
+    "pr_auc": 0.46887727645390015,
+    "sources": 7
+  },
+  {
+    "model": "stl_resid",
+    "window": "12h",
+    "scope": "Point",
+    "pr_auc": 0.6655336869885988,
+    "sources": 9
+  },
+  {
+    "model": "stl_resid",
+    "window": "12h",
+    "scope": "Collective",
+    "pr_auc": 0.628987746913016,
+    "sources": 9
+  },
+  {
+    "model": "stl_resid",
+    "window": "12h",
+    "scope": "Contextual",
+    "pr_auc": 0.46779929424842204,
+    "sources": 7
+  },
+  {
+    "model": "stl_resid",
+    "window": "24h",
+    "scope": "Point",
+    "pr_auc": 0.6538366131153412,
+    "sources": 9
+  },
+  {
+    "model": "stl_resid",
+    "window": "24h",
+    "scope": "Collective",
+    "pr_auc": 0.6290492714872631,
+    "sources": 9
+  },
+  {
+    "model": "stl_resid",
+    "window": "24h",
+    "scope": "Contextual",
+    "pr_auc": 0.4586539979038791,
+    "sources": 7
+  },
+  {
+    "model": "rolling_stats",
+    "window": "2h",
+    "scope": "Point",
+    "pr_auc": 0.036776297207923414,
+    "sources": 9
+  },
+  {
+    "model": "rolling_stats",
+    "window": "2h",
+    "scope": "Collective",
+    "pr_auc": 0.6561967375062148,
+    "sources": 9
+  },
+  {
+    "model": "rolling_stats",
+    "window": "2h",
+    "scope": "Contextual",
+    "pr_auc": 0.2845442326092014,
+    "sources": 7
+  },
+  {
+    "model": "rolling_stats",
+    "window": "12h",
+    "scope": "Point",
+    "pr_auc": 0.0462981177779308,
+    "sources": 9
+  },
+  {
+    "model": "rolling_stats",
+    "window": "12h",
+    "scope": "Collective",
+    "pr_auc": 0.6021310501284582,
+    "sources": 9
+  },
+  {
+    "model": "rolling_stats",
+    "window": "12h",
+    "scope": "Contextual",
+    "pr_auc": 0.3290310663578889,
+    "sources": 7
+  },
+  {
+    "model": "rolling_stats",
+    "window": "24h",
+    "scope": "Point",
+    "pr_auc": 0.06238953352001919,
+    "sources": 9
+  },
+  {
+    "model": "rolling_stats",
+    "window": "24h",
+    "scope": "Collective",
+    "pr_auc": 0.5933185088819245,
+    "sources": 9
+  },
+  {
+    "model": "rolling_stats",
+    "window": "24h",
+    "scope": "Contextual",
+    "pr_auc": 0.34709330213410716,
+    "sources": 7
+  }
+]

@@ -1,0 +1,15 @@
+results/tables/e0/baseline_reproduction.csv
+results/tables/e0/echo_regions.csv
+results/tables/e0/event_detection_matrix.csv
+results/tables/e0/learned_loss_curves.csv
+results/tables/e0/learned_vs_random.csv
+results/tables/e0/methods.csv
+results/tables/e0/microsoft_fit.csv
+results/tables/e0/microsoft_learning_curves.csv
+results/tables/e0/per_series.csv
+results/tables/e0/pr_auc.csv
+results/tables/e0/recovery.csv
+results/tables/e0/summary.csv
+results/tables/e0/thresholds.csv
+results/tables/e0/w_selection.csv
+results/tables/e0/w_selection_seeds.csv

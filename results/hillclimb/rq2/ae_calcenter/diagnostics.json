@@ -1,0 +1,28 @@
+{
+  "dataset": "synth_dev2",
+  "model": "ae_calcenter",
+  "rq": 2,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": {
+    "ae_calcenter": {
+      "amplitude_pr_auc": {
+        "source_seed_cells": 33,
+        "sources": 11,
+        "value": 0.4884374316725877
+      },
+      "rq2_pr_auc": 0.6548707292705113
+    },
+    "ae_calcenter_untrained": {
+      "amplitude_pr_auc": {
+        "source_seed_cells": 33,
+        "sources": 11,
+        "value": 0.4816337639852707
+      },
+      "rq2_pr_auc": 0.6757007027364031
+    }
+  }
+}

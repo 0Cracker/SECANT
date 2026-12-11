@@ -1,0 +1,225 @@
+2026-12-10 12:02:27,911 INFO Ineligible synth_dev/api-01/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,911 INFO Ineligible synth_dev/api-01/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,913 INFO Ineligible synth_dev/nyc_taxi/mlp_ae at 30 min with latent=8: 2h
+2026-12-10 12:02:27,913 INFO Ineligible synth_dev/nyc_taxi/lstm_ae at 30 min with latent=8: 2h
+2026-12-10 12:02:27,913 INFO Ineligible synth_dev/outbound-13/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,913 INFO Ineligible synth_dev/outbound-13/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,914 INFO Ineligible synth_dev/purchase-03/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,914 INFO Ineligible synth_dev/purchase-03/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,928 INFO Ineligible real_microsoft/api-01/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,928 INFO Ineligible real_microsoft/api-01/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,928 INFO Ineligible real_microsoft/app1-01/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,928 INFO Ineligible real_microsoft/app1-01/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,928 INFO Ineligible real_microsoft/app1-02/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,928 INFO Ineligible real_microsoft/app1-02/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,928 INFO Ineligible real_microsoft/app1-04/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,928 INFO Ineligible real_microsoft/app1-04/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,929 INFO Ineligible real_microsoft/app1-05/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,929 INFO Ineligible real_microsoft/app1-05/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,929 INFO Ineligible real_microsoft/app2-04/mlp_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,929 INFO Ineligible real_microsoft/app2-04/lstm_ae at 60 min with latent=8: 2h
+2026-12-10 12:02:27,963 INFO partitions=229 ready=172 pending CPU=105 MPS=98
+2026-12-10 12:02:29,959 INFO DONE mlp_ae_untrained/art_daily_small_noise/W96/seed0/cpu/min1 fit=0.005s task=0.105s
+2026-12-10 12:02:29,983 INFO DONE mlp_ae_untrained/art_daily_small_noise/W96/seed1/cpu/min1 fit=0.001s task=0.025s
+2026-12-10 12:02:30,158 INFO DONE mlp_ae/art_daily_small_noise/W96/seed0/cpu/min1 fit=0.219s task=0.305s
+2026-12-10 12:02:30,158 INFO DONE mlp_ae/art_daily_small_noise/W96/seed1/cpu/min1 fit=0.219s task=0.303s
+2026-12-10 12:02:30,179 INFO DONE mlp_ae_untrained/art_daily_small_noise/W96/seed2/cpu/min1 fit=0.002s task=0.021s
+2026-12-10 12:02:30,212 INFO DONE mlp_ae_untrained/aws_24ae8d/W96/seed0/cpu/min1 fit=0.001s task=0.033s
+2026-12-10 12:02:30,227 INFO DONE mlp_ae/art_daily_small_noise/W96/seed2/cpu/min1 fit=0.223s task=0.243s
+2026-12-10 12:02:30,261 INFO DONE mlp_ae_untrained/aws_24ae8d/W96/seed1/cpu/min1 fit=0.001s task=0.034s
+2026-12-10 12:02:30,356 INFO DONE mlp_ae/aws_24ae8d/W96/seed0/cpu/min1 fit=0.166s task=0.198s
+2026-12-10 12:02:30,367 INFO DONE mlp_ae_untrained/aws_24ae8d/W96/seed2/cpu/min1 fit=0.001s task=0.011s
+2026-12-10 12:02:30,382 INFO DONE mlp_ae/aws_24ae8d/W96/seed1/cpu/min1 fit=0.159s task=0.170s
+2026-12-10 12:02:30,421 INFO DONE mlp_ae_untrained/aws_c6585a/W96/seed0/cpu/min1 fit=0.001s task=0.038s
+2026-12-10 12:02:30,433 INFO DONE mlp_ae/aws_24ae8d/W96/seed2/cpu/min1 fit=0.159s task=0.172s
+2026-12-10 12:02:30,478 INFO DONE mlp_ae_untrained/aws_c6585a/W96/seed1/cpu/min1 fit=0.002s task=0.045s
+2026-12-10 12:02:30,619 INFO DONE mlp_ae/aws_c6585a/W96/seed0/cpu/min1 fit=0.216s task=0.251s
+2026-12-10 12:02:30,633 INFO DONE mlp_ae_untrained/aws_c6585a/W96/seed2/cpu/min1 fit=0.001s task=0.014s
+2026-12-10 12:02:30,647 INFO DONE mlp_ae/aws_c6585a/W96/seed1/cpu/min1 fit=0.213s task=0.226s
+2026-12-10 12:02:30,693 INFO DONE mlp_ae/aws_c6585a/W96/seed2/cpu/min1 fit=0.203s task=0.215s
+2026-12-10 12:02:30,709 INFO DONE mlp_ae/real_microsoft/ingress-02/W96/seed0/cpu/min1 fit=0.069s task=0.076s
+2026-12-10 12:02:30,817 INFO DONE mlp_ae_untrained/nyc_taxi/W48/seed0/cpu/min1 fit=0.001s task=0.107s
+2026-12-10 12:02:31,085 INFO DONE mlp_ae/real_microsoft/machine-01/W96/seed0/cpu/min1 fit=0.429s task=0.437s
+2026-12-10 12:02:31,102 INFO DONE mlp_ae/nyc_taxi/W48/seed0/cpu/min1 fit=0.260s task=0.408s
+2026-12-10 12:02:31,162 INFO DONE mlp_ae/nyc_taxi/W48/seed1/cpu/min1 fit=0.297s task=0.344s
+2026-12-10 12:02:31,203 INFO DONE mlp_ae_untrained/nyc_taxi/W48/seed2/cpu/min1 fit=0.002s task=0.040s
+2026-12-10 12:02:31,221 INFO DONE mlp_ae_untrained/nyc_taxi/W48/seed1/cpu/min1 fit=0.004s task=0.136s
+2026-12-10 12:02:31,273 INFO DONE mlp_ae_untrained/api-01/W24/seed0/cpu/min1 fit=0.001s task=0.052s
+2026-12-10 12:02:31,306 INFO DONE mlp_ae/api-01/W24/seed0/cpu/min1 fit=0.056s task=0.103s
+2026-12-10 12:02:31,319 INFO DONE mlp_ae_untrained/api-01/W24/seed1/cpu/min1 fit=0.002s task=0.013s
+2026-12-10 12:02:31,339 INFO DONE mlp_ae/api-01/W24/seed1/cpu/min1 fit=0.053s task=0.065s
+2026-12-10 12:02:31,351 INFO DONE mlp_ae_untrained/api-01/W24/seed2/cpu/min1 fit=0.001s task=0.012s
+2026-12-10 12:02:31,386 INFO DONE mlp_ae/api-01/W24/seed2/cpu/min1 fit=0.054s task=0.066s
+2026-12-10 12:02:31,387 INFO DONE calendar_median/art_daily_small_noise/W24/seed0/cpu/min1 fit=0.000s task=0.036s
+2026-12-10 12:02:31,407 INFO DONE mlp_ae_untrained/art_daily_small_noise/W24/seed0/cpu/min1 fit=0.001s task=0.020s
+2026-12-10 12:02:31,419 INFO DONE mlp_ae/nyc_taxi/W48/seed2/cpu/min1 fit=0.275s task=0.317s
+2026-12-10 12:02:31,437 INFO DONE mlp_ae_untrained/art_daily_small_noise/W24/seed1/cpu/min1 fit=0.001s task=0.018s
+2026-12-10 12:02:31,573 INFO DONE mlp_ae/art_daily_small_noise/W24/seed0/cpu/min1 fit=0.167s task=0.187s
+2026-12-10 12:02:31,592 INFO DONE mlp_ae_untrained/art_daily_small_noise/W24/seed2/cpu/min1 fit=0.001s task=0.018s
+2026-12-10 12:02:31,593 INFO DONE mlp_ae/art_daily_small_noise/W24/seed1/cpu/min1 fit=0.168s task=0.186s
+2026-12-10 12:02:31,615 INFO DONE mlp_ae/art_daily_small_noise/W24/seed2/cpu/min1 fit=0.161s task=0.178s
+2026-12-10 12:02:31,616 INFO DONE calendar_median/aws_24ae8d/W24/seed0/cpu/min1 fit=0.000s task=0.023s
+2026-12-10 12:02:31,626 INFO DONE mlp_ae_untrained/aws_24ae8d/W24/seed0/cpu/min1 fit=0.001s task=0.011s
+2026-12-10 12:02:31,637 INFO DONE mlp_ae_untrained/aws_24ae8d/W24/seed1/cpu/min1 fit=0.001s task=0.011s
+2026-12-10 12:02:31,736 INFO DONE mlp_ae/aws_24ae8d/W24/seed0/cpu/min1 fit=0.132s task=0.143s
+2026-12-10 12:02:31,747 INFO DONE mlp_ae_untrained/aws_24ae8d/W24/seed2/cpu/min1 fit=0.001s task=0.011s
+2026-12-10 12:02:31,769 INFO DONE mlp_ae/aws_24ae8d/W24/seed1/cpu/min1 fit=0.143s task=0.153s
+2026-12-10 12:02:31,770 INFO DONE calendar_median/aws_c6585a/W24/seed0/cpu/min1 fit=0.000s task=0.023s
+2026-12-10 12:02:31,782 INFO DONE mlp_ae_untrained/aws_c6585a/W24/seed0/cpu/min1 fit=0.001s task=0.012s
+2026-12-10 12:02:31,789 INFO DONE mlp_ae/aws_24ae8d/W24/seed2/cpu/min1 fit=0.141s task=0.151s
+2026-12-10 12:02:31,801 INFO DONE mlp_ae_untrained/aws_c6585a/W24/seed1/cpu/min1 fit=0.001s task=0.012s
+2026-12-10 12:02:31,936 INFO DONE mlp_ae/aws_c6585a/W24/seed0/cpu/min1 fit=0.155s task=0.167s
+2026-12-10 12:02:31,948 INFO DONE mlp_ae_untrained/aws_c6585a/W24/seed2/cpu/min1 fit=0.001s task=0.012s
+2026-12-10 12:02:31,965 INFO DONE mlp_ae/aws_c6585a/W24/seed1/cpu/min1 fit=0.171s task=0.183s
+2026-12-10 12:02:31,972 INFO DONE mlp_ae/aws_c6585a/W24/seed2/cpu/min1 fit=0.159s task=0.171s
+2026-12-10 12:02:32,002 INFO DONE mlp_ae_untrained/nyc_taxi/W24/seed0/cpu/min1 fit=0.002s task=0.037s
+2026-12-10 12:02:32,038 INFO DONE mlp_ae_untrained/nyc_taxi/W24/seed1/cpu/min1 fit=0.001s task=0.035s
+2026-12-10 12:02:32,212 INFO DONE mlp_ae/nyc_taxi/W24/seed0/cpu/min1 fit=0.232s task=0.263s
+2026-12-10 12:02:32,244 INFO DONE mlp_ae/nyc_taxi/W24/seed1/cpu/min1 fit=0.237s task=0.272s
+2026-12-10 12:02:32,247 INFO DONE mlp_ae_untrained/nyc_taxi/W24/seed2/cpu/min1 fit=0.001s task=0.035s
+2026-12-10 12:02:32,284 INFO DONE mlp_ae_untrained/outbound-13/W24/seed0/cpu/min1 fit=0.001s task=0.037s
+2026-12-10 12:02:32,304 INFO DONE mlp_ae/nyc_taxi/W24/seed2/cpu/min1 fit=0.230s task=0.266s
+2026-12-10 12:02:32,305 INFO DONE mlp_ae/outbound-13/W24/seed0/cpu/min1 fit=0.026s task=0.061s
+2026-12-10 12:02:32,321 INFO DONE mlp_ae/outbound-13/W24/seed1/cpu/min1 fit=0.029s task=0.036s
+2026-12-10 12:02:32,330 INFO DONE mlp_ae_untrained/outbound-13/W24/seed2/cpu/min1 fit=0.002s task=0.009s
+2026-12-10 12:02:32,340 INFO DONE mlp_ae_untrained/outbound-13/W24/seed1/cpu/min1 fit=0.001s task=0.036s
+2026-12-10 12:02:32,344 INFO DONE mlp_ae/outbound-13/W24/seed2/cpu/min1 fit=0.031s task=0.039s
+2026-12-10 12:02:32,397 INFO DONE mlp_ae_untrained/purchase-03/W24/seed0/cpu/min1 fit=0.001s task=0.056s
+2026-12-10 12:02:32,409 INFO DONE mlp_ae_untrained/purchase-03/W24/seed1/cpu/min1 fit=0.001s task=0.012s
+2026-12-10 12:02:32,438 INFO DONE mlp_ae/purchase-03/W24/seed0/cpu/min1 fit=0.053s task=0.107s
+2026-12-10 12:02:32,451 INFO DONE mlp_ae_untrained/purchase-03/W24/seed2/cpu/min1 fit=0.001s task=0.013s
+2026-12-10 12:02:32,452 INFO DONE mlp_ae/purchase-03/W24/seed1/cpu/min1 fit=0.054s task=0.108s
+2026-12-10 12:02:32,473 INFO DONE mlp_ae/purchase-03/W24/seed2/cpu/min1 fit=0.050s task=0.064s
+2026-12-10 12:02:32,474 INFO DONE mlp_ae/real_microsoft/app1-01/W24/seed0/cpu/min1 fit=0.019s task=0.021s
+2026-12-10 12:02:32,490 INFO DONE mlp_ae/real_microsoft/app1-04/W24/seed0/cpu/min1 fit=0.013s task=0.016s
+2026-12-10 12:02:32,500 INFO DONE mlp_ae/real_microsoft/app1-05/W24/seed0/cpu/min1 fit=0.008s task=0.010s
+2026-12-10 12:02:32,513 INFO DONE mlp_ae/real_microsoft/app1-02/W24/seed0/cpu/min1 fit=0.037s task=0.040s
+2026-12-10 12:02:32,519 INFO DONE mlp_ae/real_microsoft/app2-04/W24/seed0/cpu/min1 fit=0.016s task=0.019s
+2026-12-10 12:02:32,576 INFO DONE mlp_ae_untrained/api-01/W12/seed0/cpu/min1 fit=0.001s task=0.057s
+2026-12-10 12:02:32,582 INFO DONE mlp_ae/api-01/W12/seed0/cpu/min1 fit=0.055s task=0.068s
+2026-12-10 12:02:32,595 INFO DONE mlp_ae_untrained/api-01/W12/seed1/cpu/min1 fit=0.001s task=0.013s
+2026-12-10 12:02:32,649 INFO DONE mlp_ae/api-01/W12/seed1/cpu/min1 fit=0.059s task=0.072s
+2026-12-10 12:02:32,662 INFO DONE mlp_ae_untrained/api-01/W12/seed2/cpu/min1 fit=0.001s task=0.013s
+2026-12-10 12:02:32,664 INFO DONE mlp_ae/api-01/W12/seed2/cpu/min1 fit=0.057s task=0.069s
+2026-12-10 12:02:32,673 INFO DONE mlp_ae_untrained/outbound-13/W12/seed0/cpu/min1 fit=0.001s task=0.008s
+2026-12-10 12:02:32,683 INFO DONE mlp_ae/real_microsoft/api-01/W24/seed0/cpu/min1 fit=0.227s task=0.232s
+2026-12-10 12:02:32,693 INFO DONE mlp_ae_untrained/outbound-13/W12/seed1/cpu/min1 fit=0.001s task=0.009s
+2026-12-10 12:02:32,702 INFO DONE mlp_ae/outbound-13/W12/seed0/cpu/min1 fit=0.031s task=0.039s
+2026-12-10 12:02:32,707 INFO DONE mlp_ae/outbound-13/W12/seed1/cpu/min1 fit=0.028s task=0.035s
+2026-12-10 12:02:32,710 INFO DONE mlp_ae_untrained/outbound-13/W12/seed2/cpu/min1 fit=0.001s task=0.008s
+2026-12-10 12:02:32,723 INFO DONE mlp_ae_untrained/purchase-03/W12/seed0/cpu/min1 fit=0.001s task=0.013s
+2026-12-10 12:02:32,729 INFO DONE mlp_ae/outbound-13/W12/seed2/cpu/min1 fit=0.028s task=0.036s
+2026-12-10 12:02:32,742 INFO DONE mlp_ae_untrained/purchase-03/W12/seed1/cpu/min1 fit=0.001s task=0.013s
+2026-12-10 12:02:32,773 INFO DONE mlp_ae/purchase-03/W12/seed0/cpu/min1 fit=0.053s task=0.065s
+2026-12-10 12:02:32,787 INFO DONE mlp_ae_untrained/purchase-03/W12/seed2/cpu/min1 fit=0.001s task=0.014s
+2026-12-10 12:02:32,791 INFO DONE mlp_ae/purchase-03/W12/seed1/cpu/min1 fit=0.055s task=0.068s
+2026-12-10 12:02:32,809 INFO DONE mlp_ae/purchase-03/W12/seed2/cpu/min1 fit=0.055s task=0.067s
+2026-12-10 12:02:32,813 INFO DONE mlp_ae/real_microsoft/app1-01/W12/seed0/cpu/min1 fit=0.021s task=0.021s
+2026-12-10 12:02:32,833 INFO DONE mlp_ae/real_microsoft/app1-04/W12/seed0/cpu/min1 fit=0.020s task=0.020s
+2026-12-10 12:02:32,842 INFO DONE mlp_ae/real_microsoft/app1-05/W12/seed0/cpu/min1 fit=0.008s task=0.008s
+2026-12-10 12:02:32,847 INFO DONE mlp_ae/real_microsoft/app1-02/W12/seed0/cpu/min1 fit=0.035s task=0.038s
+2026-12-10 12:02:32,862 INFO DONE mlp_ae/real_microsoft/app2-04/W12/seed0/cpu/min1 fit=0.020s task=0.020s
+2026-12-10 12:02:32,898 INFO DONE calendar_median/api-01/W2/seed0/cpu/min1 fit=0.000s task=0.036s
+2026-12-10 12:02:32,905 INFO DONE calendar_median/nyc_taxi/W4/seed0/cpu/min1 fit=0.000s task=0.058s
+2026-12-10 12:02:32,922 INFO DONE calendar_median/outbound-13/W2/seed0/cpu/min1 fit=0.000s task=0.024s
+2026-12-10 12:02:32,940 INFO DONE calendar_median/purchase-03/W2/seed0/cpu/min1 fit=0.000s task=0.035s
+2026-12-10 12:02:33,024 INFO DONE mlp_ae/real_microsoft/api-01/W12/seed0/cpu/min1 fit=0.233s task=0.237s
+2026-12-10 12:02:38,334 INFO DONE lstm_ae/art_daily_small_noise/W96/seed0/mps/min1 fit=7.613s task=8.477s
+2026-12-10 12:02:39,402 INFO DONE lstm_ae_untrained/art_daily_small_noise/W96/seed0/mps/min1 fit=0.020s task=1.068s
+2026-12-10 12:02:46,768 INFO DONE lstm_ae/art_daily_small_noise/W96/seed1/mps/min1 fit=6.357s task=7.365s
+2026-12-10 12:02:47,953 INFO DONE lstm_ae_untrained/art_daily_small_noise/W96/seed1/mps/min1 fit=0.024s task=1.185s
+2026-12-10 12:02:55,357 INFO DONE lstm_ae/art_daily_small_noise/W96/seed2/mps/min1 fit=6.405s task=7.404s
+2026-12-10 12:02:56,878 INFO DONE lstm_ae_untrained/art_daily_small_noise/W96/seed2/mps/min1 fit=0.027s task=1.521s
+2026-12-10 12:03:00,578 INFO DONE lstm_ae/aws_24ae8d/W96/seed0/mps/min1 fit=3.228s task=3.699s
+2026-12-10 12:03:01,140 INFO DONE lstm_ae_untrained/aws_24ae8d/W96/seed0/mps/min1 fit=0.023s task=0.562s
+2026-12-10 12:03:02,957 INFO DONE lstm_ae/aws_24ae8d/W96/seed1/mps/min1 fit=1.363s task=1.816s
+2026-12-10 12:03:03,522 INFO DONE lstm_ae_untrained/aws_24ae8d/W96/seed1/mps/min1 fit=0.024s task=0.564s
+2026-12-10 12:03:04,951 INFO DONE lstm_ae/aws_24ae8d/W96/seed2/mps/min1 fit=0.958s task=1.429s
+2026-12-10 12:03:05,524 INFO DONE lstm_ae_untrained/aws_24ae8d/W96/seed2/mps/min1 fit=0.024s task=0.573s
+2026-12-10 12:03:09,633 INFO DONE lstm_ae/aws_c6585a/W96/seed0/mps/min1 fit=3.522s task=4.109s
+2026-12-10 12:03:10,292 INFO DONE lstm_ae_untrained/aws_c6585a/W96/seed0/mps/min1 fit=0.024s task=0.658s
+2026-12-10 12:03:11,843 INFO DONE lstm_ae/aws_c6585a/W96/seed1/mps/min1 fit=0.982s task=1.550s
+2026-12-10 12:03:12,534 INFO DONE lstm_ae_untrained/aws_c6585a/W96/seed1/mps/min1 fit=0.027s task=0.691s
+2026-12-10 12:03:17,160 INFO DONE lstm_ae/aws_c6585a/W96/seed2/mps/min1 fit=4.151s task=4.626s
+2026-12-10 12:03:17,808 INFO DONE lstm_ae_untrained/aws_c6585a/W96/seed2/mps/min1 fit=0.024s task=0.647s
+2026-12-10 12:03:20,225 INFO DONE lstm_ae/real_microsoft/ingress-02/W96/seed0/mps/min1 fit=2.405s task=2.418s
+2026-12-10 12:03:35,941 INFO DONE lstm_ae/real_microsoft/machine-01/W96/seed0/mps/min1 fit=15.707s task=15.715s
+2026-12-10 12:03:40,426 INFO DONE lstm_ae/nyc_taxi/W48/seed0/mps/min1 fit=3.218s task=4.485s
+2026-12-10 12:03:42,994 INFO DONE lstm_ae_untrained/nyc_taxi/W48/seed0/mps/min1 fit=0.018s task=2.567s
+2026-12-10 12:03:49,022 INFO DONE lstm_ae/nyc_taxi/W48/seed1/mps/min1 fit=4.714s task=6.027s
+2026-12-10 12:03:51,625 INFO DONE lstm_ae_untrained/nyc_taxi/W48/seed1/mps/min1 fit=0.020s task=2.603s
+2026-12-10 12:03:57,538 INFO DONE lstm_ae/nyc_taxi/W48/seed2/mps/min1 fit=4.597s task=5.913s
+2026-12-10 12:04:00,205 INFO DONE lstm_ae_untrained/nyc_taxi/W48/seed2/mps/min1 fit=0.024s task=2.666s
+2026-12-10 12:04:01,499 INFO DONE lstm_ae/api-01/W24/seed0/mps/min1 fit=1.103s task=1.294s
+2026-12-10 12:04:01,650 INFO DONE lstm_ae_untrained/api-01/W24/seed0/mps/min1 fit=0.008s task=0.150s
+2026-12-10 12:04:02,495 INFO DONE lstm_ae/api-01/W24/seed1/mps/min1 fit=0.713s task=0.845s
+2026-12-10 12:04:02,652 INFO DONE lstm_ae_untrained/api-01/W24/seed1/mps/min1 fit=0.009s task=0.156s
+2026-12-10 12:04:03,244 INFO DONE lstm_ae/api-01/W24/seed2/mps/min1 fit=0.459s task=0.592s
+2026-12-10 12:04:03,403 INFO DONE lstm_ae_untrained/api-01/W24/seed2/mps/min1 fit=0.009s task=0.159s
+2026-12-10 12:04:05,876 INFO DONE lstm_ae/art_daily_small_noise/W24/seed0/mps/min1 fit=2.203s task=2.473s
+2026-12-10 12:04:06,182 INFO DONE lstm_ae_untrained/art_daily_small_noise/W24/seed0/mps/min1 fit=0.010s task=0.307s
+2026-12-10 12:04:08,523 INFO DONE lstm_ae/art_daily_small_noise/W24/seed1/mps/min1 fit=2.076s task=2.340s
+2026-12-10 12:04:08,863 INFO DONE lstm_ae_untrained/art_daily_small_noise/W24/seed1/mps/min1 fit=0.011s task=0.340s
+2026-12-10 12:04:11,212 INFO DONE lstm_ae/art_daily_small_noise/W24/seed2/mps/min1 fit=2.089s task=2.349s
+2026-12-10 12:04:11,522 INFO DONE lstm_ae_untrained/art_daily_small_noise/W24/seed2/mps/min1 fit=0.011s task=0.309s
+2026-12-10 12:04:13,508 INFO DONE lstm_ae/aws_24ae8d/W24/seed0/mps/min1 fit=1.800s task=1.986s
+2026-12-10 12:04:13,654 INFO DONE lstm_ae_untrained/aws_24ae8d/W24/seed0/mps/min1 fit=0.010s task=0.146s
+2026-12-10 12:04:15,513 INFO DONE lstm_ae/aws_24ae8d/W24/seed1/mps/min1 fit=1.729s task=1.859s
+2026-12-10 12:04:15,663 INFO DONE lstm_ae_untrained/aws_24ae8d/W24/seed1/mps/min1 fit=0.010s task=0.150s
+2026-12-10 12:04:16,113 INFO DONE lstm_ae/aws_24ae8d/W24/seed2/mps/min1 fit=0.321s task=0.450s
+2026-12-10 12:04:16,266 INFO DONE lstm_ae_untrained/aws_24ae8d/W24/seed2/mps/min1 fit=0.010s task=0.153s
+2026-12-10 12:04:18,512 INFO DONE lstm_ae/aws_c6585a/W24/seed0/mps/min1 fit=2.090s task=2.246s
+2026-12-10 12:04:18,694 INFO DONE lstm_ae_untrained/aws_c6585a/W24/seed0/mps/min1 fit=0.011s task=0.182s
+2026-12-10 12:04:21,044 INFO DONE lstm_ae/aws_c6585a/W24/seed1/mps/min1 fit=2.199s task=2.349s
+2026-12-10 12:04:21,222 INFO DONE lstm_ae_untrained/aws_c6585a/W24/seed1/mps/min1 fit=0.011s task=0.177s
+2026-12-10 12:04:23,464 INFO DONE lstm_ae/aws_c6585a/W24/seed2/mps/min1 fit=2.087s task=2.242s
+2026-12-10 12:04:23,642 INFO DONE lstm_ae_untrained/aws_c6585a/W24/seed2/mps/min1 fit=0.011s task=0.178s
+2026-12-10 12:04:28,114 INFO DONE lstm_ae/nyc_taxi/W24/seed0/mps/min1 fit=3.477s task=4.471s
+2026-12-10 12:04:29,606 INFO DONE lstm_ae_untrained/nyc_taxi/W24/seed0/mps/min1 fit=0.025s task=1.492s
+2026-12-10 12:04:33,179 INFO DONE lstm_ae/nyc_taxi/W24/seed1/mps/min1 fit=2.953s task=3.573s
+2026-12-10 12:04:34,058 INFO DONE lstm_ae_untrained/nyc_taxi/W24/seed1/mps/min1 fit=0.014s task=0.878s
+2026-12-10 12:04:38,304 INFO DONE lstm_ae/nyc_taxi/W24/seed2/mps/min1 fit=3.358s task=4.244s
+2026-12-10 12:04:40,659 INFO DONE lstm_ae_untrained/nyc_taxi/W24/seed2/mps/min1 fit=0.028s task=2.354s
+2026-12-10 12:04:41,291 INFO DONE lstm_ae/outbound-13/W24/seed0/mps/min1 fit=0.479s task=0.632s
+2026-12-10 12:04:41,360 INFO DONE lstm_ae_untrained/outbound-13/W24/seed0/mps/min1 fit=0.008s task=0.068s
+2026-12-10 12:04:41,544 INFO DONE lstm_ae/outbound-13/W24/seed1/mps/min1 fit=0.122s task=0.184s
+2026-12-10 12:04:41,620 INFO DONE lstm_ae_untrained/outbound-13/W24/seed1/mps/min1 fit=0.008s task=0.076s
+2026-12-10 12:04:41,826 INFO DONE lstm_ae/outbound-13/W24/seed2/mps/min1 fit=0.137s task=0.206s
+2026-12-10 12:04:41,905 INFO DONE lstm_ae_untrained/outbound-13/W24/seed2/mps/min1 fit=0.008s task=0.079s
+2026-12-10 12:04:43,007 INFO DONE lstm_ae/purchase-03/W24/seed0/mps/min1 fit=0.916s task=1.101s
+2026-12-10 12:04:43,147 INFO DONE lstm_ae_untrained/purchase-03/W24/seed0/mps/min1 fit=0.007s task=0.140s
+2026-12-10 12:04:43,972 INFO DONE lstm_ae/purchase-03/W24/seed1/mps/min1 fit=0.690s task=0.825s
+2026-12-10 12:04:44,143 INFO DONE lstm_ae_untrained/purchase-03/W24/seed1/mps/min1 fit=0.009s task=0.170s
+2026-12-10 12:04:44,429 INFO DONE lstm_ae/purchase-03/W24/seed2/mps/min1 fit=0.144s task=0.286s
+2026-12-10 12:04:44,581 INFO DONE lstm_ae_untrained/purchase-03/W24/seed2/mps/min1 fit=0.007s task=0.152s
+2026-12-10 12:04:47,777 INFO DONE lstm_ae/real_microsoft/api-01/W24/seed0/mps/min1 fit=3.189s task=3.196s
+2026-12-10 12:04:48,086 INFO DONE lstm_ae/real_microsoft/app1-01/W24/seed0/mps/min1 fit=0.306s task=0.308s
+2026-12-10 12:04:48,584 INFO DONE lstm_ae/real_microsoft/app1-02/W24/seed0/mps/min1 fit=0.495s task=0.498s
+2026-12-10 12:04:48,891 INFO DONE lstm_ae/real_microsoft/app1-04/W24/seed0/mps/min1 fit=0.305s task=0.307s
+2026-12-10 12:04:49,326 INFO DONE lstm_ae/real_microsoft/app1-05/W24/seed0/mps/min1 fit=0.432s task=0.435s
+2026-12-10 12:04:50,067 INFO DONE lstm_ae/real_microsoft/app2-04/W24/seed0/mps/min1 fit=0.739s task=0.741s
+2026-12-10 12:04:51,177 INFO DONE lstm_ae/api-01/W12/seed0/mps/min1 fit=0.884s task=1.110s
+2026-12-10 12:04:51,340 INFO DONE lstm_ae_untrained/api-01/W12/seed0/mps/min1 fit=0.009s task=0.162s
+2026-12-10 12:04:52,182 INFO DONE lstm_ae/api-01/W12/seed1/mps/min1 fit=0.712s task=0.842s
+2026-12-10 12:04:52,324 INFO DONE lstm_ae_untrained/api-01/W12/seed1/mps/min1 fit=0.007s task=0.142s
+2026-12-10 12:04:52,562 INFO DONE lstm_ae/api-01/W12/seed2/mps/min1 fit=0.108s task=0.237s
+2026-12-10 12:04:52,742 INFO DONE lstm_ae_untrained/api-01/W12/seed2/mps/min1 fit=0.009s task=0.180s
+2026-12-10 12:04:53,494 INFO DONE lstm_ae/outbound-13/W12/seed0/mps/min1 fit=0.681s task=0.751s
+2026-12-10 12:04:53,570 INFO DONE lstm_ae_untrained/outbound-13/W12/seed0/mps/min1 fit=0.009s task=0.076s
+2026-12-10 12:04:54,212 INFO DONE lstm_ae/outbound-13/W12/seed1/mps/min1 fit=0.570s task=0.641s
+2026-12-10 12:04:54,287 INFO DONE lstm_ae_untrained/outbound-13/W12/seed1/mps/min1 fit=0.007s task=0.075s
+2026-12-10 12:04:55,052 INFO DONE lstm_ae/outbound-13/W12/seed2/mps/min1 fit=0.670s task=0.765s
+2026-12-10 12:04:55,144 INFO DONE lstm_ae_untrained/outbound-13/W12/seed2/mps/min1 fit=0.008s task=0.091s
+2026-12-10 12:04:56,199 INFO DONE lstm_ae/purchase-03/W12/seed0/mps/min1 fit=0.847s task=1.054s
+2026-12-10 12:04:56,431 INFO DONE lstm_ae_untrained/purchase-03/W12/seed0/mps/min1 fit=0.011s task=0.232s
+2026-12-10 12:04:56,643 INFO DONE lstm_ae/purchase-03/W12/seed1/mps/min1 fit=0.101s task=0.212s
+2026-12-10 12:04:56,753 INFO DONE lstm_ae_untrained/purchase-03/W12/seed1/mps/min1 fit=0.007s task=0.110s
+2026-12-10 12:04:56,951 INFO DONE lstm_ae/purchase-03/W12/seed2/mps/min1 fit=0.092s task=0.197s
+2026-12-10 12:04:57,063 INFO DONE lstm_ae_untrained/purchase-03/W12/seed2/mps/min1 fit=0.007s task=0.112s
+2026-12-10 12:04:59,936 INFO DONE lstm_ae/real_microsoft/api-01/W12/seed0/mps/min1 fit=2.872s task=2.873s
+2026-12-10 12:05:00,149 INFO DONE lstm_ae/real_microsoft/app1-01/W12/seed0/mps/min1 fit=0.211s task=0.212s
+2026-12-10 12:05:00,751 INFO DONE lstm_ae/real_microsoft/app1-02/W12/seed0/mps/min1 fit=0.601s task=0.602s
+2026-12-10 12:05:01,050 INFO DONE lstm_ae/real_microsoft/app1-04/W12/seed0/mps/min1 fit=0.298s task=0.299s
+2026-12-10 12:05:01,493 INFO DONE lstm_ae/real_microsoft/app1-05/W12/seed0/mps/min1 fit=0.443s task=0.444s
+2026-12-10 12:05:01,965 INFO DONE lstm_ae/real_microsoft/app2-04/W12/seed0/mps/min1 fit=0.471s task=0.472s
+2026-12-10 12:05:03,820 INFO Finished in 155.857s; failure records=0

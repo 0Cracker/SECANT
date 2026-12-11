@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/*
+data/processed/*
+results/checkpoints/*
+!**/.gitkeep
+# 반복 실험(seed, W ablation) 그림은 용량이 커서 제외. 수치(results/metrics)는 올림, 그림은 scripts/run_experiments.sh로 재생성
+results/figures/*_seed*/
+results/figures/*_w[0-9]*/
+results/figures/*_ewma/
+results/figures/*_mean/
+results/figures/*_pt_*/
+results/figures/*_zs_*/
+results/figures/*_meanstd/
+results/figures/*_latent*/
+results/figures/*_h[0-9]*/
+results/figures/*_noclip/
+results/figures/*_nodrop/
+results/figures/*_noes/

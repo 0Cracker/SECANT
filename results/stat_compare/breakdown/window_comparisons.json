@@ -1,0 +1,110 @@
+[
+  {
+    "model": "rolling_z",
+    "scope": "Collective",
+    "dev_window": "24h",
+    "best_eval_window": "2h",
+    "dev_window_pr_auc": 0.5918394058766099,
+    "best_eval_pr_auc": 0.6308082857223621,
+    "loss": 0.03896887984575226
+  },
+  {
+    "model": "rolling_z",
+    "scope": "Contextual",
+    "dev_window": "24h",
+    "best_eval_window": "24h",
+    "dev_window_pr_auc": 0.3333213334868263,
+    "best_eval_pr_auc": 0.3333213334868263,
+    "loss": 0.0
+  },
+  {
+    "model": "rolling_z",
+    "scope": "Point",
+    "dev_window": "24h",
+    "best_eval_window": "24h",
+    "dev_window_pr_auc": 0.5166395576662004,
+    "best_eval_pr_auc": 0.5166395576662004,
+    "loss": 0.0
+  },
+  {
+    "model": "rolling_z",
+    "scope": "mean",
+    "dev_window": "24h",
+    "best_eval_window": "24h",
+    "dev_window_pr_auc": 0.4806000990098789,
+    "best_eval_pr_auc": 0.4806000990098789,
+    "loss": 0.0
+  },
+  {
+    "model": "stl_resid",
+    "scope": "Collective",
+    "dev_window": "2h",
+    "best_eval_window": "2h",
+    "dev_window_pr_auc": 0.6558137369313963,
+    "best_eval_pr_auc": 0.6558137369313963,
+    "loss": 0.0
+  },
+  {
+    "model": "stl_resid",
+    "scope": "Contextual",
+    "dev_window": "2h",
+    "best_eval_window": "2h",
+    "dev_window_pr_auc": 0.46887727645390015,
+    "best_eval_pr_auc": 0.46887727645390015,
+    "loss": 0.0
+  },
+  {
+    "model": "stl_resid",
+    "scope": "Point",
+    "dev_window": "2h",
+    "best_eval_window": "2h",
+    "dev_window_pr_auc": 0.6887692590590953,
+    "best_eval_pr_auc": 0.6887692590590953,
+    "loss": 0.0
+  },
+  {
+    "model": "stl_resid",
+    "scope": "mean",
+    "dev_window": "2h",
+    "best_eval_window": "2h",
+    "dev_window_pr_auc": 0.604486757481464,
+    "best_eval_pr_auc": 0.604486757481464,
+    "loss": 0.0
+  },
+  {
+    "model": "rolling_stats",
+    "scope": "Collective",
+    "dev_window": "2h",
+    "best_eval_window": "2h",
+    "dev_window_pr_auc": 0.6561967375062148,
+    "best_eval_pr_auc": 0.6561967375062148,
+    "loss": 0.0
+  },
+  {
+    "model": "rolling_stats",
+    "scope": "Contextual",
+    "dev_window": "2h",
+    "best_eval_window": "24h",
+    "dev_window_pr_auc": 0.2845442326092014,
+    "best_eval_pr_auc": 0.34709330213410716,
+    "loss": 0.06254906952490574
+  },
+  {
+    "model": "rolling_stats",
+    "scope": "Point",
+    "dev_window": "2h",
+    "best_eval_window": "24h",
+    "dev_window_pr_auc": 0.036776297207923414,
+    "best_eval_pr_auc": 0.06238953352001919,
+    "loss": 0.025613236312095777
+  },
+  {
+    "model": "rolling_stats",
+    "scope": "mean",
+    "dev_window": "2h",
+    "best_eval_window": "24h",
+    "dev_window_pr_auc": 0.32583908910777987,
+    "best_eval_pr_auc": 0.33426711484535027,
+    "loss": 0.0084280257375704
+  }
+]

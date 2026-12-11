@@ -1,0 +1,1296 @@
+{
+  "contrasts": {},
+  "dataset": "synth_dev2",
+  "models": {
+    "context_lstm": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.12746191007060573,
+            "aws_24ae8d": 0.0158211124322896,
+            "aws_77c1ca": 0.056095333001162595,
+            "aws_825cc2": 0.046577095329494556,
+            "aws_c6585a": 0.0348812393456877,
+            "nyc_taxi": 0.021014825003820875,
+            "outbound-10": 0.03719252998153951,
+            "outbound-13": 0.06002982848620433,
+            "outbound-22": 0.1950113378684807,
+            "purchase-02": 0.03990929705215419,
+            "purchase-03": 0.036848072562358274
+          },
+          "sources": 11,
+          "value": 0.06098568919398164
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.05092592592592592,
+            "aws_24ae8d": 0.011621315192743764,
+            "aws_77c1ca": 0.06349206349206349,
+            "aws_825cc2": 0.06258503401360545,
+            "aws_c6585a": 0.025510204081632654,
+            "nyc_taxi": 0.020833333333333332,
+            "outbound-10": 0.07777777777777778,
+            "outbound-13": 0.011111111111111112,
+            "outbound-22": 0.15,
+            "purchase-02": 0.016666666666666666,
+            "purchase-03": 0.005555555555555556
+          },
+          "sources": 11,
+          "value": 0.04509808974094688
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.05000000000000001,
+            "aws_24ae8d": null,
+            "aws_77c1ca": null,
+            "aws_825cc2": null,
+            "aws_c6585a": null,
+            "nyc_taxi": 0.10493827160493825,
+            "outbound-10": null,
+            "outbound-13": null,
+            "outbound-22": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.038734567901234564
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.16154970760233917,
+            "aws_24ae8d": 0.015916648746022395,
+            "aws_77c1ca": null,
+            "aws_825cc2": 0.0,
+            "aws_c6585a": 0.04346988795518208,
+            "nyc_taxi": 0.014499389499389498,
+            "outbound-10": 0.03472482801751094,
+            "outbound-13": 0.18356928356928356,
+            "outbound-22": 0.12737127371273713,
+            "purchase-02": 0.05263157894736842,
+            "purchase-03": 0.05930930930930931
+          },
+          "sources": 10,
+          "value": 0.06930419073591425
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 221,
+          "points": 1368
+        },
+        "aws_24ae8d": {
+          "alerts": 265,
+          "points": 16650
+        },
+        "aws_77c1ca": {
+          "alerts": 0,
+          "points": 0
+        },
+        "aws_825cc2": {
+          "alerts": 0,
+          "points": 798
+        },
+        "aws_c6585a": {
+          "alerts": 374,
+          "points": 8604
+        },
+        "nyc_taxi": {
+          "alerts": 95,
+          "points": 6552
+        },
+        "outbound-10": {
+          "alerts": 28,
+          "points": 840
+        },
+        "outbound-13": {
+          "alerts": 121,
+          "points": 660
+        },
+        "outbound-22": {
+          "alerts": 94,
+          "points": 738
+        },
+        "purchase-02": {
+          "alerts": 54,
+          "points": 1026
+        },
+        "purchase-03": {
+          "alerts": 79,
+          "points": 1332
+        }
+      },
+      "paired_training_effect": {
+        "ci95": [
+          0.09244407902167458,
+          0.37048070993933724
+        ],
+        "value": 0.22277515484431343
+      },
+      "subtype_events": {
+        "global_spike:1": 66,
+        "global_spike:2": 66,
+        "local_spike:2": 66,
+        "local_spike:3": 66,
+        "local_spike:4": 66,
+        "local_spike:6": 60
+      },
+      "subtype_pr_auc": {
+        "global_spike:1": 0.7708255953292175,
+        "global_spike:2": 0.8395944683823472,
+        "local_spike:2": 0.2865750433457374,
+        "local_spike:3": 0.40050175428966156,
+        "local_spike:4": 0.4875744307741811,
+        "local_spike:6": 0.638947590349553
+      }
+    },
+    "context_lstm_untrained": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.0011148272017837235,
+            "aws_24ae8d": 0.018430439952437573,
+            "aws_77c1ca": 0.05331340308918784,
+            "aws_825cc2": 0.090808274685434,
+            "aws_c6585a": 0.07645131864853377,
+            "nyc_taxi": 0.013831575729787557,
+            "outbound-10": 0.016971369928848217,
+            "outbound-13": 0.05779269202087994,
+            "outbound-22": 0.14890400604686319,
+            "purchase-02": 0.03537414965986394,
+            "purchase-03": 0.01473922902494331
+          },
+          "sources": 11,
+          "value": 0.047975571453505735
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.013605442176870748,
+            "aws_77c1ca": 0.05442176870748299,
+            "aws_825cc2": 0.08843537414965985,
+            "aws_c6585a": 0.09013605442176871,
+            "nyc_taxi": 0.018518518518518517,
+            "outbound-10": 0.0,
+            "outbound-13": 0.027777777777777776,
+            "outbound-22": 0.19999999999999998,
+            "purchase-02": 0.016666666666666666,
+            "purchase-03": 0.0
+          },
+          "sources": 11,
+          "value": 0.04632378203806775
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": null,
+            "aws_77c1ca": null,
+            "aws_825cc2": null,
+            "aws_c6585a": null,
+            "nyc_taxi": 0.009259259259259259,
+            "outbound-10": null,
+            "outbound-13": null,
+            "outbound-22": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0023148148148148147
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.020540954126267302,
+            "aws_77c1ca": null,
+            "aws_825cc2": 0.24451706608569354,
+            "aws_c6585a": 0.1255252100840336,
+            "nyc_taxi": 0.007326007326007327,
+            "outbound-10": 0.025002605795288724,
+            "outbound-13": 0.16803946803946804,
+            "outbound-22": 0.19512195121951223,
+            "purchase-02": 0.08187134502923976,
+            "purchase-03": 0.058558558558558564
+          },
+          "sources": 10,
+          "value": 0.09265031662640691
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 0,
+          "points": 1368
+        },
+        "aws_24ae8d": {
+          "alerts": 342,
+          "points": 16650
+        },
+        "aws_77c1ca": {
+          "alerts": 0,
+          "points": 0
+        },
+        "aws_825cc2": {
+          "alerts": 195,
+          "points": 798
+        },
+        "aws_c6585a": {
+          "alerts": 1080,
+          "points": 8604
+        },
+        "nyc_taxi": {
+          "alerts": 48,
+          "points": 6552
+        },
+        "outbound-10": {
+          "alerts": 21,
+          "points": 840
+        },
+        "outbound-13": {
+          "alerts": 111,
+          "points": 660
+        },
+        "outbound-22": {
+          "alerts": 144,
+          "points": 738
+        },
+        "purchase-02": {
+          "alerts": 84,
+          "points": 1026
+        },
+        "purchase-03": {
+          "alerts": 78,
+          "points": 1332
+        }
+      },
+      "subtype_events": {
+        "global_spike:1": 66,
+        "global_spike:2": 66,
+        "local_spike:2": 66,
+        "local_spike:3": 66,
+        "local_spike:4": 66,
+        "local_spike:6": 60
+      },
+      "subtype_pr_auc": {
+        "global_spike:1": 0.7771365719749821,
+        "global_spike:2": 0.8711459836459837,
+        "local_spike:2": 0.040771517526753204,
+        "local_spike:3": 0.07675626558216318,
+        "local_spike:4": 0.11384794903336014,
+        "local_spike:6": 0.15597621496260947
+      }
+    },
+    "lstm": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.07432181345224824,
+            "aws_24ae8d": 0.02609327520147972,
+            "aws_77c1ca": 0.03641421690749045,
+            "aws_825cc2": 0.007037747920665388,
+            "aws_c6585a": 0.014897830810621002,
+            "nyc_taxi": 0.019142595139844107,
+            "outbound-10": 0.05620554669034695,
+            "outbound-13": 0.055182699478001494,
+            "outbound-22": 0.1776266061980348,
+            "purchase-02": 0.03424036281179138,
+            "purchase-03": 0.045162509448223746
+          },
+          "sources": 11,
+          "value": 0.049665927641704306
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.02040816326530612,
+            "aws_77c1ca": 0.049886621315192746,
+            "aws_825cc2": 0.0,
+            "aws_c6585a": 0.018707482993197275,
+            "nyc_taxi": 0.0,
+            "outbound-10": 0.05555555555555555,
+            "outbound-13": 0.06111111111111111,
+            "outbound-22": 0.03333333333333333,
+            "purchase-02": 0.016666666666666666,
+            "purchase-03": 0.0
+          },
+          "sources": 11,
+          "value": 0.023242630385487528
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": null,
+            "aws_77c1ca": null,
+            "aws_825cc2": null,
+            "aws_c6585a": null,
+            "nyc_taxi": 0.004629629629629629,
+            "outbound-10": null,
+            "outbound-13": null,
+            "outbound-22": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0011574074074074073
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.09868421052631578,
+            "aws_24ae8d": 0.028348641199613125,
+            "aws_77c1ca": null,
+            "aws_825cc2": 0.0,
+            "aws_c6585a": 0.009763071895424837,
+            "nyc_taxi": 0.02136752136752137,
+            "outbound-10": 0.03963935793204086,
+            "outbound-13": 0.08670098670098669,
+            "outbound-22": 0.17750677506775067,
+            "purchase-02": 0.06627680311890838,
+            "purchase-03": 0.07132132132132132
+          },
+          "sources": 10,
+          "value": 0.05996086891298831
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 135,
+          "points": 1368
+        },
+        "aws_24ae8d": {
+          "alerts": 472,
+          "points": 16650
+        },
+        "aws_77c1ca": {
+          "alerts": 0,
+          "points": 0
+        },
+        "aws_825cc2": {
+          "alerts": 0,
+          "points": 798
+        },
+        "aws_c6585a": {
+          "alerts": 84,
+          "points": 8604
+        },
+        "nyc_taxi": {
+          "alerts": 140,
+          "points": 6552
+        },
+        "outbound-10": {
+          "alerts": 33,
+          "points": 840
+        },
+        "outbound-13": {
+          "alerts": 57,
+          "points": 660
+        },
+        "outbound-22": {
+          "alerts": 131,
+          "points": 738
+        },
+        "purchase-02": {
+          "alerts": 68,
+          "points": 1026
+        },
+        "purchase-03": {
+          "alerts": 95,
+          "points": 1332
+        }
+      },
+      "paired_training_effect": {
+        "ci95": [
+          0.08233038999231888,
+          0.3137968641698814
+        ],
+        "value": 0.1962110698374046
+      },
+      "subtype_events": {
+        "global_spike:1": 66,
+        "global_spike:2": 66,
+        "local_spike:2": 66,
+        "local_spike:3": 66,
+        "local_spike:4": 66,
+        "local_spike:6": 60
+      },
+      "subtype_pr_auc": {
+        "global_spike:1": 0.7586719085997864,
+        "global_spike:2": 0.8196789321789322,
+        "local_spike:2": 0.24649114340446968,
+        "local_spike:3": 0.377704381484536,
+        "local_spike:4": 0.49388870059822987,
+        "local_spike:6": 0.5977783352858405
+      }
+    },
+    "lstm_gauss": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.054626532887402456,
+            "aws_24ae8d": 0.020841590698903425,
+            "aws_77c1ca": 0.02902341803687095,
+            "aws_825cc2": 0.007677543186180423,
+            "aws_c6585a": 0.01525744822785289,
+            "nyc_taxi": 0.013869784502521779,
+            "outbound-10": 0.0551359067105242,
+            "outbound-13": 0.05555555555555556,
+            "outbound-22": 0.043083900226757364,
+            "purchase-02": 0.021315192743764172,
+            "purchase-03": 0.05990173847316704
+          },
+          "sources": 11,
+          "value": 0.03420805556813638
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.013605442176870748,
+            "aws_77c1ca": 0.018140589569160998,
+            "aws_825cc2": 0.0,
+            "aws_c6585a": 0.02891156462585034,
+            "nyc_taxi": 0.03472222222222222,
+            "outbound-10": 0.08333333333333333,
+            "outbound-13": 0.0,
+            "outbound-22": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 11,
+          "value": 0.016246650175221602
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": null,
+            "aws_77c1ca": null,
+            "aws_825cc2": null,
+            "aws_c6585a": null,
+            "nyc_taxi": 0.024691358024691357,
+            "outbound-10": null,
+            "outbound-13": null,
+            "outbound-22": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.006172839506172839
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.05701754385964911,
+            "aws_24ae8d": 0.019280535479239583,
+            "aws_77c1ca": null,
+            "aws_825cc2": 0.0,
+            "aws_c6585a": 0.020920868347338934,
+            "nyc_taxi": 0.005952380952380952,
+            "outbound-10": 0.04519578208602599,
+            "outbound-13": 0.02260832260832261,
+            "outbound-22": 0.05691056910569106,
+            "purchase-02": 0.029239766081871343,
+            "purchase-03": 0.04054054054054054
+          },
+          "sources": 10,
+          "value": 0.02976663090610602
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 78,
+          "points": 1368
+        },
+        "aws_24ae8d": {
+          "alerts": 321,
+          "points": 16650
+        },
+        "aws_77c1ca": {
+          "alerts": 0,
+          "points": 0
+        },
+        "aws_825cc2": {
+          "alerts": 0,
+          "points": 798
+        },
+        "aws_c6585a": {
+          "alerts": 180,
+          "points": 8604
+        },
+        "nyc_taxi": {
+          "alerts": 39,
+          "points": 6552
+        },
+        "outbound-10": {
+          "alerts": 38,
+          "points": 840
+        },
+        "outbound-13": {
+          "alerts": 15,
+          "points": 660
+        },
+        "outbound-22": {
+          "alerts": 42,
+          "points": 738
+        },
+        "purchase-02": {
+          "alerts": 30,
+          "points": 1026
+        },
+        "purchase-03": {
+          "alerts": 54,
+          "points": 1332
+        }
+      },
+      "paired_training_effect": {
+        "ci95": [
+          0.06531617125326618,
+          0.31689507663605576
+        ],
+        "value": 0.1900372839389512
+      },
+      "subtype_events": {
+        "global_spike:1": 66,
+        "global_spike:2": 66,
+        "local_spike:2": 66,
+        "local_spike:3": 66,
+        "local_spike:4": 66,
+        "local_spike:6": 60
+      },
+      "subtype_pr_auc": {
+        "global_spike:1": 0.7231520158751271,
+        "global_spike:2": 0.7823294506808796,
+        "local_spike:2": 0.2949133000591187,
+        "local_spike:3": 0.38766708713468234,
+        "local_spike:4": 0.47729505922963056,
+        "local_spike:6": 0.590154111579813
+      }
+    },
+    "lstm_gauss_untrained": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.023054564671687146,
+            "aws_77c1ca": 0.06278026905829596,
+            "aws_825cc2": 0.06845809341010876,
+            "aws_c6585a": 0.011664189277790539,
+            "nyc_taxi": 0.012838147638697846,
+            "outbound-10": 0.014546888510441327,
+            "outbound-13": 0.08165548098434004,
+            "outbound-22": 0.019652305366591075,
+            "purchase-02": 0.034013605442176874,
+            "purchase-03": 0.017006802721088437
+          },
+          "sources": 11,
+          "value": 0.03142457700738346
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.01530612244897959,
+            "aws_77c1ca": 0.09523809523809523,
+            "aws_825cc2": 0.06485260770975056,
+            "aws_c6585a": 0.02551020408163265,
+            "nyc_taxi": 0.0,
+            "outbound-10": 0.0,
+            "outbound-13": 0.03333333333333333,
+            "outbound-22": 0.09999999999999999,
+            "purchase-02": 0.016666666666666666,
+            "purchase-03": 0.0
+          },
+          "sources": 11,
+          "value": 0.03190063904349618
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": null,
+            "aws_77c1ca": null,
+            "aws_825cc2": null,
+            "aws_c6585a": null,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": null,
+            "outbound-22": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.02294335933644789,
+            "aws_77c1ca": null,
+            "aws_825cc2": 0.22570806100217866,
+            "aws_c6585a": 0.008368347338935574,
+            "nyc_taxi": 0.0018315018315018317,
+            "outbound-10": 0.025002605795288724,
+            "outbound-13": 0.2241956241956242,
+            "outbound-22": 0.0,
+            "purchase-02": 0.07602339181286549,
+            "purchase-03": 0.06756756756756757
+          },
+          "sources": 10,
+          "value": 0.06516404588804099
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 0,
+          "points": 1368
+        },
+        "aws_24ae8d": {
+          "alerts": 382,
+          "points": 16650
+        },
+        "aws_77c1ca": {
+          "alerts": 0,
+          "points": 0
+        },
+        "aws_825cc2": {
+          "alerts": 180,
+          "points": 798
+        },
+        "aws_c6585a": {
+          "alerts": 72,
+          "points": 8604
+        },
+        "nyc_taxi": {
+          "alerts": 12,
+          "points": 6552
+        },
+        "outbound-10": {
+          "alerts": 21,
+          "points": 840
+        },
+        "outbound-13": {
+          "alerts": 148,
+          "points": 660
+        },
+        "outbound-22": {
+          "alerts": 0,
+          "points": 738
+        },
+        "purchase-02": {
+          "alerts": 78,
+          "points": 1026
+        },
+        "purchase-03": {
+          "alerts": 90,
+          "points": 1332
+        }
+      },
+      "subtype_events": {
+        "global_spike:1": 66,
+        "global_spike:2": 66,
+        "local_spike:2": 66,
+        "local_spike:3": 66,
+        "local_spike:4": 66,
+        "local_spike:6": 60
+      },
+      "subtype_pr_auc": {
+        "global_spike:1": 0.7962662337662337,
+        "global_spike:2": 0.8817640692640694,
+        "local_spike:2": 0.02962369935021968,
+        "local_spike:3": 0.07985645062028444,
+        "local_spike:4": 0.12123567034890638,
+        "local_spike:6": 0.16324006424696666
+      }
+    },
+    "lstm_huber": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.0748792270531401,
+            "aws_24ae8d": 0.026952041220768923,
+            "aws_77c1ca": 0.0375352931406743,
+            "aws_825cc2": 0.008871827681808489,
+            "aws_c6585a": 0.017662451585308866,
+            "nyc_taxi": 0.017805288094146415,
+            "outbound-10": 0.052354623409084096,
+            "outbound-13": 0.058165548098433995,
+            "outbound-22": 0.12698412698412698,
+            "purchase-02": 0.03809523809523809,
+            "purchase-03": 0.04402872260015117
+          },
+          "sources": 11,
+          "value": 0.04575767163298921
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.02040816326530612,
+            "aws_77c1ca": 0.049886621315192746,
+            "aws_825cc2": 0.0,
+            "aws_c6585a": 0.01700680272108843,
+            "nyc_taxi": 0.0,
+            "outbound-10": 0.08333333333333333,
+            "outbound-13": 0.09444444444444444,
+            "outbound-22": 0.06666666666666667,
+            "purchase-02": 0.016666666666666666,
+            "purchase-03": 0.0
+          },
+          "sources": 11,
+          "value": 0.03167388167388167
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": null,
+            "aws_77c1ca": null,
+            "aws_825cc2": null,
+            "aws_c6585a": null,
+            "nyc_taxi": 0.013888888888888888,
+            "outbound-10": null,
+            "outbound-13": null,
+            "outbound-22": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.003472222222222222
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.10014619883040936,
+            "aws_24ae8d": 0.029549584085221237,
+            "aws_77c1ca": null,
+            "aws_825cc2": 0.0,
+            "aws_c6585a": 0.014294467787114845,
+            "nyc_taxi": 0.020604395604395604,
+            "outbound-10": 0.03825046904315197,
+            "outbound-13": 0.08060918060918061,
+            "outbound-22": 0.10298102981029811,
+            "purchase-02": 0.07992202729044834,
+            "purchase-03": 0.06456456456456457
+          },
+          "sources": 10,
+          "value": 0.053092191762478466
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 137,
+          "points": 1368
+        },
+        "aws_24ae8d": {
+          "alerts": 492,
+          "points": 16650
+        },
+        "aws_77c1ca": {
+          "alerts": 0,
+          "points": 0
+        },
+        "aws_825cc2": {
+          "alerts": 0,
+          "points": 798
+        },
+        "aws_c6585a": {
+          "alerts": 123,
+          "points": 8604
+        },
+        "nyc_taxi": {
+          "alerts": 135,
+          "points": 6552
+        },
+        "outbound-10": {
+          "alerts": 32,
+          "points": 840
+        },
+        "outbound-13": {
+          "alerts": 53,
+          "points": 660
+        },
+        "outbound-22": {
+          "alerts": 76,
+          "points": 738
+        },
+        "purchase-02": {
+          "alerts": 82,
+          "points": 1026
+        },
+        "purchase-03": {
+          "alerts": 86,
+          "points": 1332
+        }
+      },
+      "paired_training_effect": {
+        "ci95": [
+          0.08444388704050257,
+          0.31229736770526834
+        ],
+        "value": 0.1948372642129021
+      },
+      "subtype_events": {
+        "global_spike:1": 66,
+        "global_spike:2": 66,
+        "local_spike:2": 66,
+        "local_spike:3": 66,
+        "local_spike:4": 66,
+        "local_spike:6": 60
+      },
+      "subtype_pr_auc": {
+        "global_spike:1": 0.7595411124822888,
+        "global_spike:2": 0.8148448773448774,
+        "local_spike:2": 0.2441116559220992,
+        "local_spike:3": 0.3741578669045396,
+        "local_spike:4": 0.49443010875452803,
+        "local_spike:6": 0.6015509767034215
+      }
+    },
+    "lstm_huber_untrained": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.01902497027348395,
+            "aws_77c1ca": 0.06278026905829596,
+            "aws_825cc2": 0.06960972488803582,
+            "aws_c6585a": 0.01100083870394279,
+            "nyc_taxi": 0.01329665291150848,
+            "outbound-10": 0.014546888510441327,
+            "outbound-13": 0.07755406413124534,
+            "outbound-22": 0.019652305366591075,
+            "purchase-02": 0.0326530612244898,
+            "purchase-03": 0.017006802721088437
+          },
+          "sources": 11,
+          "value": 0.03064777979901118
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.01020408163265306,
+            "aws_77c1ca": 0.09523809523809523,
+            "aws_825cc2": 0.06485260770975056,
+            "aws_c6585a": 0.024376417233560085,
+            "nyc_taxi": 0.0,
+            "outbound-10": 0.0,
+            "outbound-13": 0.03333333333333333,
+            "outbound-22": 0.09999999999999999,
+            "purchase-02": 0.016666666666666666,
+            "purchase-03": 0.0
+          },
+          "sources": 11,
+          "value": 0.0313337456194599
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": null,
+            "aws_77c1ca": null,
+            "aws_825cc2": null,
+            "aws_c6585a": null,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": null,
+            "outbound-22": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.019579472603230702,
+            "aws_77c1ca": null,
+            "aws_825cc2": 0.24081336238198983,
+            "aws_c6585a": 0.00557889822595705,
+            "nyc_taxi": 0.0036630036630036634,
+            "outbound-10": 0.025002605795288724,
+            "outbound-13": 0.2241956241956242,
+            "outbound-22": 0.0,
+            "purchase-02": 0.07017543859649122,
+            "purchase-03": 0.06756756756756757
+          },
+          "sources": 10,
+          "value": 0.06565759730291529
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 0,
+          "points": 1368
+        },
+        "aws_24ae8d": {
+          "alerts": 326,
+          "points": 16650
+        },
+        "aws_77c1ca": {
+          "alerts": 0,
+          "points": 0
+        },
+        "aws_825cc2": {
+          "alerts": 192,
+          "points": 798
+        },
+        "aws_c6585a": {
+          "alerts": 48,
+          "points": 8604
+        },
+        "nyc_taxi": {
+          "alerts": 24,
+          "points": 6552
+        },
+        "outbound-10": {
+          "alerts": 21,
+          "points": 840
+        },
+        "outbound-13": {
+          "alerts": 148,
+          "points": 660
+        },
+        "outbound-22": {
+          "alerts": 0,
+          "points": 738
+        },
+        "purchase-02": {
+          "alerts": 72,
+          "points": 1026
+        },
+        "purchase-03": {
+          "alerts": 90,
+          "points": 1332
+        }
+      },
+      "subtype_events": {
+        "global_spike:1": 66,
+        "global_spike:2": 66,
+        "local_spike:2": 66,
+        "local_spike:3": 66,
+        "local_spike:4": 66,
+        "local_spike:6": 60
+      },
+      "subtype_pr_auc": {
+        "global_spike:1": 0.7962662337662337,
+        "global_spike:2": 0.8817640692640694,
+        "local_spike:2": 0.02985062801043469,
+        "local_spike:3": 0.07958068750517859,
+        "local_spike:4": 0.1212375262515018,
+        "local_spike:6": 0.16324141883549417
+      }
+    },
+    "lstm_untrained": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.01902497027348395,
+            "aws_77c1ca": 0.06278026905829596,
+            "aws_825cc2": 0.06960972488803582,
+            "aws_c6585a": 0.01100083870394279,
+            "nyc_taxi": 0.01329665291150848,
+            "outbound-10": 0.014546888510441327,
+            "outbound-13": 0.07755406413124534,
+            "outbound-22": 0.019652305366591075,
+            "purchase-02": 0.0326530612244898,
+            "purchase-03": 0.017006802721088437
+          },
+          "sources": 11,
+          "value": 0.03064777979901118
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.01020408163265306,
+            "aws_77c1ca": 0.09523809523809523,
+            "aws_825cc2": 0.06485260770975056,
+            "aws_c6585a": 0.024376417233560085,
+            "nyc_taxi": 0.0,
+            "outbound-10": 0.0,
+            "outbound-13": 0.03333333333333333,
+            "outbound-22": 0.09999999999999999,
+            "purchase-02": 0.016666666666666666,
+            "purchase-03": 0.0
+          },
+          "sources": 11,
+          "value": 0.0313337456194599
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": null,
+            "aws_77c1ca": null,
+            "aws_825cc2": null,
+            "aws_c6585a": null,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": null,
+            "outbound-22": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": 0.019579472603230702,
+            "aws_77c1ca": null,
+            "aws_825cc2": 0.24081336238198983,
+            "aws_c6585a": 0.00557889822595705,
+            "nyc_taxi": 0.0036630036630036634,
+            "outbound-10": 0.025002605795288724,
+            "outbound-13": 0.2241956241956242,
+            "outbound-22": 0.0,
+            "purchase-02": 0.07017543859649122,
+            "purchase-03": 0.06756756756756757
+          },
+          "sources": 10,
+          "value": 0.06565759730291529
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 0,
+          "points": 1368
+        },
+        "aws_24ae8d": {
+          "alerts": 326,
+          "points": 16650
+        },
+        "aws_77c1ca": {
+          "alerts": 0,
+          "points": 0
+        },
+        "aws_825cc2": {
+          "alerts": 192,
+          "points": 798
+        },
+        "aws_c6585a": {
+          "alerts": 48,
+          "points": 8604
+        },
+        "nyc_taxi": {
+          "alerts": 24,
+          "points": 6552
+        },
+        "outbound-10": {
+          "alerts": 21,
+          "points": 840
+        },
+        "outbound-13": {
+          "alerts": 148,
+          "points": 660
+        },
+        "outbound-22": {
+          "alerts": 0,
+          "points": 738
+        },
+        "purchase-02": {
+          "alerts": 72,
+          "points": 1026
+        },
+        "purchase-03": {
+          "alerts": 90,
+          "points": 1332
+        }
+      },
+      "subtype_events": {
+        "global_spike:1": 66,
+        "global_spike:2": 66,
+        "local_spike:2": 66,
+        "local_spike:3": 66,
+        "local_spike:4": 66,
+        "local_spike:6": 60
+      },
+      "subtype_pr_auc": {
+        "global_spike:1": 0.7962662337662337,
+        "global_spike:2": 0.8817640692640694,
+        "local_spike:2": 0.02985062801043469,
+        "local_spike:3": 0.07958068750517859,
+        "local_spike:4": 0.1212375262515018,
+        "local_spike:6": 0.16324141883549417
+      }
+    },
+    "moving_average": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.07413600891861762,
+            "aws_24ae8d": 0.02140309155766944,
+            "aws_77c1ca": 0.0393622321873443,
+            "aws_825cc2": 0.009596928982725527,
+            "aws_c6585a": 0.022305575577081998,
+            "nyc_taxi": 0.017652453003209535,
+            "outbound-10": 0.07886819843565075,
+            "outbound-13": 0.05257270693512304,
+            "outbound-22": 0.14512471655328799,
+            "purchase-02": 0.02653061224489796,
+            "purchase-03": 0.04195011337868481
+          },
+          "sources": 11,
+          "value": 0.048136603434026634
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.16666666666666666,
+            "aws_24ae8d": 0.02040816326530612,
+            "aws_77c1ca": 0.006802721088435374,
+            "aws_825cc2": 0.0,
+            "aws_c6585a": 0.04251700680272109,
+            "nyc_taxi": 0.0,
+            "outbound-10": 0.08333333333333333,
+            "outbound-13": 0.08333333333333333,
+            "outbound-22": 0.09999999999999999,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 11,
+          "value": 0.045732838589981444
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "aws_24ae8d": null,
+            "aws_77c1ca": null,
+            "aws_825cc2": null,
+            "aws_c6585a": null,
+            "nyc_taxi": 0.004629629629629629,
+            "outbound-10": null,
+            "outbound-13": null,
+            "outbound-22": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0011574074074074073
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.05921052631578947,
+            "aws_24ae8d": 0.012972988134975176,
+            "aws_77c1ca": null,
+            "aws_825cc2": 0.0,
+            "aws_c6585a": 0.025455182072829135,
+            "nyc_taxi": 0.0,
+            "outbound-10": 0.06880863039399625,
+            "outbound-13": 0.018532818532818532,
+            "outbound-22": 0.15447154471544716,
+            "purchase-02": 0.03508771929824561,
+            "purchase-03": 0.058558558558558564
+          },
+          "sources": 10,
+          "value": 0.043309796802265994
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 27,
+          "points": 456
+        },
+        "aws_24ae8d": {
+          "alerts": 72,
+          "points": 5550
+        },
+        "aws_77c1ca": {
+          "alerts": 0,
+          "points": 0
+        },
+        "aws_825cc2": {
+          "alerts": 0,
+          "points": 266
+        },
+        "aws_c6585a": {
+          "alerts": 73,
+          "points": 2868
+        },
+        "nyc_taxi": {
+          "alerts": 0,
+          "points": 2184
+        },
+        "outbound-10": {
+          "alerts": 19,
+          "points": 280
+        },
+        "outbound-13": {
+          "alerts": 4,
+          "points": 220
+        },
+        "outbound-22": {
+          "alerts": 38,
+          "points": 246
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 342
+        },
+        "purchase-03": {
+          "alerts": 26,
+          "points": 444
+        }
+      },
+      "subtype_events": {
+        "global_spike:1": 66,
+        "global_spike:2": 66,
+        "local_spike:2": 66,
+        "local_spike:3": 66,
+        "local_spike:4": 66,
+        "local_spike:6": 60
+      },
+      "subtype_pr_auc": {
+        "global_spike:1": 0.7314502779424668,
+        "global_spike:2": 0.7917962088416634,
+        "local_spike:2": 0.13757192821895817,
+        "local_spike:3": 0.24469511582416484,
+        "local_spike:4": 0.49947095765343597,
+        "local_spike:6": 0.6414882714255904
+      }
+    }
+  },
+  "replay": {
+    "calendar_median": {
+      "match": true,
+      "reference": "results/hillclimb/baseline/rq1__calendar_median.json",
+      "score_partitions": "W18 replay",
+      "sha256": "a9adc710994afa53e9ff4ab8165eba091e0454f7d1420a4e1d93a585e843580a"
+    },
+    "context_lstm": {
+      "match": true,
+      "reference": "results/hillclimb/baseline/rq1__context_lstm.json",
+      "score_partitions": "W18 replay",
+      "sha256": "1d3d23c2ba7d2e3448f52c4328030fb676242db7387a0636ffc84fbfbef05360"
+    },
+    "lstm": {
+      "match": true,
+      "reference": "results/hillclimb/baseline/rq1__lstm.json",
+      "score_partitions": "W18 replay",
+      "sha256": "3e83e0bfb326c4431bbda44181b163560a11763ea6f43b7e0a1592ae2eb24911"
+    },
+    "lstm_gauss": {
+      "match": true,
+      "reference": "results/hillclimb/rq1/lstm_gauss.json",
+      "score_partitions": "W20 fit",
+      "sha256": "0ceb8233cbc78037a966c45af9987b97afd22b64c02becdf5598aded8096764f"
+    },
+    "lstm_huber": {
+      "match": true,
+      "reference": "results/hillclimb/rq1/lstm_huber.json",
+      "score_partitions": "W20 fit",
+      "sha256": "d13c9e39b633780b7fbbfb4718650ace2d4698db0347ff4acc73cea38766f604"
+    },
+    "moving_average": {
+      "match": true,
+      "reference": "results/hillclimb/baseline/rq1__moving_average.json",
+      "score_partitions": "W18 replay",
+      "sha256": "2e912b4d7e8e7e0a8692e6ae3d45a33f0f7bbb7f787bb5e906278f4a36221ba4"
+    },
+    "persistence": {
+      "match": true,
+      "reference": "results/hillclimb/baseline/rq1__persistence.json",
+      "score_partitions": "W18 replay",
+      "sha256": "f4b4911b3ba2f0aae3dcd8ebd7c2428432c2bc73a7f7a486b972eb14b7341b17"
+    },
+    "segment_statistics": {
+      "match": true,
+      "reference": "results/hillclimb/baseline/rq1__segment_statistics.json",
+      "score_partitions": "W18 replay",
+      "sha256": "75b6b06604cb6360f45a3a97fcd4ba6fbc4bc3f8ae0075863fce2044c4747f41"
+    }
+  },
+  "rq": 1,
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

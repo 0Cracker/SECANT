@@ -1,0 +1,197 @@
+source,subtype,recipe,passed,runs,rank,reason
+nyc_taxi,global_spike,"[1, 5.0, 0]",True,3,1.0,candidate
+nyc_taxi,global_spike,"[1, 8.0, 0]",True,3,1.0,candidate
+nyc_taxi,global_spike,"[1, 12.0, 0]",True,3,1.0,candidate
+nyc_taxi,level_shift,"[4, 1.5, 1]",False,3,-0.8413980323341665,gate
+nyc_taxi,level_shift,"[6, 1.8, 1]",False,3,-0.8407292874056821,gate
+nyc_taxi,level_shift,"[6, 2.6, 1]",False,3,0.07891605991865203,gate
+nyc_taxi,level_shift,"[8, 2.6, 1]",True,3,0.2915044011229899,candidate
+nyc_taxi,amplitude_reduction,"[4, 0.15, 1]",True,3,0.30415136267958925,candidate
+nyc_taxi,amplitude_reduction,"[6, 0.15, 1]",True,3,0.7716372698359917,candidate
+nyc_taxi,amplitude_reduction,"[8, 0.05, 1]",True,3,0.9808020424824303,candidate
+nyc_taxi,amplitude_reduction,"[6, 0.02, 1]",True,3,0.9485045279876342,candidate
+nyc_taxi,variance_increase,"[4, 1.4, 0]",True,3,-0.009731417389894248,candidate
+nyc_taxi,variance_increase,"[6, 3.0, 0]",True,3,0.03241258903411737,candidate
+nyc_taxi,variance_increase,"[4, 1.4, 1]",False,3,-0.02089671479950539,gate
+nyc_taxi,variance_increase,"[5, 2.1, 1]",False,3,-0.01573450038133606,gate
+nyc_taxi,variance_increase,"[6, 3.0, 1]",False,3,-0.023456634816010458,gate
+nyc_taxi,variance_increase,"[8, 3.0, 1]",False,3,-0.01768305246377133,gate
+nyc_taxi,seasonal_removal,"[5, 1.0, 1]",False,3,-0.22047923423215615,gate
+nyc_taxi,seasonal_removal,"[7, 1.0, 1]",False,3,-0.3662614633829438,gate
+nyc_taxi,seasonal_removal,"[8, 1.0, 1]",False,3,-0.2034616341010091,gate
+nyc_taxi,seasonal_removal,"[7, 1.5, 1]",True,3,-0.04183629782238096,candidate
+nyc_taxi,peak_missing,"[4, 0.35, 1]",False,3,0.35773428299790017,gate
+nyc_taxi,peak_missing,"[5, 0.45, 1]",True,3,1.1078965710212454,candidate
+nyc_taxi,peak_missing,"[6, 0.6, 2]",True,3,1.239432599125651,candidate
+nyc_taxi,peak_missing,"[8, 0.65, 2]",True,3,1.2163035137292113,candidate
+nyc_taxi,peak_missing,"[10, 0.65, 2]",True,3,1.2641959517476282,candidate
+nyc_taxi,offpeak_peak,"[4, 0.35, 1]",False,3,0.8841563579896738,gate
+nyc_taxi,offpeak_peak,"[5, 0.45, 1]",True,3,1.274135848677735,candidate
+nyc_taxi,offpeak_peak,"[6, 0.55, 2]",True,3,1.1129935499037036,candidate
+nyc_taxi,offpeak_peak,"[8, 0.6, 2]",True,3,1.33350509898346,candidate
+nyc_taxi,day_profile_swap,"[4, 0.13, 1]",False,3,0.46639445751029207,gate
+nyc_taxi,day_profile_swap,"[5, 0.2, 1]",False,3,0.28990999592302524,gate
+nyc_taxi,day_profile_swap,"[6, 0.25, 2]",True,3,1.0795591025486864,candidate
+nyc_taxi,day_profile_swap,"[8, 0.35, 2]",True,3,0.9620742364064054,candidate
+api-01,global_spike,"[1, 5.0, 0]",True,3,1.0,candidate
+api-01,global_spike,"[1, 8.0, 0]",True,3,1.0,candidate
+api-01,global_spike,"[1, 12.0, 0]",True,3,1.0,candidate
+api-01,level_shift,"[4, 1.5, 1]",False,3,-0.4675577012386981,gate
+api-01,level_shift,"[6, 1.8, 1]",False,3,-0.2641165097165278,gate
+api-01,level_shift,"[6, 2.6, 1]",True,3,0.1660667279016339,candidate
+api-01,level_shift,"[8, 2.6, 1]",True,3,0.22842672592612612,candidate
+api-01,amplitude_reduction,"[4, 0.15, 1]",False,3,-0.1333113633297976,gate
+api-01,amplitude_reduction,"[6, 0.15, 1]",True,3,0.5001841610845358,candidate
+api-01,amplitude_reduction,"[8, 0.05, 1]",True,3,0.3606123645520002,candidate
+api-01,amplitude_reduction,"[6, 0.02, 1]",True,3,0.7745627605566322,candidate
+api-01,variance_increase,"[4, 1.4, 0]",False,3,-0.08062128065952878,gate
+api-01,variance_increase,"[6, 3.0, 0]",False,3,-0.07374800729685027,gate
+api-01,variance_increase,"[4, 1.4, 1]",False,3,-0.06410233741785498,gate
+api-01,variance_increase,"[5, 2.1, 1]",False,3,-0.031762674517794465,gate
+api-01,variance_increase,"[6, 3.0, 1]",True,3,-0.007395578673963232,candidate
+api-01,variance_increase,"[8, 3.0, 1]",False,3,-0.010984315126323918,gate
+api-01,seasonal_removal,"[5, 1.0, 1]",False,3,-0.05550416509551792,gate
+api-01,seasonal_removal,"[7, 1.0, 1]",False,3,-0.03752214568607426,gate
+api-01,seasonal_removal,"[8, 1.0, 1]",False,3,-0.02802151998947011,gate
+api-01,seasonal_removal,"[7, 1.5, 1]",False,3,-0.06306266102223179,gate
+api-01,peak_missing,"[4, 0.35, 1]",False,0,,fewer than two events in a dev seed
+api-01,peak_missing,"[5, 0.45, 1]",False,3,0.05367652417298141,gate
+api-01,peak_missing,"[6, 0.6, 2]",False,3,-0.10192852468330338,gate
+api-01,peak_missing,"[8, 0.65, 2]",False,3,-0.21281938511913667,gate
+api-01,peak_missing,"[10, 0.65, 2]",False,3,-0.11221457420760783,gate
+api-01,offpeak_peak,"[4, 0.35, 1]",False,0,,fewer than two events in a dev seed
+api-01,offpeak_peak,"[5, 0.45, 1]",False,3,0.265199931829761,gate
+api-01,offpeak_peak,"[6, 0.55, 2]",False,3,0.39518499743174573,gate
+api-01,offpeak_peak,"[8, 0.6, 2]",True,3,1.0929980532785382,candidate
+api-01,day_profile_swap,"[4, 0.13, 1]",False,0,,fewer than two events in a dev seed
+api-01,day_profile_swap,"[5, 0.2, 1]",False,3,0.34996366442790333,gate
+api-01,day_profile_swap,"[6, 0.25, 2]",False,3,0.09682727632179347,gate
+api-01,day_profile_swap,"[8, 0.35, 2]",False,3,-0.2384000771655923,gate
+purchase-03,global_spike,"[1, 5.0, 0]",True,3,1.0,candidate
+purchase-03,global_spike,"[1, 8.0, 0]",True,3,1.0,candidate
+purchase-03,global_spike,"[1, 12.0, 0]",True,3,1.0,candidate
+purchase-03,level_shift,"[4, 1.5, 1]",False,3,-0.9530033113018366,gate
+purchase-03,level_shift,"[6, 1.8, 1]",False,3,-0.6397082870065731,gate
+purchase-03,level_shift,"[6, 2.6, 1]",False,3,-0.29609512159399876,gate
+purchase-03,level_shift,"[8, 2.6, 1]",False,3,-0.34567121294318226,gate
+purchase-03,amplitude_reduction,"[4, 0.15, 1]",False,3,-0.2055226843460599,gate
+purchase-03,amplitude_reduction,"[6, 0.15, 1]",True,3,0.8346669475087606,candidate
+purchase-03,amplitude_reduction,"[8, 0.05, 1]",True,3,0.589512493900669,candidate
+purchase-03,amplitude_reduction,"[6, 0.02, 1]",True,3,1.009519313095771,candidate
+purchase-03,variance_increase,"[4, 1.4, 0]",False,3,-0.14621906466574353,gate
+purchase-03,variance_increase,"[6, 3.0, 0]",False,2,,fewer than two events in a dev seed
+purchase-03,variance_increase,"[4, 1.4, 1]",False,3,-0.03330528965159962,gate
+purchase-03,variance_increase,"[5, 2.1, 1]",True,3,-0.004851051079251434,candidate
+purchase-03,variance_increase,"[6, 3.0, 1]",False,3,-0.05343332294226677,gate
+purchase-03,variance_increase,"[8, 3.0, 1]",False,1,,fewer than two events in a dev seed
+purchase-03,seasonal_removal,"[5, 1.0, 1]",False,3,0.10542266485311114,gate
+purchase-03,seasonal_removal,"[7, 1.0, 1]",True,3,0.29418631386797334,candidate
+purchase-03,seasonal_removal,"[8, 1.0, 1]",True,3,0.4082965405601501,candidate
+purchase-03,seasonal_removal,"[7, 1.5, 1]",True,3,0.2592465400642604,candidate
+purchase-03,peak_missing,"[4, 0.35, 1]",False,3,0.04744296425665051,gate
+purchase-03,peak_missing,"[5, 0.45, 1]",False,3,0.6341761720251783,gate
+purchase-03,peak_missing,"[6, 0.6, 2]",False,3,0.32058900169035687,gate
+purchase-03,peak_missing,"[8, 0.65, 2]",True,3,1.2027729114904098,candidate
+purchase-03,peak_missing,"[10, 0.65, 2]",True,3,1.2503081883499334,candidate
+purchase-03,offpeak_peak,"[4, 0.35, 1]",False,3,-0.16946329052985404,gate
+purchase-03,offpeak_peak,"[5, 0.45, 1]",False,3,-0.26258251122096005,gate
+purchase-03,offpeak_peak,"[6, 0.55, 2]",False,3,0.4010099018988953,gate
+purchase-03,offpeak_peak,"[8, 0.6, 2]",False,3,0.599623917334552,gate
+purchase-03,day_profile_swap,"[4, 0.13, 1]",False,3,0.027594839950889585,gate
+purchase-03,day_profile_swap,"[5, 0.2, 1]",False,3,0.0035503897096966774,gate
+purchase-03,day_profile_swap,"[6, 0.25, 2]",False,3,0.161845187542776,gate
+purchase-03,day_profile_swap,"[8, 0.35, 2]",False,3,-0.02601216197987649,gate
+outbound-13,global_spike,"[1, 5.0, 0]",True,3,1.0,candidate
+outbound-13,global_spike,"[1, 8.0, 0]",True,3,1.0,candidate
+outbound-13,global_spike,"[1, 12.0, 0]",True,3,1.0,candidate
+outbound-13,level_shift,"[4, 1.5, 1]",False,3,-0.721246333112459,gate
+outbound-13,level_shift,"[6, 1.8, 1]",False,3,-0.2127888305946315,gate
+outbound-13,level_shift,"[6, 2.6, 1]",False,3,-0.14763988949297202,gate
+outbound-13,level_shift,"[8, 2.6, 1]",True,3,0.07089049788228463,candidate
+outbound-13,amplitude_reduction,"[4, 0.15, 1]",True,3,0.5207378804624697,candidate
+outbound-13,amplitude_reduction,"[6, 0.15, 1]",True,3,1.2460453857305551,candidate
+outbound-13,amplitude_reduction,"[8, 0.05, 1]",True,3,1.0338636003373343,candidate
+outbound-13,amplitude_reduction,"[6, 0.02, 1]",True,3,1.242132977786058,candidate
+outbound-13,variance_increase,"[4, 1.4, 0]",True,3,0.2703263802848495,candidate
+outbound-13,variance_increase,"[6, 3.0, 0]",False,3,0.064014575063711,gate
+outbound-13,variance_increase,"[4, 1.4, 1]",True,3,0.5958941634062431,candidate
+outbound-13,variance_increase,"[5, 2.1, 1]",False,3,-0.05396511226037459,gate
+outbound-13,variance_increase,"[6, 3.0, 1]",True,3,0.007147943011394986,candidate
+outbound-13,variance_increase,"[8, 3.0, 1]",True,3,0.0036356190973374503,candidate
+outbound-13,seasonal_removal,"[5, 1.0, 1]",False,3,-0.4091940846547597,gate
+outbound-13,seasonal_removal,"[7, 1.0, 1]",True,3,0.08787174071205306,candidate
+outbound-13,seasonal_removal,"[8, 1.0, 1]",False,3,-0.41230778388818506,gate
+outbound-13,seasonal_removal,"[7, 1.5, 1]",True,3,0.24952187522232783,candidate
+outbound-13,peak_missing,"[4, 0.35, 1]",False,3,0.342673004153305,gate
+outbound-13,peak_missing,"[5, 0.45, 1]",False,3,0.49319393478335977,gate
+outbound-13,peak_missing,"[6, 0.6, 2]",False,3,0.4313793265656957,gate
+outbound-13,peak_missing,"[8, 0.65, 2]",True,3,0.8689913465150997,candidate
+outbound-13,peak_missing,"[10, 0.65, 2]",True,3,1.0466797655022748,candidate
+outbound-13,offpeak_peak,"[4, 0.35, 1]",False,3,0.4416762520746595,gate
+outbound-13,offpeak_peak,"[5, 0.45, 1]",False,3,0.6734451801619479,gate
+outbound-13,offpeak_peak,"[6, 0.55, 2]",False,3,0.881264378851748,gate
+outbound-13,offpeak_peak,"[8, 0.6, 2]",True,3,0.926339854551363,candidate
+aws_24ae8d,global_spike,"[1, 5.0, 0]",True,3,1.0,candidate
+aws_24ae8d,global_spike,"[1, 8.0, 0]",True,3,1.0,candidate
+aws_24ae8d,global_spike,"[1, 12.0, 0]",True,3,1.0,candidate
+aws_24ae8d,level_shift,"[4, 1.5, 1]",True,3,0.8652814888056526,candidate
+aws_24ae8d,level_shift,"[6, 1.8, 1]",True,3,0.6878072959390504,candidate
+aws_24ae8d,level_shift,"[6, 2.6, 1]",True,3,0.6898318288726641,candidate
+aws_24ae8d,level_shift,"[8, 2.6, 1]",False,0,,fewer than two events in a dev seed
+aws_24ae8d,amplitude_reduction,"[4, 0.15, 1]",True,3,0.4663069944555254,candidate
+aws_24ae8d,amplitude_reduction,"[6, 0.15, 1]",True,3,0.76439606845528,candidate
+aws_24ae8d,amplitude_reduction,"[8, 0.05, 1]",False,0,,fewer than two events in a dev seed
+aws_24ae8d,amplitude_reduction,"[6, 0.02, 1]",True,3,1.3872324539864058,candidate
+aws_24ae8d,variance_increase,"[4, 1.4, 0]",False,0,,fewer than two events in a dev seed
+aws_24ae8d,variance_increase,"[6, 3.0, 0]",False,0,,fewer than two events in a dev seed
+aws_24ae8d,variance_increase,"[4, 1.4, 1]",False,0,,fewer than two events in a dev seed
+aws_24ae8d,variance_increase,"[5, 2.1, 1]",False,0,,fewer than two events in a dev seed
+aws_24ae8d,variance_increase,"[6, 3.0, 1]",False,0,,fewer than two events in a dev seed
+aws_24ae8d,variance_increase,"[8, 3.0, 1]",False,0,,fewer than two events in a dev seed
+aws_c6585a,global_spike,"[1, 5.0, 0]",True,3,0.71,candidate
+aws_c6585a,global_spike,"[1, 8.0, 0]",True,3,0.71,candidate
+aws_c6585a,global_spike,"[1, 12.0, 0]",True,3,0.71,candidate
+aws_c6585a,level_shift,"[4, 1.5, 1]",True,3,0.6281302758740138,candidate
+aws_c6585a,level_shift,"[6, 1.8, 1]",True,3,1.0443145160985445,candidate
+aws_c6585a,level_shift,"[6, 2.6, 1]",True,3,1.045429135833427,candidate
+aws_c6585a,level_shift,"[8, 2.6, 1]",True,3,0.7296416762231444,candidate
+aws_c6585a,amplitude_reduction,"[4, 0.15, 1]",False,3,-0.041841377132627866,gate
+aws_c6585a,amplitude_reduction,"[6, 0.15, 1]",False,3,-0.06007885258861728,gate
+aws_c6585a,amplitude_reduction,"[8, 0.05, 1]",True,3,0.2378440375482923,candidate
+aws_c6585a,amplitude_reduction,"[6, 0.02, 1]",True,3,0.3652122005594532,candidate
+aws_c6585a,variance_increase,"[4, 1.4, 0]",False,0,,fewer than two events in a dev seed
+aws_c6585a,variance_increase,"[6, 3.0, 0]",False,0,,fewer than two events in a dev seed
+aws_c6585a,variance_increase,"[4, 1.4, 1]",False,0,,fewer than two events in a dev seed
+aws_c6585a,variance_increase,"[5, 2.1, 1]",False,0,,fewer than two events in a dev seed
+aws_c6585a,variance_increase,"[6, 3.0, 1]",False,0,,fewer than two events in a dev seed
+aws_c6585a,variance_increase,"[8, 3.0, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,global_spike,"[1, 5.0, 0]",True,3,1.0,candidate
+art_daily_small_noise,global_spike,"[1, 8.0, 0]",True,3,1.0,candidate
+art_daily_small_noise,global_spike,"[1, 12.0, 0]",True,3,1.0,candidate
+art_daily_small_noise,level_shift,"[4, 1.5, 1]",True,3,0.09159074500007192,candidate
+art_daily_small_noise,level_shift,"[6, 1.8, 1]",True,3,0.14687696462658983,candidate
+art_daily_small_noise,level_shift,"[6, 2.6, 1]",True,3,0.660731322617166,candidate
+art_daily_small_noise,level_shift,"[8, 2.6, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,amplitude_reduction,"[4, 0.15, 1]",True,3,1.3505543204435158,candidate
+art_daily_small_noise,amplitude_reduction,"[6, 0.15, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,amplitude_reduction,"[8, 0.05, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,amplitude_reduction,"[6, 0.02, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,variance_increase,"[4, 1.4, 0]",False,3,-0.44503773825793386,gate
+art_daily_small_noise,variance_increase,"[6, 3.0, 0]",False,3,-0.09764716153794739,gate
+art_daily_small_noise,variance_increase,"[4, 1.4, 1]",False,3,-0.3316862678653435,gate
+art_daily_small_noise,variance_increase,"[5, 2.1, 1]",False,3,-0.03995161610018261,gate
+art_daily_small_noise,variance_increase,"[6, 3.0, 1]",False,3,-0.0437121133632683,gate
+art_daily_small_noise,variance_increase,"[8, 3.0, 1]",False,3,-0.015256122933935856,gate
+art_daily_small_noise,seasonal_removal,"[5, 1.0, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,seasonal_removal,"[7, 1.0, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,seasonal_removal,"[8, 1.0, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,seasonal_removal,"[7, 1.5, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,peak_missing,"[4, 0.35, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,peak_missing,"[5, 0.45, 1]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,peak_missing,"[6, 0.6, 2]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,peak_missing,"[8, 0.65, 2]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,peak_missing,"[10, 0.65, 2]",False,0,,fewer than two events in a dev seed
+art_daily_small_noise,offpeak_peak,"[4, 0.35, 1]",True,3,1.331126132214187,candidate
+art_daily_small_noise,offpeak_peak,"[5, 0.45, 1]",True,3,1.321678343004097,candidate
+art_daily_small_noise,offpeak_peak,"[6, 0.55, 2]",True,3,1.1133008469124923,candidate
+art_daily_small_noise,offpeak_peak,"[8, 0.6, 2]",False,0,,fewer than two events in a dev seed

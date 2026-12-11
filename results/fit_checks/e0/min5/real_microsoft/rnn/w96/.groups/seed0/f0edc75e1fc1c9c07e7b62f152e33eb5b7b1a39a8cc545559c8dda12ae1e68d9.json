@@ -1,0 +1,106 @@
+{
+  "base_model": "rnn",
+  "best_epoch": 5,
+  "device": "cpu",
+  "fit_group": "real_microsoft/ingress-02",
+  "fit_sha256": "3bc68782ec418b459820cca2299e9441d511eb7597aa0e11795a31b3f760dfd5",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.013495109558105468,
+      "trained_windows": 5000,
+      "val_loss": 709761280.0,
+      "val_point_mse": 709761280.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0002579638957977295,
+      "trained_windows": 5000,
+      "val_loss": 709761280.0,
+      "val_point_mse": 709761280.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0001862067222595215,
+      "trained_windows": 5000,
+      "val_loss": 709761280.0,
+      "val_point_mse": 709761280.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.00015635203123092652,
+      "trained_windows": 5000,
+      "val_loss": 709761280.0,
+      "val_point_mse": 709761280.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0001284761905670166,
+      "trained_windows": 5000,
+      "val_loss": 709761280.0,
+      "val_point_mse": 709761280.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.00011601467132568359,
+      "trained_windows": 5000,
+      "val_loss": 709761280.0,
+      "val_point_mse": 709761280.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.00010174891948699951,
+      "trained_windows": 5000,
+      "val_loss": 709761280.0,
+      "val_point_mse": 709761280.0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 8.703678846359252e-05,
+      "trained_windows": 5000,
+      "val_loss": 709761344.0,
+      "val_point_mse": 709761344.0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 7.437667846679687e-05,
+      "trained_windows": 5000,
+      "val_loss": 709761472.0,
+      "val_point_mse": 709761472.0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 6.19125783443451e-05,
+      "trained_windows": 5000,
+      "val_loss": 709761536.0,
+      "val_point_mse": 709761536.0
+    }
+  ],
+  "initial_val_loss": 709770880.0,
+  "members": {
+    "ingress-02": "ac7354773680b9d417c9cc67824a22cd4e42cac6a3da1aaff0c283f8e079da54"
+  },
+  "model": "rnn",
+  "seconds": 6.2249152910662815,
+  "settings": {
+    "batch_size": 128,
+    "context": "full",
+    "device": "cpu",
+    "dropout": 0.1,
+    "epochs": 40,
+    "hidden": 32,
+    "latent": null,
+    "layers": 2,
+    "learning_rate": 0.001,
+    "min_best_epoch": 5,
+    "patience": 5,
+    "seed": 0,
+    "train_cap": 5000,
+    "window": 96
+  },
+  "signature": "f0edc75e1fc1c9c07e7b62f152e33eb5b7b1a39a8cc545559c8dda12ae1e68d9",
+  "stop_reason": "early_stopping",
+  "train_windows": 5000,
+  "untrained": false,
+  "val_windows": 3150
+}

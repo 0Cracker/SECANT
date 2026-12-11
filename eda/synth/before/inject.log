@@ -1,0 +1,8 @@
+nyc_taxi: source rows [0, 5839); 0 days 00:30:00; train/val/test=3503/876/1460
+art_daily_small_noise: source rows [0, 4032); 0 days 00:05:00; train/val/test=2419/605/1008
+art_daily_small_noise/phase_shift: 288 values; train percentiles [61.51, 90.53]; clean-full percentiles [60.04, 90.00]; min phase deviation 7.97
+art_daily_small_noise/phase_value: 12 values; train percentiles [27.70, 86.11]; clean-full percentiles [27.23, 85.59]; min phase deviation 7.97
+nyc_taxi/phase_shift: 48 values; train percentiles [5.88, 94.58]; clean-full percentiles [6.03, 92.34]; min phase deviation 2.42
+nyc_taxi/phase_value: 12 values; train percentiles [5.25, 87.27]; clean-full percentiles [5.48, 85.01]; min phase deviation 2.00
+seed=20261209; cases=48; events=168
+PASS: test-only placement, normal values unchanged, event labels, spike size, variance increase, contextual bounds, exact same-seed regeneration

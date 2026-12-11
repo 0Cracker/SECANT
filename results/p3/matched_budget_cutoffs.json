@@ -1,0 +1,56 @@
+{
+  "0": {
+    "normal_points": 55232,
+    "seed": 0,
+    "singles": {
+      "calendar_median": 5.638354669333746,
+      "context_lstm": 5.781162530701803,
+      "context_lstm_calendar": 4.595119850134591,
+      "lstm": 5.638354669333746,
+      "lstm_ae": 6.3557921616379005,
+      "moving_average": 4.5610847451146785,
+      "segment_statistics": 6.148776958545134
+    },
+    "unions": {
+      "learned": 9.32536919770215,
+      "mixed": 8.779710518501348,
+      "no_training": 8.526568650702329
+    }
+  },
+  "1": {
+    "normal_points": 55232,
+    "seed": 1,
+    "singles": {
+      "calendar_median": 5.638354669333746,
+      "context_lstm": 5.638354669333746,
+      "context_lstm_calendar": 5.889676744533204,
+      "lstm": 5.638354669333746,
+      "lstm_ae": 6.075168835181097,
+      "moving_average": 4.5610847451146785,
+      "segment_statistics": 6.148776958545134
+    },
+    "unions": {
+      "learned": 8.639693268099935,
+      "mixed": 9.834380015252085,
+      "no_training": 8.526568650702329
+    }
+  },
+  "2": {
+    "normal_points": 55232,
+    "seed": 2,
+    "singles": {
+      "calendar_median": 5.638354669333746,
+      "context_lstm": 5.638354669333746,
+      "context_lstm_calendar": 4.931830949601899,
+      "lstm": 5.638354669333746,
+      "lstm_ae": 5.938335486573382,
+      "moving_average": 4.5610847451146785,
+      "segment_statistics": 6.148776958545134
+    },
+    "unions": {
+      "learned": 8.323784282147907,
+      "mixed": 8.724912546031996,
+      "no_training": 8.526568650702329
+    }
+  }
+}

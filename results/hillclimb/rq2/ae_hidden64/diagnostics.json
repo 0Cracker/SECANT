@@ -1,0 +1,226 @@
+{
+  "amplitude": [
+    {
+      "equal": 190,
+      "equal_fraction": 0.023649489668907144,
+      "higher": 2458,
+      "higher_fraction": 0.305949713716704,
+      "lower": 5386,
+      "lower_fraction": 0.6704007966143889,
+      "median_delta": -0.0022679994872305542,
+      "model": "ae_hidden64",
+      "observations": 8034
+    },
+    {
+      "equal": 273,
+      "equal_fraction": 0.03398058252427184,
+      "higher": 3644,
+      "higher_fraction": 0.45357231764998757,
+      "lower": 4117,
+      "lower_fraction": 0.5124470998257405,
+      "median_delta": -1.4901161193847656e-07,
+      "model": "ae_hidden64_untrained",
+      "observations": 8034
+    }
+  ],
+  "amplitude_by_full_current_window": [
+    {
+      "equal": 190,
+      "equal_fraction": 0.023649489668907144,
+      "full_current_event_window": false,
+      "higher": 2458,
+      "higher_fraction": 0.305949713716704,
+      "lower": 5386,
+      "lower_fraction": 0.6704007966143889,
+      "median_delta": -0.0022679994872305542,
+      "model": "ae_hidden64",
+      "observations": 8034
+    },
+    {
+      "equal": 273,
+      "equal_fraction": 0.03398058252427184,
+      "full_current_event_window": false,
+      "higher": 3644,
+      "higher_fraction": 0.45357231764998757,
+      "lower": 4117,
+      "lower_fraction": 0.5124470998257405,
+      "median_delta": -1.4901161193847656e-07,
+      "model": "ae_hidden64_untrained",
+      "observations": 8034
+    }
+  ],
+  "amplitude_by_prior_event": [
+    {
+      "equal": 141,
+      "equal_fraction": 0.0609597924773022,
+      "higher": 892,
+      "higher_fraction": 0.3856463467358409,
+      "lower": 1280,
+      "lower_fraction": 0.5533938607868569,
+      "median_delta": -2.101808786392212e-05,
+      "model": "ae_hidden64",
+      "observations": 2313,
+      "prior_event_in_input": false
+    },
+    {
+      "equal": 49,
+      "equal_fraction": 0.008564936199965041,
+      "higher": 1566,
+      "higher_fraction": 0.27372836916622967,
+      "lower": 4106,
+      "lower_fraction": 0.7177066946338053,
+      "median_delta": -0.004166120197623968,
+      "model": "ae_hidden64",
+      "observations": 5721,
+      "prior_event_in_input": true
+    },
+    {
+      "equal": 148,
+      "equal_fraction": 0.06398616515348032,
+      "higher": 974,
+      "higher_fraction": 0.4210981409424989,
+      "lower": 1191,
+      "lower_fraction": 0.5149156939040207,
+      "median_delta": -1.043081283569336e-07,
+      "model": "ae_hidden64_untrained",
+      "observations": 2313,
+      "prior_event_in_input": false
+    },
+    {
+      "equal": 125,
+      "equal_fraction": 0.021849327040727146,
+      "higher": 2670,
+      "higher_fraction": 0.46670162558993183,
+      "lower": 2926,
+      "lower_fraction": 0.511449047369341,
+      "median_delta": -2.423184923827648e-07,
+      "model": "ae_hidden64_untrained",
+      "observations": 5721,
+      "prior_event_in_input": true
+    }
+  ],
+  "amplitude_by_seed": [
+    {
+      "equal": 54,
+      "equal_fraction": 0.020164301717699777,
+      "higher": 755,
+      "higher_fraction": 0.28192681105302464,
+      "lower": 1869,
+      "lower_fraction": 0.6979088872292756,
+      "median_delta": -0.005443086847662926,
+      "model": "ae_hidden64",
+      "observations": 2678,
+      "seed": 0
+    },
+    {
+      "equal": 62,
+      "equal_fraction": 0.02315160567587752,
+      "higher": 776,
+      "higher_fraction": 0.28976848394324123,
+      "lower": 1840,
+      "lower_fraction": 0.6870799103808812,
+      "median_delta": -0.004163495032116771,
+      "model": "ae_hidden64",
+      "observations": 2678,
+      "seed": 1
+    },
+    {
+      "equal": 74,
+      "equal_fraction": 0.027632561613144136,
+      "higher": 927,
+      "higher_fraction": 0.34615384615384615,
+      "lower": 1677,
+      "lower_fraction": 0.6262135922330098,
+      "median_delta": -1.1047348380088806e-05,
+      "model": "ae_hidden64",
+      "observations": 2678,
+      "seed": 2
+    },
+    {
+      "equal": 83,
+      "equal_fraction": 0.0309932785660941,
+      "higher": 1360,
+      "higher_fraction": 0.5078416728902165,
+      "lower": 1235,
+      "lower_fraction": 0.46116504854368934,
+      "median_delta": 1.434236764907837e-07,
+      "model": "ae_hidden64_untrained",
+      "observations": 2678,
+      "seed": 0
+    },
+    {
+      "equal": 97,
+      "equal_fraction": 0.036221060492905154,
+      "higher": 947,
+      "higher_fraction": 0.3536221060492905,
+      "lower": 1634,
+      "lower_fraction": 0.6101568334578044,
+      "median_delta": -3.217160701751709e-05,
+      "model": "ae_hidden64_untrained",
+      "observations": 2678,
+      "seed": 1
+    },
+    {
+      "equal": 93,
+      "equal_fraction": 0.03472740851381628,
+      "higher": 1337,
+      "higher_fraction": 0.49925317401045555,
+      "lower": 1248,
+      "lower_fraction": 0.46601941747572817,
+      "median_delta": 0.0,
+      "model": "ae_hidden64_untrained",
+      "observations": 2678,
+      "seed": 2
+    }
+  ],
+  "amplitude_events": 115,
+  "dataset": "synth_dev2",
+  "model": "ae_hidden64",
+  "replay_pr_auc": {
+    "ae_hidden64": 0.6229043225816406,
+    "ae_hidden64_untrained": 0.6243138528459096
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "subtype_pr_auc": [
+    {
+      "count": 33,
+      "key": "amplitude_reduction",
+      "mean": 0.431266569417585,
+      "model": "ae_hidden64"
+    },
+    {
+      "count": 33,
+      "key": "level_shift",
+      "mean": 0.768163338056746,
+      "model": "ae_hidden64"
+    },
+    {
+      "count": 21,
+      "key": "variance_increase",
+      "mean": 0.690708820706456,
+      "model": "ae_hidden64"
+    },
+    {
+      "count": 33,
+      "key": "amplitude_reduction",
+      "mean": 0.42548575917634524,
+      "model": "ae_hidden64_untrained"
+    },
+    {
+      "count": 33,
+      "key": "level_shift",
+      "mean": 0.8387427839542866,
+      "model": "ae_hidden64_untrained"
+    },
+    {
+      "count": 21,
+      "key": "variance_increase",
+      "mean": 0.5760383811514599,
+      "model": "ae_hidden64_untrained"
+    }
+  ]
+}

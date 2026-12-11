@@ -1,0 +1,27 @@
+experiment: e2_sweep
+datasets:
+- synth_eval
+models:
+- id: lstm_ae_latent4
+  base: lstm_ae
+  latent: 4
+- lstm_ae
+- id: lstm_ae_latent16
+  base: lstm_ae
+  latent: 16
+horizons:
+- 12h
+- 24h
+seeds:
+- 0
+- 1
+- 2
+untrained: true
+evaluation:
+  aggregation:
+    horizon: 2h
+    min_steps: 4
+    sensitivity_horizons:
+    - 12h
+  plan_tables: true
+  workers: 6

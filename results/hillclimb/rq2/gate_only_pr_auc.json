@@ -1,0 +1,86 @@
+[
+  {
+    "model": "ae_calres",
+    "pr_auc": 0.617874296458731,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_calres_untrained",
+    "pr_auc": 0.6253736698884187,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_denoise",
+    "pr_auc": 0.6004585059037626,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_denoise_untrained",
+    "pr_auc": 0.5964695890944856,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_hidden128",
+    "pr_auc": 0.6086008298531618,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_hidden128_untrained",
+    "pr_auc": 0.598414723135762,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_hidden64",
+    "pr_auc": 0.6006785589484233,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_hidden64_untrained",
+    "pr_auc": 0.5996219158395665,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_memory",
+    "pr_auc": 0.5961824867385963,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_memory_untrained",
+    "pr_auc": 0.5981188578868438,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_timecond",
+    "pr_auc": 0.6298267137008496,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "ae_timecond_untrained",
+    "pr_auc": 0.6021916106411211,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "lstm_ae",
+    "pr_auc": 0.6003365717347161,
+    "series": 24,
+    "sources": 11
+  },
+  {
+    "model": "lstm_ae_untrained",
+    "pr_auc": 0.5964695890944856,
+    "series": 24,
+    "sources": 11
+  }
+]

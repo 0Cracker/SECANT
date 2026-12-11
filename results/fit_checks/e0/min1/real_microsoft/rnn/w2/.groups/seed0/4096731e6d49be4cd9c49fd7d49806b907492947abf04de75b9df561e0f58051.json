@@ -1,0 +1,85 @@
+{
+  "base_model": "rnn",
+  "best_epoch": 2,
+  "device": "cpu",
+  "fit_group": "real_microsoft/app1-01",
+  "fit_sha256": "ccc0aa54b60844db5d271d6bba033546dfe8df47d7bfee2444a395715720f39b",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.143041534423828,
+      "trained_windows": 200,
+      "val_loss": 0.8041556477546692,
+      "val_point_mse": 0.8041556477546692
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.08260498046875,
+      "trained_windows": 200,
+      "val_loss": 0.8003483414649963,
+      "val_point_mse": 0.8003483414649963
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0371063995361327,
+      "trained_windows": 200,
+      "val_loss": 0.8027359843254089,
+      "val_point_mse": 0.8027359843254089
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0090557861328124,
+      "trained_windows": 200,
+      "val_loss": 0.8089999556541443,
+      "val_point_mse": 0.8089999556541443
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.988763427734375,
+      "trained_windows": 200,
+      "val_loss": 0.814634382724762,
+      "val_point_mse": 0.814634382724762
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9664378356933594,
+      "trained_windows": 200,
+      "val_loss": 0.8173130750656128,
+      "val_point_mse": 0.8173130750656128
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.9499298095703125,
+      "trained_windows": 200,
+      "val_loss": 0.8148055076599121,
+      "val_point_mse": 0.8148055076599121
+    }
+  ],
+  "initial_val_loss": 0.8162901997566223,
+  "members": {
+    "app1-01": "648ef9af2f2003b1ffb8ccc3a8559ec237a51e60d1c745452f8527a3447ef9c2"
+  },
+  "model": "rnn",
+  "seconds": 0.011070750071667135,
+  "settings": {
+    "batch_size": 128,
+    "context": "full",
+    "device": "cpu",
+    "dropout": 0.1,
+    "epochs": 40,
+    "hidden": 32,
+    "latent": null,
+    "layers": 2,
+    "learning_rate": 0.001,
+    "min_best_epoch": 1,
+    "patience": 5,
+    "seed": 0,
+    "train_cap": 5000,
+    "window": 2
+  },
+  "signature": "4096731e6d49be4cd9c49fd7d49806b907492947abf04de75b9df561e0f58051",
+  "stop_reason": "early_stopping",
+  "train_windows": 200,
+  "untrained": false,
+  "val_windows": 53
+}

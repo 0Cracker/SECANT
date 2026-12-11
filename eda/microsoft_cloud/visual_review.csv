@@ -1,0 +1,21 @@
+review_id,event,type,assessment,visual_read,reason
+1,machine-01:14,Collective,disagree,Point-like,한 시점만 전역 상한을 넘고 직후 기준선으로 복귀
+2,app1-06:2,Unclear,disagree,Collective-like,약 30시간 동안 높은 수준이 지속되고 전후 관측은 낮음
+3,app1-05:7,Collective,supported,Collective,높은 값 두 개와 전후 복귀가 하나의 봉우리를 형성
+4,app2-05:7,Unclear,disagree,Collective-like,여러 시점에 걸쳐 완만한 상승과 하강이 함께 나타남
+5,app1-06:9,Collective,supported,Collective,낮은 기준선에서 여러 시점 급상승하고 다시 복귀
+6,app1-05:18,Unclear,uncertain,Point-like,세 시점으로 라벨링됐으나 가운데 값에 변화가 집중됨
+7,app1-05:3,Collective,disagree,Point-like,한 시점의 피크가 나머지 변화보다 압도적으로 큼
+8,app2-07:3,Collective,supported,Collective,서로 다른 두 시점이 전역 상한 밖에 연속해 나타남
+9,outbound-23:5,Unclear,uncertain,Point-like,0에 가까운 전후 값 사이 한 시점 급등이 세 시점으로 라벨링됨
+10,api-01:10,Unclear,disagree,Collective-like,라벨 구간의 상승이 시간대 기대 범위를 여러 시간 벗어남
+11,purchase-05:5,Collective,supported,Collective,평상시 시간대의 중앙값보다 높게 이어지는 봉우리
+12,app1-05:12,Collective,uncertain,Short pulse,네 시점 중 가운데 두 시점에 변화가 집중되고 다른 라벨의 피크와 비교가 필요함
+13,app1-04:24,Collective,supported,Collective,여러 번 급등과 복귀가 한 구간에 반복됨
+14,app1-08:9,Collective,supported,Collective,여러 시점에 걸친 급등과 점진적 감쇠
+15,app1-04:22,Collective,disagree,Point-like,큰 피크 하나가 구간의 시각적 형태를 지배함
+16,app1-08:5,Unclear,uncertain,Possible collective,초반 상승이 몇 시간 지속되나 평소의 변동과 겹치는 값이 많음
+17,app1-06:7,Collective,supported,Collective,높은 상태가 유지된 뒤 앞뒤의 낮은 수준으로 복귀
+18,app1-04:21,Unclear,uncertain,Point-like,라벨 길이는 세 시점이며 가운데 시점만 높음
+19,api-01:8,Unclear,disagree,Collective-like,여러 시간 동안 전역 상한과 시간대 기대 범위를 동시에 크게 초과
+20,api-01:13,Unclear,uncertain,Point-like,전후에 비해 가운데 시점이 크게 튀지만 원 라벨은 세 시점

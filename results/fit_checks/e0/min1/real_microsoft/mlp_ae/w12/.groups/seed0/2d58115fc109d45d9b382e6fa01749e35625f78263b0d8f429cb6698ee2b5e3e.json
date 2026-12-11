@@ -1,0 +1,147 @@
+{
+  "algorithm": "normal_coordinate_window_validation",
+  "base_model": "mlp_ae",
+  "best_epoch": 10,
+  "best_train_loss": 0.014653442427515984,
+  "device": "cpu",
+  "fit_group": "real_microsoft/app1-04",
+  "fit_sha256": "bcb96e4f00f5ff1fe1c5210a12024ed9c8e321ec0d4262efce0ee41a97ceb762",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.06919561296501416,
+      "trained_windows": 149,
+      "val_loss": 0.05659200996160507,
+      "val_point_mse": 0.063702292740345
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.05995409280661768,
+      "trained_windows": 149,
+      "val_loss": 0.04762998968362808,
+      "val_point_mse": 0.051351774483919144
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.051046173044499134,
+      "trained_windows": 149,
+      "val_loss": 0.03891788795590401,
+      "val_point_mse": 0.0408877469599247
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.04233148434018129,
+      "trained_windows": 149,
+      "val_loss": 0.03059629164636135,
+      "val_point_mse": 0.031863823533058167
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.03440390337233575,
+      "trained_windows": 149,
+      "val_loss": 0.023220563307404518,
+      "val_point_mse": 0.023997722193598747
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.02755998125012289,
+      "trained_windows": 149,
+      "val_loss": 0.017493275925517082,
+      "val_point_mse": 0.01761302724480629
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.023345467228217412,
+      "trained_windows": 149,
+      "val_loss": 0.013934794813394547,
+      "val_point_mse": 0.013173013925552368
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.019824012013889798,
+      "trained_windows": 149,
+      "val_loss": 0.012054426595568657,
+      "val_point_mse": 0.01145780086517334
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.018088726389328104,
+      "trained_windows": 149,
+      "val_loss": 0.011218957602977753,
+      "val_point_mse": 0.011546068824827671
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.017695577352639012,
+      "trained_windows": 149,
+      "val_loss": 0.01112381275743246,
+      "val_point_mse": 0.012803974561393261
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.01662752292300231,
+      "trained_windows": 149,
+      "val_loss": 0.011548147536814213,
+      "val_point_mse": 0.014926319010555744
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.01676026926744704,
+      "trained_windows": 149,
+      "val_loss": 0.012209413573145866,
+      "val_point_mse": 0.017812415957450867
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.01613100103083873,
+      "trained_windows": 149,
+      "val_loss": 0.013214610517024994,
+      "val_point_mse": 0.021417323499917984
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.015440838448953309,
+      "trained_windows": 149,
+      "val_loss": 0.014728326350450516,
+      "val_point_mse": 0.02709561213850975
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.015101485604407803,
+      "trained_windows": 149,
+      "val_loss": 0.01604899764060974,
+      "val_point_mse": 0.03318412974476814
+    }
+  ],
+  "initial_train_loss": 0.07313249260187149,
+  "initial_val_loss": 0.06595008820295334,
+  "members": {
+    "app1-04": "5582ef3a818251ebcce1689336d243e5b0795e5604b04e7d615fbdb0919326ba"
+  },
+  "model": "mlp_ae",
+  "seconds": 0.03742695797700435,
+  "settings": {
+    "batch_size": 128,
+    "context": "full",
+    "device": "cpu",
+    "dropout": 0.1,
+    "epochs": 40,
+    "hidden": 32,
+    "latent": 8,
+    "layers": 2,
+    "learning_rate": 0.001,
+    "min_best_epoch": 1,
+    "patience": 5,
+    "seed": 0,
+    "train_cap": 5000,
+    "window": 12
+  },
+  "signature": "2d58115fc109d45d9b382e6fa01749e35625f78263b0d8f429cb6698ee2b5e3e",
+  "stop_reason": "early_stopping",
+  "train_batch_size": 16,
+  "train_windows": 149,
+  "training_schedule": "adaptive_batch_20_updates",
+  "untrained": false,
+  "updates_per_epoch": 10,
+  "val_windows": 117
+}

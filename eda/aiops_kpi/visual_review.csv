@@ -1,0 +1,21 @@
+review_id,event,type,assessment,visual_read,reason
+1,a07ac296-de40-3a7c-8df3-91f642cc14d0:464,Point,uncertain,Gap-adjacent zero,앞뒤 결측과 라벨 군집 때문에 독립 급락 여부 보류
+2,a07ac296-de40-3a7c-8df3-91f642cc14d0:407,Unclear,uncertain,Fragmented fluctuations,주변 라벨과 결측이 많고 구간 안에 크고 작은 변동이 혼재
+3,adb2fde9-8589-3f5b-a410-5fe14386c7af:61,Unclear,uncertain,Possible collective,전역 기준보다 높지만 앞뒤도 높은 라벨 구간이 결측으로 끊김
+4,6efa3a07-4544-34a0-b921-a155bd1a05e8:74,Point,uncertain,Gap-adjacent zero,단일 0 주변에 연결되는 관측이 없어 급락의 지속 판단이 어려움
+5,a8c06b47-cc41-3738-9110-12df0ee4c721:8,Collective,disagree,Point-like,네 시점 가운데 한 시점만 압도적으로 높고 뒤 두 시점은 주변 범위 안
+6,a07ac296-de40-3a7c-8df3-91f642cc14d0:841,Point,uncertain,Gap-adjacent zero,0으로 급락하나 직후 결측 때문에 즉시 복귀 여부 미확인
+7,ffb82d38-5f00-37db-abc0-5d2e4e4cb6aa:11,Collective,supported,Collective,약 30분간 높아졌다가 인접 정상 수준으로 복귀
+8,43115f2a-baeb-3b01-96f7-4ea14188343c:54,Unclear,uncertain,Fragmented level shift,0 상태가 주변 라벨에도 이어져 단일 사건 경계를 구분하기 어려움
+9,a07ac296-de40-3a7c-8df3-91f642cc14d0:371,Unclear,uncertain,Short excursion,두 점 중 하나만 전역 상한 위이고 앞뒤가 결측으로 끊김
+10,da10a69f-d836-3baa-ad40-3e548ecf1fbd:20,Contextual,uncertain,Short trough,시간대 기대에서 벗어나지만 먼저 나타난 국소 하락과 평평한 저수준만으로도 탐지할 여지가 있음
+11,43115f2a-baeb-3b01-96f7-4ea14188343c:59,Unclear,uncertain,Mixed levels,0 상태와 높은 상태가 섞이고 인접 구간도 거의 전부 라벨링됨
+12,847e8ecc-f8d2-3a93-9107-f367a0aab37d:17,Collective,supported,Collective,전후 안정적인 수준과 달리 높은 피크가 구간에서 반복됨
+13,a07ac296-de40-3a7c-8df3-91f642cc14d0:711,Unclear,uncertain,Possible collective,여러 낮은 값이 연속하지만 주변 결측으로 사건 범위와 독립성이 불명확
+14,43115f2a-baeb-3b01-96f7-4ea14188343c:154,Collective,supported,Collective,시간대 기준을 벗어난 경사 상승이 이어지며 실제 피크는 표본 라벨 뒤에 있음
+15,43115f2a-baeb-3b01-96f7-4ea14188343c:85,Unclear,uncertain,Fragmented level shift,0 수준은 뚜렷하지만 앞뒤로 이어지는 다른 라벨과 결측이 경계를 나눔
+16,6d1114ae-be04-3c46-b5aa-be1a003a57cd:18,Unclear,uncertain,Fragmented step,두 시점 상승 뒤 결측을 사이에 두고 새 수준이 이어짐
+17,a07ac296-de40-3a7c-8df3-91f642cc14d0:600,Point,uncertain,Gap-adjacent zero,0 한 시점 주변에 관측 가능한 정상 연속 구간이 거의 없음
+18,42d6616d-c9c5-370a-a8ba-17ead74f3114:64,Unclear,uncertain,Small step,짧은 상승 뒤 유사한 수준이 이어지고 시간대 기대 범위 안에 위치
+19,847e8ecc-f8d2-3a93-9107-f367a0aab37d:45,Collective,supported,Collective,전역 상한 위의 새 수준이 연속해 나타나고 이후 하강
+20,a07ac296-de40-3a7c-8df3-91f642cc14d0:107,Point,uncertain,Gap-adjacent zeros,0 두 개는 전역 범위와 크게 다르지만 주변 정상 샘플과 떨어져 있음

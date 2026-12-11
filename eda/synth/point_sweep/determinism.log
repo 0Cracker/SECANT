@@ -1,0 +1,3 @@
+PASS generation: 72 byte-identical train/val prefixes; 324 events with verified strength and placement; 54 quotas
+Trained: 90/90 exact fit records
+Untrained: 90/90 exact fit records

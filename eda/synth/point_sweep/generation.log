@@ -1,0 +1,24 @@
+/Users/cracker/Developer/DNN/secant/scripts/inject_point.py:22: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  observed = pd.read_csv(reference_path, float_precision="round_trip")
+/Users/cracker/Developer/DNN/secant/scripts/inject_point.py:22: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  observed = pd.read_csv(reference_path, float_precision="round_trip")
+/Users/cracker/Developer/DNN/secant/scripts/inject_point.py:22: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  observed = pd.read_csv(reference_path, float_precision="round_trip")
+/Users/cracker/Developer/DNN/secant/scripts/inject_point.py:22: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  observed = pd.read_csv(reference_path, float_precision="round_trip")
+/Users/cracker/Developer/DNN/secant/scripts/inject_point.py:22: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  observed = pd.read_csv(reference_path, float_precision="round_trip")
+/Users/cracker/Developer/DNN/secant/scripts/inject_point.py:22: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  observed = pd.read_csv(reference_path, float_precision="round_trip")
+source                 api-01  aws_24ae8d  aws_c6585a  nyc_taxi  outbound-13  purchase-03  total
+subtype      strength                                                                           
+global_spike 1              6           6           6         6            6            6     36
+             2              6           6           6         6            6            6     36
+             3              6           6           6         6            6            6     36
+             4              6           6           6         6            6            6     36
+             5              6           6           6         6            6            6     36
+local_spike  2              6           6           6         6            6            6     36
+             3              6           6           6         6            6            6     36
+             4              6           6           6         6            6            6     36
+             6              6           6           6         6            6            6     36
+72 series, 324 events, 862 infeasible positions

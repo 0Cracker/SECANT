@@ -1,0 +1,33 @@
+EVAL nyc_taxi/seasonal_removal: 14 events; gate PASS
+EVAL purchase-03/seasonal_removal: 10 events; gate PASS
+EVAL outbound-13/seasonal_removal: 5 events; gate FAIL
+Traceback (most recent call last):
+  File "/Users/cracker/Developer/DNN/secant/scripts/inject_v2.py", line 695, in <module>
+    main()
+  File "/Users/cracker/Developer/DNN/secant/scripts/inject_v2.py", line 654, in main
+    seasonal_evaluation(indexed, digest, source_digests)
+  File "/Users/cracker/Developer/DNN/secant/scripts/inject_v2.py", line 631, in seasonal_evaluation
+    replace_seasonal_cases("synth_eval", cases, indexed, validity=validity)
+  File "/Users/cracker/Developer/DNN/secant/scripts/inject_v2.py", line 535, in replace_seasonal_cases
+    (staged / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/cracker/.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/Users/cracker/.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/Users/cracker/.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/Users/cracker/.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/Users/cracker/.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/Users/cracker/.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/Users/cracker/.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/Users/cracker/.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable

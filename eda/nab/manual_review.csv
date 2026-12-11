@@ -1,0 +1,50 @@
+file,window,type,evidence_start_idx,evidence_end_idx,phase_reference,review_note
+realAWSCloudwatch/ec2_cpu_utilization_24ae8d.csv,1,Point,3547,3547,,대표 시점의 상승이 한 관측에서 끝난다. 같은 채점 구간에 별도 급등도 보인다.
+realAWSCloudwatch/ec2_cpu_utilization_24ae8d.csv,2,Point,3777,3778,,두 관측이 연달아 상승한 뒤 이전 평탄 수준으로 돌아간다.
+realAWSCloudwatch/ec2_cpu_utilization_53ea38.csv,1,Collective,1496,1520,,반복 진동의 기준 수준이 올라갔다가 되돌아온다. 구간 끝쪽의 별도 피크는 제외했다.
+realAWSCloudwatch/ec2_cpu_utilization_53ea38.csv,2,Collective,2659,2693,,여러 관측의 수준 상승과 높은 반복 피크가 이어진 뒤 이전 수준으로 돌아간다.
+realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv,1,Point,1271,1271,,정상 진동에 겹친 한 관측의 극대 후 기존 진동 폭으로 복귀한다.
+realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv,2,Collective,2925,2957,,급락 전후 비교에서 진동의 중심이 낮아진 채 지속한다. 이후 별도 급등도 보인다.
+realAWSCloudwatch/ec2_cpu_utilization_77c1ca.csv,1,판단불가,1965,1985,,0과 상승 구간이 반복된다. 라벨 부근의 짧은 봉우리를 다른 봉우리와 구분할 근거가 부족하다.
+realAWSCloudwatch/ec2_cpu_utilization_825cc2.csv,1,판단불가,1767,1898,,앞쪽 앵커는 짧은 하락이고 뒤쪽 앵커는 오래 지속된 수준 하락이다. 수치는 뒤쪽 변화의 근거다.
+realAWSCloudwatch/ec2_cpu_utilization_ac20cd.csv,1,Collective,3575,3776,,라벨에서 포화 수준으로 전환되어 채점 구간 끝 이후에도 유지된다.
+realAWSCloudwatch/ec2_cpu_utilization_fe7f93.csv,1,Collective,759,788,,낮은 기준선에서 큰 고부하 진동이 연속된 뒤 기준선으로 돌아간다.
+realAWSCloudwatch/ec2_cpu_utilization_fe7f93.csv,2,Collective,2114,2140,,라벨 주변에서 여러 높은 봉우리와 급락이 묶여 나타난다.
+realAWSCloudwatch/ec2_cpu_utilization_fe7f93.csv,3,판단불가,2590,2615,,대표 시점의 피크는 전후의 반복 피크와 형태와 진폭이 유사하다.
+realAWSCloudwatch/ec2_disk_write_bytes_1ef3de.csv,1,Collective,2536,2691,,평탄한 구간 사이에 디스크 쓰기 급등이 밀집한다. 최고점 하나보다 연속된 급등 밀도가 두드러진다.
+realAWSCloudwatch/ec2_disk_write_bytes_c0d644.csv,1,Collective,1814,1894,,여러 고립 봉우리가 짧은 구간에 모인다. 대표 시점은 묶음 중 한 봉우리다.
+realAWSCloudwatch/ec2_disk_write_bytes_c0d644.csv,2,판단불가,2286,2310,,높은 봉우리가 여러 개다. 비슷한 고점이 양쪽에도 반복되어 대표 시점의 묶음 경계를 확정하기 어렵다.
+realAWSCloudwatch/ec2_disk_write_bytes_c0d644.csv,3,판단불가,2964,3098,,채점 구간 전체가 0이다. 기대했던 쓰기 주기나 장애 원인은 확인되지 않았다.
+realAWSCloudwatch/ec2_network_in_257a54.csv,1,Collective,1638,1644,,한 관측으로 끝나지 않는 네트워크 급증 묶음이다.
+realAWSCloudwatch/ec2_network_in_5abac7.csv,1,Collective,2608,2616,,네트워크 유입이 여러 큰 펄스와 바닥 복귀를 연달아 보인다.
+realAWSCloudwatch/ec2_network_in_5abac7.csv,2,Point,3209,3209,,대표 시점의 한 관측이 주변 부하와 반복 상단을 넘어선 뒤 직전 수준대에 돌아간다.
+realAWSCloudwatch/elb_request_count_8c0756.csv,1,Collective,780,790,,여러 요청량 피크 사이의 낮은 값도 함께 올라간 부하 묶음이다.
+realAWSCloudwatch/elb_request_count_8c0756.csv,2,Collective,3682,3685,,가장 큰 요청량 피크 뒤에 상승한 관측과 두 번째 피크가 이어진다.
+realAWSCloudwatch/grok_asg_anomaly.csv,1,Collective,1229,1331,,평탄 수준이 규칙적인 고저 진동으로 바뀐다. 중앙값보다 변동성 변화가 뚜렷하다.
+realAWSCloudwatch/grok_asg_anomaly.csv,2,Point,1569,1569,,반복 진동 위의 단발성 높은 피크다. 다음 값은 기존 진동 폭에 들어온다.
+realAWSCloudwatch/grok_asg_anomaly.csv,3,Collective,3753,3830,,중앙 수준이 0 근처로 급락하고 저수준 상태가 이어진다.
+realAWSCloudwatch/iio_us-east-1_i-a2eb1cd9_NetworkIn.csv,1,판단불가,218,245,,시점 라벨과 큰 첫 피크가 공식 구간 밖에 있다. 구간 안의 후속 봉우리를 같은 사건으로 확정할 수 없다.
+realAWSCloudwatch/iio_us-east-1_i-a2eb1cd9_NetworkIn.csv,2,Collective,336,342,,중앙 피크 앞뒤의 상승과 감쇠가 여러 관측에 걸친다.
+realAWSCloudwatch/rds_cpu_utilization_cc0c53.csv,1,Collective,3080,3180,,첫 높은 값 이후 기존보다 높은 수준에서 안정화된다.
+realAWSCloudwatch/rds_cpu_utilization_cc0c53.csv,2,Point,3579,3580,,한 관측의 상승과 바로 다음 하강 뒤 이전 수준으로 돌아간다.
+realAWSCloudwatch/rds_cpu_utilization_e47b3b.csv,1,Collective,946,972,,큰 피크와 감쇠 뒤 기준선이 이전보다 높은 수준에 정착해 유형을 구간으로 분류했다.
+realAWSCloudwatch/rds_cpu_utilization_e47b3b.csv,2,Collective,2585,2685,,CPU 레벨이 높은 상태로 전환되어 채점 구간 이후에도 유지된다.
+realKnownCause/ambient_temperature_system_failure.csv,1,Collective,3694,3756,,온도가 수십 시점 동안 평소 상단 바깥으로 솟아오르고 서서히 내려온다.
+realKnownCause/ambient_temperature_system_failure.csv,2,Collective,6168,6203,,일별 파형 위에 정상 하단을 장시간 벗어나는 온도 저점이 생겼다.
+realKnownCause/cpu_utilization_asg_misconfiguration.csv,1,Collective,17002,18049,,같은 구간의 두 앵커에서 각각 불규칙한 고부하와 지속된 저수준 패턴이 나타난다. 사건 수는 한 구간으로 센다.
+realKnownCause/ec2_request_latency_system_failure.csv,1,Point,2081,2082,,급락과 바로 뒤 반동 이후 이전 수준대로 돌아간다.
+realKnownCause/ec2_request_latency_system_failure.csv,2,Point,3394,3395,,두 관측에 걸친 큰 상승 뒤 이전 수준에 가까워진다.
+realKnownCause/ec2_request_latency_system_failure.csv,3,Collective,4023,4031,,시계열 끝에서 짧은 고저 진동이 연달아 시작된다. 종료 후 회복은 관측되지 않는다.
+realKnownCause/machine_temperature_system_failure.csv,1,Collective,2316,2464,,저온 상태에서 급격히 상승해 고온 수준의 다른 상태로 바뀐다.
+realKnownCause/machine_temperature_system_failure.csv,2,Collective,3730,4020,,긴 냉각 뒤 급락과 재가열이 이어진다. 피크 한 시점으로 형상을 설명하기 어렵다.
+realKnownCause/machine_temperature_system_failure.csv,3,Collective,16322,16391,,연속 하강과 반등이 저온 골을 만들고 이전과 다른 온도 범위가 지속된다. 주변에도 비슷한 골이 있다.
+realKnownCause/machine_temperature_system_failure.csv,4,Collective,19220,19770,,느린 냉각과 긴 저온 유지가 이어지고 급반등으로 끝난다.
+realKnownCause/nyc_taxi.csv,1,판단불가,5918,5965,week,평소보다 높은 저녁 승차량과 늦은 밤의 별도 극단 피크가 섞인다. 시간 맥락 조건과 절대 수준 조건이 혼재한다.
+realKnownCause/nyc_taxi.csv,2,Contextual,7163,7207,week,추수감사절에 통상적인 목요일 승차량의 아침과 저녁 정점이 함께 약해졌다.
+realKnownCause/nyc_taxi.csv,3,Contextual,8506,8549,week,크리스마스에 목요일 오후 승차량의 최대 수준이 동요일 기준보다 낮아졌다.
+realKnownCause/nyc_taxi.csv,4,Contextual,8832,8856,week,새해 첫날 밤에서 새벽의 승차량이 동요일 같은 시각보다 훨씬 높다. 소수의 절대 극단값도 포함된다.
+realKnownCause/nyc_taxi.csv,5,Collective,10060,10104,week,폭설로 수요가 장시간 내려가고 채점 대표 시점 주변의 관측이 평소 하단을 크게 벗어난다.
+realKnownCause/rogue_agent_key_hold.csv,1,Collective,733,761,,앵커는 0이지만 구간 안에서 평탄한 0이 지속적인 양의 키 누름 패턴으로 바뀐다.
+realKnownCause/rogue_agent_key_hold.csv,2,판단불가,1271,1330,,앵커가 0인 긴 구간에 놓이고 뒤쪽의 여러 활동 묶음 중 어느 쪽이 사용자 전환인지 특정하기 어렵다.
+realKnownCause/rogue_agent_key_updown.csv,1,판단불가,2448,2507,,앵커 주변의 0과 멀리 떨어진 활동 군집을 같은 사용자 전환으로 연결할 근거가 부족하다.
+realKnownCause/rogue_agent_key_updown.csv,2,판단불가,3052,3101,,앵커가 평탄한 0에 놓이고 뒤이어 분리된 여러 봉우리가 나타난다.

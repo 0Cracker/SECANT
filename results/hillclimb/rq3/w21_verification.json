@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "calendar_median": {
+      "match": true,
+      "w16_or_w20": "90fa8fb1469885291ee196cd67670135d0276936345aa9be291441b98405a5f3",
+      "w21_fresh_run": "90fa8fb1469885291ee196cd67670135d0276936345aa9be291441b98405a5f3"
+    },
+    "ctx_calres_mse": {
+      "match": true,
+      "w16_or_w20": "c6af45570c1ef7c2083c1d4239c0f3998b9d73a555604cb426b5751c9ffa36b7",
+      "w21_fresh_run": "c6af45570c1ef7c2083c1d4239c0f3998b9d73a555604cb426b5751c9ffa36b7"
+    },
+    "ctx_transformer": {
+      "match": true,
+      "w16_or_w20": "1cda39021b63bada953fdd7c65e699d2d189ecd6a1b68f6850eabd1c9ab45eb2",
+      "w21_fresh_run": "1cda39021b63bada953fdd7c65e699d2d189ecd6a1b68f6850eabd1c9ab45eb2"
+    },
+    "moving_average": {
+      "match": true,
+      "w16_or_w20": "111c2537202d7a214ddcd0b69f7960b2f9e4a5d9c58ad501e4423d127fdde82a",
+      "w21_fresh_run": "111c2537202d7a214ddcd0b69f7960b2f9e4a5d9c58ad501e4423d127fdde82a"
+    },
+    "persistence": {
+      "match": true,
+      "w16_or_w20": "760478d0e94522b0d79f02d8a4c4922dcdfa133d0234aa8b8f86128d8b889f99",
+      "w21_fresh_run": "760478d0e94522b0d79f02d8a4c4922dcdfa133d0234aa8b8f86128d8b889f99"
+    },
+    "segment_statistics": {
+      "match": true,
+      "w16_or_w20": "aa02459f79e3519ffdb08e177600a3dc3af54e6544a6662432908b34d27c5ae4",
+      "w21_fresh_run": "aa02459f79e3519ffdb08e177600a3dc3af54e6544a6662432908b34d27c5ae4"
+    }
+  },
+  "dataset": "synth_dev2",
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

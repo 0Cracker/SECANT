@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "fit_dataset": "synth_eval",
+  "reference_variant": "global_spike",
+  "source_seeds": {
+    "api-01": 105031,
+    "aws_24ae8d": 105137,
+    "aws_c6585a": 105239,
+    "nyc_taxi": 105331,
+    "outbound-13": 105437,
+    "purchase-03": 105541
+  },
+  "strengths": {"global_spike": [1, 2, 3, 4, 5], "local_spike": [2, 3, 4, 6]},
+  "events_per_source": 6,
+  "replicates": {"aws_24ae8d": 2, "aws_c6585a": 2},
+  "candidate_split": "test",
+  "event_samples": 1,
+  "min_spacing_hours": 24,
+  "echo_offsets_hours": [24, 168],
+  "echo_half_width_hours": 2,
+  "placement_attempts": 128,
+  "candidate_order": "shared random priorities across strengths and subtypes within a source and replicate",
+  "local_sign": "random preferred sign per position, then opposite sign when needed",
+  "window_hours": 2,
+  "train_normal_quantiles": [0.01, 0.99],
+  "train_sigma_ddof": 0,
+  "mad_scale": 1.4826,
+  "val_threshold_quantile": 0.99,
+  "point_gate": {"pr_auc": 0.5, "event_recall": 0.8}
+}

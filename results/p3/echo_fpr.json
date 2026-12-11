@@ -1,0 +1,610 @@
+[
+  {
+    "available_denominator": 12426,
+    "available_series": 160,
+    "available_series_seed": 480,
+    "ci95": [
+      0.011403179327286472,
+      0.06937031525573192
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 12426,
+    "rq": 1,
+    "scored_series": 157,
+    "scored_series_seed": 471,
+    "sources": 9,
+    "value": 0.0360969387755102
+  },
+  {
+    "available_denominator": 45,
+    "available_series": 160,
+    "available_series_seed": 480,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 45,
+    "rq": 1,
+    "scored_series": 3,
+    "scored_series_seed": 9,
+    "sources": 1,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 126,
+    "available_series": 25,
+    "available_series_seed": 75,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 126,
+    "rq": 2,
+    "scored_series": 3,
+    "scored_series_seed": 9,
+    "sources": 3,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 48,
+    "available_series": 25,
+    "available_series_seed": 75,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 48,
+    "rq": 2,
+    "scored_series": 1,
+    "scored_series_seed": 3,
+    "sources": 1,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 81,
+    "available_series": 18,
+    "available_series_seed": 54,
+    "ci95": [
+      0.0,
+      0.16666666666666666
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 81,
+    "rq": 3,
+    "scored_series": 10,
+    "scored_series_seed": 30,
+    "sources": 4,
+    "value": 0.05555555555555555
+  },
+  {
+    "available_denominator": 21,
+    "available_series": 18,
+    "available_series_seed": 54,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 21,
+    "rq": 3,
+    "scored_series": 1,
+    "scored_series_seed": 3,
+    "sources": 1,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 15099,
+    "available_series": 239,
+    "available_series_seed": 717,
+    "ci95": [
+      0.011338787058033092,
+      0.07385827664399092
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 15099,
+    "rq": 4,
+    "scored_series": 200,
+    "scored_series_seed": 600,
+    "sources": 9,
+    "value": 0.03943100697068951
+  },
+  {
+    "available_denominator": 114,
+    "available_series": 239,
+    "available_series_seed": 717,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 114,
+    "rq": 4,
+    "scored_series": 5,
+    "scored_series_seed": 15,
+    "sources": 1,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 12426,
+    "available_series": 160,
+    "available_series_seed": 480,
+    "ci95": [
+      0.020663265306122447,
+      0.07548708217855044
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 12426,
+    "rq": 1,
+    "scored_series": 157,
+    "scored_series_seed": 471,
+    "sources": 9,
+    "value": 0.046276874947509865
+  },
+  {
+    "available_denominator": 45,
+    "available_series": 160,
+    "available_series_seed": 480,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 45,
+    "rq": 1,
+    "scored_series": 3,
+    "scored_series_seed": 9,
+    "sources": 1,
+    "value": 0.26666666666666666
+  },
+  {
+    "available_denominator": 126,
+    "available_series": 25,
+    "available_series_seed": 75,
+    "ci95": [
+      0.0,
+      0.3333333333333333
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 126,
+    "rq": 2,
+    "scored_series": 3,
+    "scored_series_seed": 9,
+    "sources": 3,
+    "value": 0.11403508771929823
+  },
+  {
+    "available_denominator": 48,
+    "available_series": 25,
+    "available_series_seed": 75,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 48,
+    "rq": 2,
+    "scored_series": 1,
+    "scored_series_seed": 3,
+    "sources": 1,
+    "value": 0.10416666666666667
+  },
+  {
+    "available_denominator": 81,
+    "available_series": 18,
+    "available_series_seed": 54,
+    "ci95": [
+      0.0,
+      0.2708333333333333
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 81,
+    "rq": 3,
+    "scored_series": 10,
+    "scored_series_seed": 30,
+    "sources": 4,
+    "value": 0.09027777777777778
+  },
+  {
+    "available_denominator": 21,
+    "available_series": 18,
+    "available_series_seed": 54,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 21,
+    "rq": 3,
+    "scored_series": 1,
+    "scored_series_seed": 3,
+    "sources": 1,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 15099,
+    "available_series": 239,
+    "available_series_seed": 717,
+    "ci95": [
+      0.01929495333166838,
+      0.09519150506612652
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 15099,
+    "rq": 4,
+    "scored_series": 200,
+    "scored_series_seed": 600,
+    "sources": 9,
+    "value": 0.05456618931956582
+  },
+  {
+    "available_denominator": 114,
+    "available_series": 239,
+    "available_series_seed": 717,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 114,
+    "rq": 4,
+    "scored_series": 5,
+    "scored_series_seed": 15,
+    "sources": 1,
+    "value": 0.18083333333333332
+  },
+  {
+    "available_denominator": 12426,
+    "available_series": 160,
+    "available_series_seed": 480,
+    "ci95": [
+      0.00773478835978836,
+      0.05912375598387501
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 12426,
+    "rq": 1,
+    "scored_series": 157,
+    "scored_series_seed": 471,
+    "sources": 9,
+    "value": 0.02947425883933821
+  },
+  {
+    "available_denominator": 45,
+    "available_series": 160,
+    "available_series_seed": 480,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 45,
+    "rq": 1,
+    "scored_series": 3,
+    "scored_series_seed": 9,
+    "sources": 1,
+    "value": 0.19999999999999998
+  },
+  {
+    "available_denominator": 126,
+    "available_series": 25,
+    "available_series_seed": 75,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 126,
+    "rq": 2,
+    "scored_series": 3,
+    "scored_series_seed": 9,
+    "sources": 3,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 48,
+    "available_series": 25,
+    "available_series_seed": 75,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 48,
+    "rq": 2,
+    "scored_series": 1,
+    "scored_series_seed": 3,
+    "sources": 1,
+    "value": 0.08333333333333333
+  },
+  {
+    "available_denominator": 81,
+    "available_series": 18,
+    "available_series_seed": 54,
+    "ci95": [
+      0.0,
+      0.125
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 81,
+    "rq": 3,
+    "scored_series": 10,
+    "scored_series_seed": 30,
+    "sources": 4,
+    "value": 0.041666666666666664
+  },
+  {
+    "available_denominator": 21,
+    "available_series": 18,
+    "available_series_seed": 54,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 21,
+    "rq": 3,
+    "scored_series": 1,
+    "scored_series_seed": 3,
+    "sources": 1,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 15099,
+    "available_series": 239,
+    "available_series_seed": 717,
+    "ci95": [
+      0.007542795204501554,
+      0.05885632488592146
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 15099,
+    "rq": 4,
+    "scored_series": 200,
+    "scored_series_seed": 600,
+    "sources": 9,
+    "value": 0.030868904146020552
+  },
+  {
+    "available_denominator": 114,
+    "available_series": 239,
+    "available_series_seed": 717,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 114,
+    "rq": 4,
+    "scored_series": 5,
+    "scored_series_seed": 15,
+    "sources": 1,
+    "value": 0.13666666666666666
+  },
+  {
+    "available_denominator": 12426,
+    "available_series": 160,
+    "available_series_seed": 480,
+    "ci95": [
+      0.012544800327538424,
+      0.06591970584530107
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 12426,
+    "rq": 1,
+    "scored_series": 157,
+    "scored_series_seed": 471,
+    "sources": 9,
+    "value": 0.03345930964978584
+  },
+  {
+    "available_denominator": 45,
+    "available_series": 160,
+    "available_series_seed": 480,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 45,
+    "rq": 1,
+    "scored_series": 3,
+    "scored_series_seed": 9,
+    "sources": 1,
+    "value": 0.06666666666666668
+  },
+  {
+    "available_denominator": 126,
+    "available_series": 25,
+    "available_series_seed": 75,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 126,
+    "rq": 2,
+    "scored_series": 3,
+    "scored_series_seed": 9,
+    "sources": 3,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 48,
+    "available_series": 25,
+    "available_series_seed": 75,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 48,
+    "rq": 2,
+    "scored_series": 1,
+    "scored_series_seed": 3,
+    "sources": 1,
+    "value": 0.020833333333333332
+  },
+  {
+    "available_denominator": 81,
+    "available_series": 18,
+    "available_series_seed": 54,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 81,
+    "rq": 3,
+    "scored_series": 10,
+    "scored_series_seed": 30,
+    "sources": 4,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 21,
+    "available_series": 18,
+    "available_series_seed": 54,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 21,
+    "rq": 3,
+    "scored_series": 1,
+    "scored_series_seed": 3,
+    "sources": 1,
+    "value": 0.0
+  },
+  {
+    "available_denominator": 15099,
+    "available_series": 239,
+    "available_series_seed": 717,
+    "ci95": [
+      0.009698475686570925,
+      0.0547640673553372
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_1d",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 15099,
+    "rq": 4,
+    "scored_series": 200,
+    "scored_series_seed": 600,
+    "sources": 9,
+    "value": 0.02735738431174939
+  },
+  {
+    "available_denominator": 114,
+    "available_series": 239,
+    "available_series_seed": 717,
+    "ci95": [
+      null,
+      null
+    ],
+    "dataset": "synth_eval2",
+    "metric": "FPR_echo_7d",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 114,
+    "rq": 4,
+    "scored_series": 5,
+    "scored_series_seed": 15,
+    "sources": 1,
+    "value": 0.04416666666666667
+  }
+]

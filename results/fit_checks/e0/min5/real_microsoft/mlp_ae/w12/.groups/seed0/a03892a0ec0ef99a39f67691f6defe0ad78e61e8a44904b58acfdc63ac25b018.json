@@ -1,0 +1,225 @@
+{
+  "base_model": "mlp_ae",
+  "best_epoch": 22,
+  "device": "cpu",
+  "fit_group": "real_microsoft/api-01",
+  "fit_sha256": "470ded6cb0a2f1acff005119522fb77773514fc20476dc6ab35daf552f574731",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8884286456090296,
+      "trained_windows": 3483,
+      "val_loss": 0.6426163911819458,
+      "val_point_mse": 0.6426163911819458
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.613829322221325,
+      "trained_windows": 3483,
+      "val_loss": 0.5272762179374695,
+      "val_point_mse": 0.5272762179374695
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3831802179783951,
+      "trained_windows": 3483,
+      "val_loss": 0.2838904559612274,
+      "val_point_mse": 0.2838904559612274
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2332417578181076,
+      "trained_windows": 3483,
+      "val_loss": 0.15639182925224304,
+      "val_point_mse": 0.15639182925224304
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.15890749138112797,
+      "trained_windows": 3483,
+      "val_loss": 0.09554602950811386,
+      "val_point_mse": 0.09554602950811386
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.12565706106838123,
+      "trained_windows": 3483,
+      "val_loss": 0.07667418569326401,
+      "val_point_mse": 0.07667418569326401
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.11384447148706664,
+      "trained_windows": 3483,
+      "val_loss": 0.06535343825817108,
+      "val_point_mse": 0.06535343825817108
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.09663644769292366,
+      "trained_windows": 3483,
+      "val_loss": 0.05523642525076866,
+      "val_point_mse": 0.05523642525076866
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.09246586972942238,
+      "trained_windows": 3483,
+      "val_loss": 0.04790286347270012,
+      "val_point_mse": 0.04790286347270012
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.08638517000262436,
+      "trained_windows": 3483,
+      "val_loss": 0.04373972490429878,
+      "val_point_mse": 0.04373972490429878
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.08166467106414191,
+      "trained_windows": 3483,
+      "val_loss": 0.04164036735892296,
+      "val_point_mse": 0.04164036735892296
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.08271669075128302,
+      "trained_windows": 3483,
+      "val_loss": 0.039700742810964584,
+      "val_point_mse": 0.039700742810964584
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.07460476275391185,
+      "trained_windows": 3483,
+      "val_loss": 0.03697226196527481,
+      "val_point_mse": 0.03697226196527481
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.07598253984475936,
+      "trained_windows": 3483,
+      "val_loss": 0.03605514392256737,
+      "val_point_mse": 0.03605514392256737
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.0731210065168654,
+      "trained_windows": 3483,
+      "val_loss": 0.035383570939302444,
+      "val_point_mse": 0.035383570939302444
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.07245128893352534,
+      "trained_windows": 3483,
+      "val_loss": 0.03506461903452873,
+      "val_point_mse": 0.03506461903452873
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.06931784862832642,
+      "trained_windows": 3483,
+      "val_loss": 0.03352060168981552,
+      "val_point_mse": 0.03352060168981552
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.06708069460986847,
+      "trained_windows": 3483,
+      "val_loss": 0.0343702994287014,
+      "val_point_mse": 0.0343702994287014
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.06321505585724412,
+      "trained_windows": 3483,
+      "val_loss": 0.03378050774335861,
+      "val_point_mse": 0.03378050774335861
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.06438713938964703,
+      "trained_windows": 3483,
+      "val_loss": 0.033935584127902985,
+      "val_point_mse": 0.033935584127902985
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.062108037939298914,
+      "trained_windows": 3483,
+      "val_loss": 0.034121401607990265,
+      "val_point_mse": 0.034121401607990265
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.062051458191741585,
+      "trained_windows": 3483,
+      "val_loss": 0.03317391872406006,
+      "val_point_mse": 0.03317391872406006
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.06591599733022448,
+      "trained_windows": 3483,
+      "val_loss": 0.03468593209981918,
+      "val_point_mse": 0.03468593209981918
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.05965452279094441,
+      "trained_windows": 3483,
+      "val_loss": 0.03514544665813446,
+      "val_point_mse": 0.03514544665813446
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.0622837089650288,
+      "trained_windows": 3483,
+      "val_loss": 0.03459565341472626,
+      "val_point_mse": 0.03459565341472626
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.059708346931748854,
+      "trained_windows": 3483,
+      "val_loss": 0.03394021838903427,
+      "val_point_mse": 0.03394021838903427
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.05969280338205211,
+      "trained_windows": 3483,
+      "val_loss": 0.033908698707818985,
+      "val_point_mse": 0.033908698707818985
+    }
+  ],
+  "initial_val_loss": 0.8137118220329285,
+  "members": {
+    "api-01": "61bc9daa6e0a2af866d3c107db3800e45f975693ee1a831b077d0d7ab7573122"
+  },
+  "model": "mlp_ae",
+  "seconds": 0.23187404195778072,
+  "settings": {
+    "batch_size": 128,
+    "context": "full",
+    "device": "cpu",
+    "dropout": 0.1,
+    "epochs": 40,
+    "hidden": 32,
+    "latent": null,
+    "layers": 2,
+    "learning_rate": 0.001,
+    "min_best_epoch": 5,
+    "patience": 5,
+    "seed": 0,
+    "train_cap": 5000,
+    "window": 12
+  },
+  "signature": "a03892a0ec0ef99a39f67691f6defe0ad78e61e8a44904b58acfdc63ac25b018",
+  "stop_reason": "early_stopping",
+  "train_windows": 3483,
+  "untrained": false,
+  "val_windows": 1223
+}

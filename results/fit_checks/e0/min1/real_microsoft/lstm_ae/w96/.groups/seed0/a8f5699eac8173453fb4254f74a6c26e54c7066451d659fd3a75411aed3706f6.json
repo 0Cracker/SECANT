@@ -1,0 +1,84 @@
+{
+  "algorithm": "normal_coordinate_window_validation",
+  "base_model": "lstm_ae",
+  "best_epoch": 1,
+  "best_train_loss": 4.0661227103555575e-05,
+  "device": "mps",
+  "fit_group": "real_microsoft/ingress-02",
+  "fit_sha256": "3bc68782ec418b459820cca2299e9441d511eb7597aa0e11795a31b3f760dfd5",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.0004276578426361084,
+      "trained_windows": 5000,
+      "val_loss": 700834816.0,
+      "val_point_mse": 709758016.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 4.1414475440979006e-05,
+      "trained_windows": 5000,
+      "val_loss": 700834816.0,
+      "val_point_mse": 709758016.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.2400622963905337e-05,
+      "trained_windows": 5000,
+      "val_loss": 700834816.0,
+      "val_point_mse": 709758016.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.6712334156036376e-05,
+      "trained_windows": 5000,
+      "val_loss": 700834816.0,
+      "val_point_mse": 709758016.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.1696014702320098e-05,
+      "trained_windows": 5000,
+      "val_loss": 700834816.0,
+      "val_point_mse": 709758016.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.7673848569393157e-05,
+      "trained_windows": 5000,
+      "val_loss": 700834816.0,
+      "val_point_mse": 709758016.0
+    }
+  ],
+  "initial_train_loss": 0.004634492564946413,
+  "initial_val_loss": 700831616.0,
+  "members": {
+    "ingress-02": "ac7354773680b9d417c9cc67824a22cd4e42cac6a3da1aaff0c283f8e079da54"
+  },
+  "model": "lstm_ae",
+  "seconds": 2.458251625066623,
+  "settings": {
+    "batch_size": 128,
+    "context": "full",
+    "device": "mps",
+    "dropout": 0.1,
+    "epochs": 40,
+    "hidden": 32,
+    "latent": 8,
+    "layers": 2,
+    "learning_rate": 0.001,
+    "min_best_epoch": 1,
+    "patience": 5,
+    "seed": 0,
+    "train_cap": 5000,
+    "window": 96
+  },
+  "signature": "a8f5699eac8173453fb4254f74a6c26e54c7066451d659fd3a75411aed3706f6",
+  "stop_reason": "early_stopping",
+  "train_batch_size": 128,
+  "train_windows": 5000,
+  "training_schedule": "adaptive_batch_20_updates",
+  "untrained": false,
+  "updates_per_epoch": 40,
+  "val_windows": 3150
+}

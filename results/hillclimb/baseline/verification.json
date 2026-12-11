@@ -1,0 +1,55 @@
+{
+  "baseline": {
+    "decision_rows": 80,
+    "distinct_variants": 20,
+    "errors": 0,
+    "independent_measurement_matches_rq1_mlp": true,
+    "source_bootstrap_draws_per_metric": 1000
+  },
+  "determinism": {
+    "byte_identical": true,
+    "command": ".venv/bin/python -I scripts/hc_measure.py --rq 1 --model mlp",
+    "independent_score_workspaces": true,
+    "runs": [
+      {
+        "exit_code": 0,
+        "sha256": "6373c3a60302921daffbc733d70cb381762a645fdb3b5171f62edffd29545593"
+      },
+      {
+        "exit_code": 0,
+        "sha256": "6373c3a60302921daffbc733d70cb381762a645fdb3b5171f62edffd29545593"
+      }
+    ]
+  },
+  "generation_contract": {
+    "synth_dev2": {
+      "events": 1090,
+      "series": 184
+    },
+    "synth_eval2": {
+      "events": 1157,
+      "lock_sha256": "49448f64a935bc3afa52c6ad1b44bd63b9576f44dae49954ff777fbe3ef05536",
+      "series": 239
+    }
+  },
+  "global_5_miss_example": {
+    "calendar_median_score": 6.5544,
+    "calendar_median_threshold": 22.9327,
+    "injected_value": 0.6395,
+    "original_value": 0.134,
+    "segment_statistics_score": 0.846,
+    "segment_statistics_threshold": 2.7579,
+    "source": "aws_24ae8d",
+    "timestamp_utc": "2014-02-26T07:15:00Z",
+    "window_steps": 24
+  },
+  "holdout": {
+    "measurement_without_env_exit_code": 2,
+    "model_scores_generated": false
+  },
+  "pytest": {
+    "command": ".venv/bin/python -I -B -m pytest -o pythonpath=. -p no:cacheprovider",
+    "exit_code": 0,
+    "passed": 55
+  }
+}

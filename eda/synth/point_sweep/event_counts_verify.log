@@ -1,0 +1,17 @@
+                      series_id   PR-AUC   pr_auc     delta
+   purchase-03__local_spike__k4 0.521032 0.666667 -0.145635
+   purchase-03__local_spike__k3 0.233730 0.333333 -0.099603
+        api-01__local_spike__k2 0.436243 0.533333 -0.097090
+   outbound-13__local_spike__k3 0.355880 0.440476 -0.084596
+        api-01__local_spike__k3 0.594048 0.661111 -0.067063
+   outbound-13__local_spike__k4 0.594048 0.656746 -0.062698
+      nyc_taxi__local_spike__k3 0.106108 0.166667 -0.060559
+   purchase-03__local_spike__k2 0.098958 0.130435 -0.031477
+   outbound-13__local_spike__k2 0.189486 0.214286 -0.024800
+      nyc_taxi__local_spike__k2 0.018309 0.029703 -0.011394
+aws_24ae8d__local_spike__k6__r2 0.025534 0.029752 -0.004218
+aws_24ae8d__local_spike__k6__r1 0.024294 0.028308 -0.004015
+purchase-03__local_spike__k4 unscaled residual event scores [6938.568] runner residual event scores [1.85290497 1.85290501 1.85290505 1.85290513] negatives higher than event scores 3 3 quantized runner AP 0.6031746031746031
+purchase-03__local_spike__k3 unscaled residual event scores [5203.926] runner residual event scores [1.04225904 1.04225906 1.04225907 1.0422591 ] negatives higher than event scores 12 12 quantized runner AP 0.3333333333333333
+api-01__local_spike__k2 unscaled residual event scores [21.576772 21.576772] runner residual event scores [0.47612611 0.47612615 0.47612616 0.4761262  0.47612621 0.47612622] negatives higher than event scores 4 4 quantized runner AP 0.6
+PASS independent event matrix reconciliation for 126 model/strength cells

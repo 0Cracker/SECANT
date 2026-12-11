@@ -1,0 +1,134 @@
+{
+  "best_no_training_baseline": {
+    "model": "calendar_median",
+    "pr_auc": 0.48628938761052964
+  },
+  "best_no_training_guards": {
+    "FPR": {
+      "sources": 6,
+      "value": 0.0410526387095541
+    },
+    "FPR_echo_7d": {
+      "sources": 4,
+      "value": 0.0020226537216828477
+    }
+  },
+  "bootstrap_requested": 1000,
+  "bootstrap_seed": 0,
+  "by_type_pr_auc": null,
+  "counts": {
+    "events": 1090,
+    "series": 184,
+    "sources": 11,
+    "target_events": 181,
+    "target_series": 15,
+    "target_sources": 6
+  },
+  "dataset": "synth_dev2",
+  "errors": 0,
+  "evaluation_errors": {},
+  "guards": {
+    "FPR": {
+      "sources": 6,
+      "value": 0.03672456377365701
+    },
+    "FPR_echo_7d": {
+      "sources": 4,
+      "value": 0.0013686623516720603
+    }
+  },
+  "learning_gain": {
+    "bootstrap_draws": 1000,
+    "ci95": [
+      -0.03132309951253365,
+      0.05726167054455595
+    ],
+    "paired_candidate_pr_auc": 0.514546086646346,
+    "paired_untrained_pr_auc": 0.5031870762568202,
+    "sources": 6,
+    "value": 0.011359010389525803
+  },
+  "missing_thresholds": 0,
+  "model": "ctx_calres",
+  "per_seed": [
+    {
+      "best_no_training_baseline": "calendar_median",
+      "best_no_training_pr_auc": 0.48628938761052964,
+      "guards": {
+        "FPR": {
+          "sources": 6,
+          "value": 0.03449560184254393
+        },
+        "FPR_echo_7d": {
+          "sources": 4,
+          "value": 0.0023125674217907223
+        }
+      },
+      "learning_gain": 0.015431572454999376,
+      "pr_auc": 0.5213031224310369,
+      "seed": 0,
+      "untrained_pr_auc": 0.5058715499760376
+    },
+    {
+      "best_no_training_baseline": "calendar_median",
+      "best_no_training_pr_auc": 0.48628938761052964,
+      "guards": {
+        "FPR": {
+          "sources": 6,
+          "value": 0.03863881198660356
+        },
+        "FPR_echo_7d": {
+          "sources": 4,
+          "value": 0.0006944444444444445
+        }
+      },
+      "learning_gain": 0.017539951191024805,
+      "pr_auc": 0.5185599510640136,
+      "seed": 1,
+      "untrained_pr_auc": 0.5010199998729888
+    },
+    {
+      "best_no_training_baseline": "calendar_median",
+      "best_no_training_pr_auc": 0.48628938761052964,
+      "guards": {
+        "FPR": {
+          "sources": 6,
+          "value": 0.03703927749182354
+        },
+        "FPR_echo_7d": {
+          "sources": 4,
+          "value": 0.001098975188781014
+        }
+      },
+      "learning_gain": 0.0011055075225531175,
+      "pr_auc": 0.5037751864439873,
+      "seed": 2,
+      "untrained_pr_auc": 0.5026696789214342
+    }
+  ],
+  "pr_auc": {
+    "bootstrap_draws": 1000,
+    "ci95": [
+      0.4127178519057792,
+      0.6236089739812531
+    ],
+    "sources": 6,
+    "value": 0.514546086646346
+  },
+  "primary": "point",
+  "rq": 3,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "target": [
+    "day_profile_swap",
+    "peak_missing",
+    "offpeak_peak"
+  ],
+  "untrained": {
+    "model": "ctx_calres_untrained",
+    "pr_auc": 0.5031870762568202
+  }
+}

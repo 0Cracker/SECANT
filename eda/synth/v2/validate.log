@@ -1,0 +1,3 @@
+PASS contract synth_dev: 126 series, 510 events; schema, bounds, labels, untouched train/val and clean values
+PASS contract synth_eval: 31 series, 422 events; schema, bounds, labels, untouched train/val and clean values
+PASS contract synth_mixed: 4 series, 48 events; schema, bounds, labels, untouched train/val and clean values

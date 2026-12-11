@@ -1,0 +1,79 @@
+{
+  "algorithm": "normal_coordinate_window_validation",
+  "base_model": "mlp_ae",
+  "best_epoch": 1,
+  "device": "cpu",
+  "fit_group": "real_microsoft/ingress-02",
+  "fit_sha256": "3bc68782ec418b459820cca2299e9441d511eb7597aa0e11795a31b3f760dfd5",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.0314810791015625,
+      "trained_windows": 5000,
+      "val_loss": 709674688.0,
+      "val_point_mse": 692674432.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.01784410400390625,
+      "trained_windows": 5000,
+      "val_loss": 712100032.0,
+      "val_point_mse": 706132480.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.008285343170166016,
+      "trained_windows": 5000,
+      "val_loss": 717923712.0,
+      "val_point_mse": 719513152.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.003281608581542969,
+      "trained_windows": 5000,
+      "val_loss": 719779776.0,
+      "val_point_mse": 722629248.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0014361525535583496,
+      "trained_windows": 5000,
+      "val_loss": 719107776.0,
+      "val_point_mse": 726430848.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0008676685333251954,
+      "trained_windows": 5000,
+      "val_loss": 718072704.0,
+      "val_point_mse": 726805248.0
+    }
+  ],
+  "initial_val_loss": 708458816.0,
+  "members": {
+    "ingress-02": "ac7354773680b9d417c9cc67824a22cd4e42cac6a3da1aaff0c283f8e079da54"
+  },
+  "model": "mlp_ae",
+  "seconds": 0.06935104203876108,
+  "settings": {
+    "batch_size": 128,
+    "context": "full",
+    "device": "cpu",
+    "dropout": 0.1,
+    "epochs": 40,
+    "hidden": 32,
+    "latent": 8,
+    "layers": 2,
+    "learning_rate": 0.001,
+    "min_best_epoch": 1,
+    "patience": 5,
+    "seed": 0,
+    "train_cap": 5000,
+    "window": 96
+  },
+  "signature": "e4f388eba5245f5632b3aee2c0d665cf096d6352471d4248cc76a40f5b379e21",
+  "stop_reason": "early_stopping",
+  "train_windows": 5000,
+  "untrained": false,
+  "val_windows": 3150
+}

@@ -1,0 +1,14 @@
+{
+  "attempt": 7,
+  "dataset": "synth_dev2",
+  "model": "ae_calres_tc_win",
+  "prerequisites": {
+    "ae_calres_tc": "revert",
+    "ae_calres_win": "revert"
+  },
+  "reason": "시도 5나 6 중 하나를 유지해야 결합 후보를 측정한다.",
+  "rq": 2,
+  "seeds": [0, 1, 2],
+  "superseded_by": "hc_measure.json",
+  "verdict": "skip"
+}

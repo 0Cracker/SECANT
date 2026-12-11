@@ -1,0 +1,226 @@
+{
+  "amplitude": [
+    {
+      "equal": 175,
+      "equal_fraction": 0.021782424695046054,
+      "higher": 2186,
+      "higher_fraction": 0.27209360219068957,
+      "lower": 5673,
+      "lower_fraction": 0.7061239731142643,
+      "median_delta": -0.003914782777428627,
+      "model": "ae_denoise",
+      "observations": 8034
+    },
+    {
+      "equal": 310,
+      "equal_fraction": 0.038586009459795866,
+      "higher": 2750,
+      "higher_fraction": 0.3422952452078666,
+      "lower": 4974,
+      "lower_fraction": 0.6191187453323376,
+      "median_delta": -4.857254680246115e-06,
+      "model": "ae_denoise_untrained",
+      "observations": 8034
+    }
+  ],
+  "amplitude_by_full_current_window": [
+    {
+      "equal": 175,
+      "equal_fraction": 0.021782424695046054,
+      "full_current_event_window": false,
+      "higher": 2186,
+      "higher_fraction": 0.27209360219068957,
+      "lower": 5673,
+      "lower_fraction": 0.7061239731142643,
+      "median_delta": -0.003914782777428627,
+      "model": "ae_denoise",
+      "observations": 8034
+    },
+    {
+      "equal": 310,
+      "equal_fraction": 0.038586009459795866,
+      "full_current_event_window": false,
+      "higher": 2750,
+      "higher_fraction": 0.3422952452078666,
+      "lower": 4974,
+      "lower_fraction": 0.6191187453323376,
+      "median_delta": -4.857254680246115e-06,
+      "model": "ae_denoise_untrained",
+      "observations": 8034
+    }
+  ],
+  "amplitude_by_prior_event": [
+    {
+      "equal": 141,
+      "equal_fraction": 0.0609597924773022,
+      "higher": 845,
+      "higher_fraction": 0.3653264159100735,
+      "lower": 1327,
+      "lower_fraction": 0.5737137916126243,
+      "median_delta": -0.0003224313259124756,
+      "model": "ae_denoise",
+      "observations": 2313,
+      "prior_event_in_input": false
+    },
+    {
+      "equal": 34,
+      "equal_fraction": 0.005943016955077784,
+      "higher": 1341,
+      "higher_fraction": 0.2343995804929208,
+      "lower": 4346,
+      "lower_fraction": 0.7596574025520014,
+      "median_delta": -0.004861786961555481,
+      "model": "ae_denoise",
+      "observations": 5721,
+      "prior_event_in_input": true
+    },
+    {
+      "equal": 184,
+      "equal_fraction": 0.07955036748811067,
+      "higher": 825,
+      "higher_fraction": 0.35667963683527887,
+      "lower": 1304,
+      "lower_fraction": 0.5637699956766105,
+      "median_delta": -4.332512617111206e-06,
+      "model": "ae_denoise_untrained",
+      "observations": 2313,
+      "prior_event_in_input": false
+    },
+    {
+      "equal": 126,
+      "equal_fraction": 0.02202412165705296,
+      "higher": 1925,
+      "higher_fraction": 0.336479636427198,
+      "lower": 3670,
+      "lower_fraction": 0.6414962419157489,
+      "median_delta": -4.936009645462036e-06,
+      "model": "ae_denoise_untrained",
+      "observations": 5721,
+      "prior_event_in_input": true
+    }
+  ],
+  "amplitude_by_seed": [
+    {
+      "equal": 49,
+      "equal_fraction": 0.018297236743838687,
+      "higher": 638,
+      "higher_fraction": 0.23823749066467514,
+      "lower": 1991,
+      "lower_fraction": 0.7434652725914862,
+      "median_delta": -0.012631716206669807,
+      "model": "ae_denoise",
+      "observations": 2678,
+      "seed": 0
+    },
+    {
+      "equal": 69,
+      "equal_fraction": 0.025765496639283045,
+      "higher": 803,
+      "higher_fraction": 0.2998506348020911,
+      "lower": 1806,
+      "lower_fraction": 0.6743838685586259,
+      "median_delta": -2.617761492729187e-05,
+      "model": "ae_denoise",
+      "observations": 2678,
+      "seed": 1
+    },
+    {
+      "equal": 57,
+      "equal_fraction": 0.02128454070201643,
+      "higher": 745,
+      "higher_fraction": 0.2781926811053025,
+      "lower": 1876,
+      "lower_fraction": 0.700522778192681,
+      "median_delta": -0.0031937677413225174,
+      "model": "ae_denoise",
+      "observations": 2678,
+      "seed": 2
+    },
+    {
+      "equal": 74,
+      "equal_fraction": 0.027632561613144136,
+      "higher": 841,
+      "higher_fraction": 0.3140403286034354,
+      "lower": 1763,
+      "lower_fraction": 0.6583271097834205,
+      "median_delta": -8.529797196388245e-05,
+      "model": "ae_denoise_untrained",
+      "observations": 2678,
+      "seed": 0
+    },
+    {
+      "equal": 122,
+      "equal_fraction": 0.04555638536221061,
+      "higher": 858,
+      "higher_fraction": 0.32038834951456313,
+      "lower": 1698,
+      "lower_fraction": 0.6340552651232263,
+      "median_delta": -3.6852434277534485e-06,
+      "model": "ae_denoise_untrained",
+      "observations": 2678,
+      "seed": 1
+    },
+    {
+      "equal": 114,
+      "equal_fraction": 0.04256908140403286,
+      "higher": 1051,
+      "higher_fraction": 0.39245705750560117,
+      "lower": 1513,
+      "lower_fraction": 0.564973861090366,
+      "median_delta": -1.687556505203247e-06,
+      "model": "ae_denoise_untrained",
+      "observations": 2678,
+      "seed": 2
+    }
+  ],
+  "amplitude_events": 115,
+  "dataset": "synth_dev2",
+  "model": "ae_denoise",
+  "replay_pr_auc": {
+    "ae_denoise": 0.6244508940044242,
+    "ae_denoise_untrained": 0.6192049415054325
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "subtype_pr_auc": [
+    {
+      "count": 33,
+      "key": "amplitude_reduction",
+      "mean": 0.42947145620373584,
+      "model": "ae_denoise"
+    },
+    {
+      "count": 33,
+      "key": "level_shift",
+      "mean": 0.777615096211992,
+      "model": "ae_denoise"
+    },
+    {
+      "count": 21,
+      "key": "variance_increase",
+      "mean": 0.6822606727658096,
+      "model": "ae_denoise"
+    },
+    {
+      "count": 33,
+      "key": "amplitude_reduction",
+      "mean": 0.4144600664948642,
+      "model": "ae_denoise_untrained"
+    },
+    {
+      "count": 33,
+      "key": "level_shift",
+      "mean": 0.8394428806559548,
+      "model": "ae_denoise_untrained"
+    },
+    {
+      "count": 21,
+      "key": "variance_increase",
+      "mean": 0.5764711834380153,
+      "model": "ae_denoise_untrained"
+    }
+  ]
+}

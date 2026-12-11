@@ -1,0 +1,8 @@
+source_event,fine_type,coarse_type,changed,source_rows,coarse_positive_rows,source_peak,coarse_peak,figure,note
+ingress-02:2,Unclear,Unclear,False,49,11,62715.9833333333,60349.72333333331,resample_01.png,상승 후 변동이 평탄해졌으나 반복 시간대 근거 부족은 그대로다.
+machine-01:20,Point,Point,False,3,1,1254.0,654.2,resample_01.png,1254가 654.2로 낮아졌지만 한 칸의 뾰족한 피크로 남는다.
+machine-01:21,Point,Unclear,True,2,1,1502.0,985.8,resample_01.png,1502가 985.8로 낮아져 주변과 겹치는 완만한 봉우리가 된다.
+machine-01:22,Collective,Unclear,True,12,3,2616.0,2051.0,resample_01.png,여러 번의 변동이 2051의 한 봉우리로 합쳐진다. 주변과 비교한 개별 극단값 근거가 약하다.
+machine-01:23,Point,Unclear,True,2,1,2020.0,1531.8,resample_01.png,2020이 1531.8로 낮아져 바로 앞뒤의 5분 평균과 구별하기 어렵다.
+machine-01:24,Collective,Point,True,5,1,2678.0,2215.6,resample_02.png,4분 동안 높은 상태가 한 개 5분 칸으로 합쳐진다. 평균 2215.6에서 바로 복귀한다.
+machine-01:25,Collective,Unclear,True,9,3,2287.0,1637.4,resample_02.png,급등락이 서로 상쇄되어 1497·1480.8·1637.4로 약해진다.

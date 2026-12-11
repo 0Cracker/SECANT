@@ -1,0 +1,2282 @@
+[
+  {
+    "available_denominator": 235,
+    "available_series": 59,
+    "available_series_seed": 59,
+    "ci95": [
+      0.5217533544219091,
+      0.6725689970354684
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "persistence",
+    "numerator_denominator": 235,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 59,
+    "sources": 8,
+    "value": 0.5979963076082868
+  },
+  {
+    "available_denominator": 2054,
+    "available_series": 15,
+    "available_series_seed": 15,
+    "ci95": [
+      0.47229633622108774,
+      0.6477018076992082
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "persistence",
+    "numerator_denominator": 2054,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 15,
+    "sources": 9,
+    "value": 0.5590304114923952
+  },
+  {
+    "available_denominator": 348,
+    "available_series": 7,
+    "available_series_seed": 7,
+    "ci95": [
+      0.3206316236469716,
+      0.4794461773737687
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "persistence",
+    "numerator_denominator": 348,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 7,
+    "sources": 5,
+    "value": 0.3967016713226078
+  },
+  {
+    "available_denominator": 3020,
+    "available_series": 115,
+    "available_series_seed": 115,
+    "ci95": [
+      0.32061120239524016,
+      0.48335668457763153
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "persistence",
+    "numerator_denominator": 3020,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 115,
+    "sources": 9,
+    "value": 0.3967016713226078
+  },
+  {
+    "available_denominator": 235,
+    "available_series": 59,
+    "available_series_seed": 59,
+    "ci95": [
+      0.9107560056407713,
+      0.9882837301587302
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "moving_average",
+    "numerator_denominator": 235,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 59,
+    "sources": 8,
+    "value": 0.9535312849765974
+  },
+  {
+    "available_denominator": 2054,
+    "available_series": 15,
+    "available_series_seed": 15,
+    "ci95": [
+      0.4773572131414667,
+      0.6302369603340356
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "moving_average",
+    "numerator_denominator": 2054,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 15,
+    "sources": 9,
+    "value": 0.5541414718372659
+  },
+  {
+    "available_denominator": 348,
+    "available_series": 7,
+    "available_series_seed": 7,
+    "ci95": [
+      0.31564817082436436,
+      0.49663388393526675
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "moving_average",
+    "numerator_denominator": 348,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 7,
+    "sources": 5,
+    "value": 0.39162227919588066
+  },
+  {
+    "available_denominator": 3020,
+    "available_series": 115,
+    "available_series_seed": 115,
+    "ci95": [
+      0.31465342663017787,
+      0.48534309696278694
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "moving_average",
+    "numerator_denominator": 3020,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 115,
+    "sources": 9,
+    "value": 0.39162227919588066
+  },
+  {
+    "available_denominator": 235,
+    "available_series": 59,
+    "available_series_seed": 59,
+    "ci95": [
+      0.26968325672369703,
+      0.6181546521207866
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "calendar_median",
+    "numerator_denominator": 235,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 59,
+    "sources": 8,
+    "value": 0.45525393298466127
+  },
+  {
+    "available_denominator": 2054,
+    "available_series": 15,
+    "available_series_seed": 15,
+    "ci95": [
+      0.5481033439956245,
+      0.6944101561494118
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "calendar_median",
+    "numerator_denominator": 2054,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 15,
+    "sources": 9,
+    "value": 0.6188599959643992
+  },
+  {
+    "available_denominator": 348,
+    "available_series": 7,
+    "available_series_seed": 7,
+    "ci95": [
+      0.3900059930918097,
+      0.6399825128381941
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "calendar_median",
+    "numerator_denominator": 348,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 7,
+    "sources": 5,
+    "value": 0.4962118148727638
+  },
+  {
+    "available_denominator": 3020,
+    "available_series": 115,
+    "available_series_seed": 115,
+    "ci95": [
+      0.38494819687100856,
+      0.6063249204379715
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "calendar_median",
+    "numerator_denominator": 3020,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 115,
+    "sources": 9,
+    "value": 0.4962118148727638
+  },
+  {
+    "available_denominator": 235,
+    "available_series": 59,
+    "available_series_seed": 59,
+    "ci95": [
+      0.13633636676344923,
+      0.3617369988167898
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "segment_statistics",
+    "numerator_denominator": 235,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 59,
+    "sources": 8,
+    "value": 0.2509003012927579
+  },
+  {
+    "available_denominator": 2054,
+    "available_series": 15,
+    "available_series_seed": 15,
+    "ci95": [
+      0.6099862039554401,
+      0.7916154746785979
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "segment_statistics",
+    "numerator_denominator": 2054,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 15,
+    "sources": 9,
+    "value": 0.7038298489687673
+  },
+  {
+    "available_denominator": 348,
+    "available_series": 7,
+    "available_series_seed": 7,
+    "ci95": [
+      0.24264978157750497,
+      0.4145352370059541
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "segment_statistics",
+    "numerator_denominator": 348,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 7,
+    "sources": 5,
+    "value": 0.3245991220067249
+  },
+  {
+    "available_denominator": 3020,
+    "available_series": 115,
+    "available_series_seed": 115,
+    "ci95": [
+      0.23584458037615744,
+      0.4052400799052941
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "segment_statistics",
+    "numerator_denominator": 3020,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 115,
+    "sources": 9,
+    "value": 0.3245991220067249
+  },
+  {
+    "available_denominator": 235,
+    "available_series": 59,
+    "available_series_seed": 59,
+    "ci95": [
+      0.17252804989965054,
+      0.4318418034069078
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "segstat_calres",
+    "numerator_denominator": 235,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 59,
+    "sources": 8,
+    "value": 0.31124593763806657
+  },
+  {
+    "available_denominator": 2054,
+    "available_series": 15,
+    "available_series_seed": 15,
+    "ci95": [
+      0.5618586037196533,
+      0.7197287384320694
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "segstat_calres",
+    "numerator_denominator": 2054,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 15,
+    "sources": 9,
+    "value": 0.6410916043617296
+  },
+  {
+    "available_denominator": 348,
+    "available_series": 7,
+    "available_series_seed": 7,
+    "ci95": [
+      0.42928326486214485,
+      0.6979930732727958
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "segstat_calres",
+    "numerator_denominator": 348,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 7,
+    "sources": 5,
+    "value": 0.5600893988378897
+  },
+  {
+    "available_denominator": 3020,
+    "available_series": 115,
+    "available_series_seed": 115,
+    "ci95": [
+      0.2364689720715377,
+      0.4971647218642393
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "segstat_calres",
+    "numerator_denominator": 3020,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 115,
+    "sources": 9,
+    "value": 0.36929913188509955
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.8943327249240617,
+      0.9777683794750661
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.9398253335142313
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5257300419277463,
+      0.7003768679940621
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6155728276573743
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.38559765860680734,
+      0.5773326409673813
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.4814651497870943
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.38058349451779205,
+      0.5712698473288916
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.4814651497870943
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.8439755953158985,
+      0.9289476067830303
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "rnn",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.8854018103049199
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5364590910477676,
+      0.7019126421272414
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "rnn",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.618112061722464
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.3164294031429894,
+      0.4818291917083754
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "rnn",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.3932774000565405
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.3094937270298358,
+      0.48583118974255185
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "rnn",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.3932774000565405
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.8844205123472183,
+      0.9427670224709387
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.916001203736673
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.531920539878859,
+      0.6922707611937433
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6112276742093539
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.3114086770083665,
+      0.4747372830765969
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.3910283416009104
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.30781922041735826,
+      0.49165826055376244
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.3910283416009103
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.8479497658007377,
+      0.9396531523381675
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_ae",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.8936118307717089
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5159663822343991,
+      0.699524943179514
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_ae",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6071787951957263
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.3376425505636606,
+      0.5730413970946591
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_ae",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.4526579242551854
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.3317142920399777,
+      0.555463922049403
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_ae",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.4526579242551854
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.8062667763276177,
+      0.9507657695102317
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_ae",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.8825063782749625
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5341431000294119,
+      0.713758176417313
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_ae",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6261270993357462
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.28661963556386055,
+      0.4691368372833142
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_ae",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.3796635146626867
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.2813213052413254,
+      0.4803634254595431
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_ae",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.3796635146626867
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.8138018717176013,
+      0.9374698326249546
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.8762426987206486
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5713115891071973,
+      0.7229618615563843
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6479745829783278
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.36181416838088243,
+      0.6594350689113784
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.5117617013426092
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.3549580243960305,
+      0.6353430066298552
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.5117617013426092
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.860621226366278,
+      0.9574933376813245
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.9122121950360056
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5715164447822525,
+      0.7188563166236874
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6489310977461935
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.42053043093316145,
+      0.6865976551495256
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.5537276480538039
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.40410288234262404,
+      0.6605721084420796
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.5537276480538039
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.8641958733657273,
+      0.9641118059807822
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_lags",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.9172319020174191
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5567547642777114,
+      0.7242053090723026
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_lags",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6413199030372103
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.3621697308299666,
+      0.5940019860389161
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_lags",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.4780858584344414
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.35831298759919294,
+      0.5811063235603068
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_lags",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.4780858584344414
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.8565823045883694,
+      0.9594781227621323
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_timecond",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.9085741147212235
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5483587337562918,
+      0.698010627904695
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_timecond",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6263819740257203
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.3837471935648085,
+      0.6660425007364823
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_timecond",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.52337636660166
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.38144219286691355,
+      0.6440632571824564
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_timecond",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.52337636660166
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.8469412266721585,
+      0.9463313349343276
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_lstm_ens",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.8967659678100666
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5597751331935193,
+      0.7205037265158802
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_lstm_ens",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6421794240409436
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.3848440138384267,
+      0.6671002868124144
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_lstm_ens",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.5263872883536985
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.37832920403716613,
+      0.6420567315693173
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_lstm_ens",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.5263872883536985
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.32941490522363026,
+      0.7760796349855564
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.5722218795115196
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5657801272984819,
+      0.7385545779972725
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6484855608921137
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.40028910412010416,
+      0.6692874327774536
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.5329582456436945
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.392143888243803,
+      0.6357957449883734
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.5329582456436945
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.31134094182274197,
+      0.7632278732730596
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_calres",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.5510388903989183
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5363738019001977,
+      0.7161643413739447
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_calres",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6233254962528083
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.43663991452971684,
+      0.6536677545630376
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_calres",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.5429819556483423
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.40447601842294206,
+      0.6243988261397487
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_calres",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.5429819556483423
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.6239542534137955,
+      0.8222532395646508
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.7198311124828347
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5016256464078693,
+      0.7030077313002834
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6025741613833806
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.25033928662116994,
+      0.4060273504562447
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.32685565167837055
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.2503159498760042,
+      0.4093164803946368
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.32685565167837055
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.5268914506070691,
+      0.7591094435299656
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "rnn_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.6394507726788441
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.4819745487993091,
+      0.6858569483280542
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "rnn_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.5778744101983745
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.26982957493377013,
+      0.42005383519750567
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "rnn_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.33923707703386824
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.26833829138147214,
+      0.4183717645872867
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "rnn_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.33923707703386824
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.5930859851443377,
+      0.8139772585467583
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.6988957715457349
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.49999729682139954,
+      0.7025014432574554
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.5978673671552688
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.2558125538501578,
+      0.41207287087126565
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.3302454483404537
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.25571053996664844,
+      0.41614829692380295
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.3302454483404537
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.6217218894557421,
+      0.8219258263904106
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_ae_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.7190640325046957
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5120332436052119,
+      0.7000482912204309
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_ae_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6030790483927556
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.2545496951958486,
+      0.4143749448299701
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_ae_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.33204587265632524
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.2542868674872286,
+      0.4187808607983308
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mlp_ae_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.33204587265632524
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.6234866680428477,
+      0.8247840902605225
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_ae_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.7207685147207634
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5066960503041703,
+      0.7058132320990156
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_ae_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6040822385999401
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.25100036155564676,
+      0.40734937166465723
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_ae_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.3277375259620171
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.25114121306330234,
+      0.40971428605178417
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "lstm_ae_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.3277375259620171
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.5891462374319242,
+      0.8040141466234129
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.693396726510614
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.49850170762179236,
+      0.6952058159749249
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.593676078743997
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.2557990615610067,
+      0.39749852504861904
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.3237262109059396
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.25578698029886,
+      0.4002310055088228
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.3237262109059396
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.5869225330993195,
+      0.8113639243437072
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.6965661257492446
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5001196085248497,
+      0.7026526338845708
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.5967377102115081
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.2575183729380798,
+      0.414669117614178
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.3321228792399873
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.25852749946289344,
+      0.4177158171199886
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_calendar_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.33212287923998723
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.5874084501328473,
+      0.8126280041795511
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_lags_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.695598299172917
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.49360877742204357,
+      0.7019913861099255
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_lags_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.5928200228219156
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.2861068070844188,
+      0.4248864878707586
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_lags_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.34958965608737236
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.2830716089896139,
+      0.43337595263127576
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "context_lstm_lags_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.34958965608737236
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.6246610983305747,
+      0.823451230746896
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_timecond_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.7211134604959191
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.506135035637717,
+      0.7058938507211103
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_timecond_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6034980334753497
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.2512553888034359,
+      0.4090265615570921
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_timecond_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.3287292234447172
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.2512434545266014,
+      0.41145466897874483
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_timecond_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.3287292234447172
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.6070351856466626,
+      0.8173160332657292
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_lstm_ens_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.7068547488717603
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5022501192255081,
+      0.7067588089443401
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_lstm_ens_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6022779328197897
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.2609958078359099,
+      0.41054028824881195
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_lstm_ens_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.33195132211838546
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.2609431462289543,
+      0.4148004371883483
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_lstm_ens_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.33195132211838546
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.29711092433786745,
+      0.7009666138424994
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.5109177589440799
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.55935445881729,
+      0.7225510017591568
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6408342773464304
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.4145808095149608,
+      0.661292320513828
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.5379365650143944
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.39627750496593,
+      0.631786480762429
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ctx_calres_mse_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.5379365650143944
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.3000502730209538,
+      0.711929778055356
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_calres_untrained",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.5176570521819501
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.5605386719061615,
+      0.7223227371545407
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_calres_untrained",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6415410740072939
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.4092254695541785,
+      0.6593639048817092
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_calres_untrained",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.5342946872179437
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.39345782958982506,
+      0.6312711438611049
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "ae_calres_untrained",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.5342946872179437
+  },
+  {
+    "available_denominator": 705,
+    "available_series": 59,
+    "available_series_seed": 177,
+    "ci95": [
+      0.8187184129806074,
+      0.9160066877144823
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mixed__fuse_fisher",
+    "numerator_denominator": 705,
+    "rq": 1,
+    "scored_series": 59,
+    "scored_series_seed": 177,
+    "sources": 8,
+    "value": 0.8690147835634019
+  },
+  {
+    "available_denominator": 6162,
+    "available_series": 15,
+    "available_series_seed": 45,
+    "ci95": [
+      0.6264594501604205,
+      0.7549070287704905
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mixed__fuse_fisher",
+    "numerator_denominator": 6162,
+    "rq": 2,
+    "scored_series": 15,
+    "scored_series_seed": 45,
+    "sources": 9,
+    "value": 0.6948017638081099
+  },
+  {
+    "available_denominator": 1044,
+    "available_series": 7,
+    "available_series_seed": 21,
+    "ci95": [
+      0.38287153446630684,
+      0.5954120124692768
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mixed__fuse_fisher",
+    "numerator_denominator": 1044,
+    "rq": 3,
+    "scored_series": 7,
+    "scored_series_seed": 21,
+    "sources": 5,
+    "value": 0.4843958806295655
+  },
+  {
+    "available_denominator": 9060,
+    "available_series": 115,
+    "available_series_seed": 345,
+    "ci95": [
+      0.3685554590195983,
+      0.6017383756146278
+    ],
+    "dataset": "synth_eval2",
+    "gate": "passed",
+    "missing_thresholds": 0,
+    "model": "mixed__fuse_fisher",
+    "numerator_denominator": 9060,
+    "rq": 4,
+    "scored_series": 115,
+    "scored_series_seed": 345,
+    "sources": 9,
+    "value": 0.4843958806295655
+  }
+]

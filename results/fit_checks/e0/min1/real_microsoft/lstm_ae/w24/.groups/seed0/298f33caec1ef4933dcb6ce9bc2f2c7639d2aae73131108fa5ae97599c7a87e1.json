@@ -1,0 +1,93 @@
+{
+  "algorithm": "normal_coordinate_window_validation",
+  "base_model": "lstm_ae",
+  "best_epoch": 3,
+  "device": "mps",
+  "fit_group": "real_microsoft/app1-01",
+  "fit_sha256": "ccc0aa54b60844db5d271d6bba033546dfe8df47d7bfee2444a395715720f39b",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0592823270000988,
+      "trained_windows": 158,
+      "val_loss": 0.8500807881355286,
+      "val_point_mse": 0.8065410256385803
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.0587571542474288,
+      "trained_windows": 158,
+      "val_loss": 0.8460359573364258,
+      "val_point_mse": 0.802926242351532
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0590080550954313,
+      "trained_windows": 158,
+      "val_loss": 0.8437209129333496,
+      "val_point_mse": 0.8007309436798096
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0588243701789952,
+      "trained_windows": 158,
+      "val_loss": 0.8440127372741699,
+      "val_point_mse": 0.8006165623664856
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.0582736051535304,
+      "trained_windows": 158,
+      "val_loss": 0.8473349809646606,
+      "val_point_mse": 0.8029354810714722
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.0579524945609178,
+      "trained_windows": 158,
+      "val_loss": 0.8517051935195923,
+      "val_point_mse": 0.8061520457267761
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.05775132963929,
+      "trained_windows": 158,
+      "val_loss": 0.8566460609436035,
+      "val_point_mse": 0.8098609447479248
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.0573133637633505,
+      "trained_windows": 158,
+      "val_loss": 0.8603165745735168,
+      "val_point_mse": 0.8124194145202637
+    }
+  ],
+  "initial_val_loss": 0.8592324256896973,
+  "members": {
+    "app1-01": "648ef9af2f2003b1ffb8ccc3a8559ec237a51e60d1c745452f8527a3447ef9c2"
+  },
+  "model": "lstm_ae",
+  "seconds": 0.3056850840803236,
+  "settings": {
+    "batch_size": 128,
+    "context": "full",
+    "device": "mps",
+    "dropout": 0.1,
+    "epochs": 40,
+    "hidden": 32,
+    "latent": 8,
+    "layers": 2,
+    "learning_rate": 0.001,
+    "min_best_epoch": 1,
+    "patience": 5,
+    "seed": 0,
+    "train_cap": 5000,
+    "window": 24
+  },
+  "signature": "298f33caec1ef4933dcb6ce9bc2f2c7639d2aae73131108fa5ae97599c7a87e1",
+  "stop_reason": "early_stopping",
+  "train_windows": 158,
+  "untrained": false,
+  "val_windows": 53
+}

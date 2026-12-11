@@ -1,0 +1,56 @@
+{
+  "lock": {
+    "ok": true,
+    "prereg_sha256": "1d012460a55046e7ee20b2867ec4fb0cac6b5ec09b06020a6362ff9920a4833c",
+    "expected_prereg_sha256": "1d012460a55046e7ee20b2867ec4fb0cac6b5ec09b06020a6362ff9920a4833c",
+    "dataset": "synth_eval2",
+    "lock_sha256": "49448f64a935bc3afa52c6ad1b44bd63b9576f44dae49954ff777fbe3ef05536",
+    "artifact_count": 241,
+    "input_count": 14,
+    "changed_artifacts": [],
+    "changed_inputs": []
+  },
+  "runner_sha256": "4e81b222079f6dbfcadc63628c4ed4e555023020a55e4a5d9041e22b88794548",
+  "datasets": [
+    "synth_eval2",
+    "real_nab",
+    "real_microsoft"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "models": [
+    "persistence",
+    "moving_average",
+    "calendar_median",
+    "segment_statistics",
+    "segstat_calres",
+    "mlp",
+    "rnn",
+    "lstm",
+    "mlp_ae",
+    "lstm_ae",
+    "context_lstm",
+    "context_lstm_calendar",
+    "context_lstm_lags",
+    "ae_timecond",
+    "ctx_lstm_ens",
+    "ctx_calres_mse",
+    "ae_calres",
+    "mlp_untrained",
+    "rnn_untrained",
+    "lstm_untrained",
+    "mlp_ae_untrained",
+    "lstm_ae_untrained",
+    "context_lstm_untrained",
+    "context_lstm_calendar_untrained",
+    "context_lstm_lags_untrained",
+    "ae_timecond_untrained",
+    "ctx_lstm_ens_untrained",
+    "ctx_calres_mse_untrained",
+    "ae_calres_untrained",
+    "mixed__fuse_fisher"
+  ]
+}

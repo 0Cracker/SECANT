@@ -1,0 +1,26 @@
+{
+  "sha256": "a7c94f754fad519bb1a6dc53b3ac9054a8d3bfd069614399aecb5cf0b984e4ec",
+  "sources": {
+    "nyc_taxi": "e13c75fd9b41bc3bbb644650f9bf87fadde038389f35dcd63b591624faef4b83",
+    "api-01": "42b26a0c2ba91b8aba4f43be135017bd9e7a59d6d9c5015c74b10aa6e11c2ead",
+    "purchase-03": "3fe26a7b1bfc0c8aeef7627c7b67ffc6f9a80c35de2de42b296e9b62e77435ad",
+    "outbound-13": "187abfa849d96afc19c9cdc1cb3de7be72372120c4a54612c8f6a7d481b97af7",
+    "aws_24ae8d": "fd06d9aaf79f671700f6bfab8d62494c1bd88d73d6c6627263efb1fdf0d3c4de",
+    "aws_c6585a": "7af698951c761862dbcd442bb0645209f98bb3b02b243aa9b9ae7ee3d9350da1",
+    "art_daily_small_noise": "e03c48919aca9d0ab3ec253452eb6a5dbb9f5be44ee44067f676ed00853eef24"
+  },
+  "dev_seeds": [
+    47131,
+    47237,
+    47431
+  ],
+  "evaluation_seeds": {
+    "nyc_taxi": 84239,
+    "purchase-03": 84431,
+    "outbound-13": 84239
+  },
+  "recipe": {
+    "taper_hours": 2
+  },
+  "development_sha256": "86eef10e797eec3ae5d2806305de4880ad164ae4098f547bcc2e52422aae60e1"
+}

@@ -1,0 +1,31 @@
+ts	phase	decision	why	evidence	result
+2026-12-10T12:01:51Z	frame	RQ1~4는 고정하고 설계 문제 10개(D1~D10)를 고치는 v3 계획을 세움, hillclimb을 연구용으로 바꿈(개발/평가 원천 분리, 학습 이득 지표, 시도 기록)	같은 데이터로 여러 번 고치면 평가 과적합이 되므로 hillclimb을 그대로 쓸 수 없었음. 행 시각은 기록 작성 시각이며 실제 결정은 2026-12-10 대화 중	reports/PLAN_v3.md 0~4절	계획 확정
+2026-12-10T12:01:51Z	P0	약한 주기 CPU 원천만 학습 구간 조건을 7일에서 3일로 낮춤(v3.1)	평가용 CPU 원천이 0개였음. 이 원천엔 요일 통계가 필요한 Contextual을 넣지 않음. 모델 점수 보기 전	reports/w16_harness.md 원천 선정 절, data/eval/source_split.json	평가 CPU 2개 확보
+2026-12-10T12:01:51Z	P0	측정 장치를 받아들이고 고정함. 5σ 민감도 기준을 점 탐지형 모델로 좁힘	18개 모델 100%, 달력·구간 통계 83%는 CPU 원천에서 두 기준선의 한계로 원인 확인	reports/w16_harness.md 민감도 확인, results/hillclimb/baseline/verification.json, PLAN_v3.md 2.1	민감도 3건 중 2건 그대로 재현, 1건 기준 수정
+2026-12-10T12:01:51Z	P0	주 지표를 배치 사건 전부로 바꾸고 관문 통과 사건은 보조로 둠	관문이 학습 없는 탐지기로 판정해서 관문 통과 사건만 쓰면 기준선 쪽으로 편향	PLAN_v3.md 2.1	후보 점수 보기 전 고정
+2026-12-10T12:01:51Z	P0	메아리 보호 조건을 절대 2%에서 맥락 없는 LSTM+1%p(3.23%)로 바꿈	맥락 없는 LSTM 자체가 dev2에서 2.23%였음	results/hillclimb/baseline/rq3__lstm.json guards, PLAN_v3.md 2.1	후보 점수 보기 전 고정
+2026-12-10T12:01:51Z	P1	W18에 dev2 원점수 재생성을 허용하고 기준선 일치를 조건으로 둠	W16이 원점수를 임시 폴더에서 지웠음	results/hillclimb/rq4/baseline_replay.json	기준선 JSON 48개 전 필드 일치
+2026-12-10T12:01:51Z	RQ4	결합 18개 모두 되돌림, 지표는 바꾸지 않고 여유 분해(W18b)를 추가로 시킴	이상적 유형 선택도 최고 단일과 같아 결과 보고 지표를 바꾸면 사후 조작이 됨	reports/w18_fusion.md, results/hillclimb/rq4/headroom/	같은 오탐 1% 예산에서 Contextual 합집합 재현율 62.4%→24.5%, E4 보완성 결론 수정
+2026-12-10T12:01:51Z	RQ2	AE 4종과 은닉 64·128을 시험, 전부 되돌림	진폭 축소 원인(기대 모양 모름)을 겨냥	reports/w17_rq2_hillclimb.md, results/hillclimb/decision.tsv rq2__ae_*	달력 잔차가 점수 하락률 70.6%→50.7%, 학습 안 한 버전도 0.496
+2026-12-10T12:01:51Z	RQ2	전제 시험(W19): 달력 잔차 효과 분해와 학습 없는 segstat_calres 대조, 시도 4개 더	같은 패턴 반복 시 전제를 직접 시험	specs/w19_rq2_plateau.md, results/hillclimb/rq2/segstat_calres/hc_measure.json	segstat_calres 0.701로 모든 복원 모델보다 높음(dev)
+2026-12-10T12:01:51Z	RQ2	건너뛴 시도는 종료 횟수에 넣지 않고 근접 후보 결합을 8번째로 실측	종료 조건을 느슨하게 세지 않기 위해	decision.tsv rq2__ae_calres_tc_win	실측 8회 유지 0, RQ2 종료
+2026-12-10T12:01:51Z	RQ2	segstat_calres를 P3 학습 없는 기준선에 추가	기준을 높이는 쪽이라 학습 모델에 유리하지 않음	PLAN_v3.md 2.2	고정
+2026-12-10T12:01:51Z	RQ3	달력 잔차 예측, Transformer, 자기지도 대조 사전학습 등 8회 실측, 유지 0	과거 값 입력이 만드는 메아리와 학습 이득을 함께 겨냥	reports/w20_rq3_rq1.md, decision.tsv rq3__*	1주 메아리 3.35%→0.2% 미만, 학습 이득은 최대 +0.024
+2026-12-10T12:01:51Z	RQ1	Context LSTM 3개 평균의 CI 하한 +0.002를 JSON에서 직접 확인하고 RQ1 종료, 보조 후보로만 둠	유지 문턱 +0.02는 못 넘었고 7회 시도라 부풀었을 수 있음	results/hillclimb/rq1/ctx_lstm_ens.json learning_gain.ci95, PLAN_v3.md 2.3	P3에서 −0.040으로 사라짐
+2026-12-10T12:01:51Z	P3	주 검정 12건과 Holm 보정을 사전 등록하고 SHA로 잠금. 원천 수에 따른 검정력은 따지지 않음	결과 본 뒤 비교 추가 방지	reports/PREREG_v3.md SHA 1d012460…	잠금 일치. 7원천 정확 순열 최소 p 0.0156이라 S6은 보정 후 유의 불가(설계 결함)
+2026-12-10T12:01:51Z	P3	보조 표 범위를 평가 전에 확정(W16 20개 + P2 이름 4개 + segstat_calres)	워커가 범위를 물음	reports/p3_final.md 잠금 확인 절	보조만, Holm 12건 영향 없음
+2026-12-10T12:01:51Z	P3	최종 평가 1회 실행 결과를 받고 Holm p 12건을 원 p값에서 직접 재계산	워커 수치를 그대로 믿지 않기 위해	results/p3/primary.json	12건 일치. 학습>미학습(S1), 기준선과 차이 없음(S2·S5·S7), AE=LSTM(S3), 표현 효과 재현 안 됨(R1·R2), Microsoft 결합만 이득(M1)
+2026-12-10T12:01:51Z	P3	이전 브리핑의 '표현이 학습보다 중요' 결론을 철회	평가 원천에서 R1 −0.041, R2 +0.013 모두 CI가 0 포함	results/p3/primary.json R1 R2	결론 수정
+2026-12-10T12:01:57Z	RQ2	W17이 평가셋 파일을 읽는 테스트 2개를 빼고 돌린 것을 W19에서 다시 포함해 돌리게 함	평가 잠금 확인 테스트가 빠진 채 통과로 보고되는 것을 막으려고	specs/w19_rq2_plateau.md pytest 절, results/hillclimb/rq2/pytest_w19.txt	W19 전체 79개 통과
+2026-12-10T12:05:23Z	RQ2	행 11 정정: PLAN 2.2의 'ae_timecond가 학습 이득 최고 복원 모델'은 틀림. ae_calres_tc(−0.0063)가 ae_timecond(−0.0071)보다 높았음	W24 교차 검토 지적, decision.tsv에서 확인	results/hillclimb/decision.tsv rq2__ae_calres_tc, rq2__ae_timecond	S4·S5 후보 선정 근거 오류, 차이 0.0008. 보고서에 공개
+2026-12-10T12:05:23Z	RQ2	행 11 정정: segstat_calres 추가는 '기준을 높이는 변경'이 아니었음. 평가에서 구간 통계보다 0.041 낮아 S5 기준을 오히려 낮춤, 개발 정상 오탐도 상한 초과	W24 지적, 결과로 확인	reports/p3_final.md R1, w17_rq2_hillclimb.md 2차 절	설명 철회, 보고서에 공개
+2026-12-10T12:05:23Z	RQ2	행 10 정정: 8번째 시도는 근접 후보 결합이 아니었음. ae_calres_win은 −0.137, 오탐 41.7%라 근접 후보가 아님	W24 지적	decision.tsv rq2__ae_calres_win, rq2__ae_calres_tc_win	종료 횟수 채우기에 가까웠음, RQ2 종료 판정은 실측 7회+이 시도로 공개
+2026-12-10T12:05:23Z	P3	행 14 정정: PREREG 초안의 '유지 후보 없으면 미실행, 최대 9건'을 개발 결과를 본 뒤 12건으로 바꿨고 되돌림 판정(오탐 9.89%)을 받은 혼합 Fisher를 S8·N1·M1 후보로 넣음	W24 지적. SHA 잠금은 이 변경 뒤 평가 전 고정만 보장	reports/PREREG_v3.md 19·40행과 후보 고정 절	사전 등록 변경으로 공개
+2026-12-10T12:05:23Z	P3	행 13 정정: PLAN 2.3은 RQ1 앙상블에 Holm을 적용한다고 했으나 PREREG에서 보조로 내림	W24 지적	PLAN_v3.md 2.3, PREREG_v3.md 후보 고정 절	약속 변경으로 공개
+2026-12-10T12:05:23Z	P0	행 3~5 정정: 2.1 수정은 후보 점수 전이지만 W16 기준선 80개 결과를 본 뒤, 2.2·2.3은 후보 점수를 본 뒤 정함. 브리핑의 '모두 결과를 보기 전'은 틀림	W24 지적	PLAN_v3.md 2.1~2.3, decision.tsv 113·126행	표현 정정
+2026-12-10T12:05:23Z	P3	행 14 정정: S6이 유의할 수 없다는 말은 관측된 Holm 순위(3위)에서만 맞음. 10위 이하였으면 0.05/3 기준이라 가능했음. S4는 원 p 0.066부터 비유의	W24 지적	results/p3/primary.json S4 S6	한계 설명 정정
+2026-12-10T12:05:23Z	P3	행 16 정정: M1은 개발에서 고른 달력 LSTM 대비 차이이며, Microsoft 최고 단일(구간 통계 0.719) 대비 Fisher(0.728)는 검정 안 함. 이 자료는 E4에서 이미 봄	W24 지적	reports/p3_final.md 36·228·254행	'실제 자료에서 결합 우수' 해석 축소
+2026-12-10T12:05:23Z	P3	행 16 정정: 직접 재계산은 저장된 원 p로 Holm만 확인. 차이, CI, 원 p는 독립 검산 안 함. S3은 동등성 검정이 없어 'AE=LSTM'이 아니라 '차이 검출 안 됨, ±0.017 이내'	W24 지적	results/p3/primary.json	표현 정정
+2026-12-10T12:05:23Z	P3	context_lstm의 평가 1주 메아리 26.67%(분모 45시점, 원천 1곳)를 결론에 함께 적기로 함	S1만 보면 경보 비용을 놓침	reports/p3_final.md 메아리 표	보고서에 반영 예정
+2026-12-10T12:05:23Z	P1	행 6 보충: P1 완료 조건인 옛 E4 수치 재현은 하지 않음. 구성원과 자료가 바뀐 dev2 결과만 있음	W24 지적	reports/w18_fusion.md	미완료로 공개
+2026-12-10T12:05:23Z	review	W24(Codex) 교차 검토 지적 13건 중 13건을 확인하고 정정 행 추가, 결산 페이지 문구 수정	show-me-your-work 교차 검토	dispatch ctx_9fd44f1f6094	정정 반영

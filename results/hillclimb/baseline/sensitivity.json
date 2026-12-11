@@ -1,0 +1,1111 @@
+{
+  "contextual": {
+    "by_subtype": [
+      {
+        "calendar_median": {
+          "all_cases": 0.3238696642054544,
+          "gate_passed": null,
+          "gate_passed_sources": 0,
+          "sources": 4
+        },
+        "lstm": {
+          "all_cases": 0.3392738283491267,
+          "gate_passed": null,
+          "gate_passed_sources": 0,
+          "sources": 4
+        },
+        "subtype": "day_profile_swap"
+      },
+      {
+        "calendar_median": {
+          "all_cases": 0.5330394254455575,
+          "gate_passed": 0.6107999331972204,
+          "gate_passed_sources": 3,
+          "sources": 5
+        },
+        "lstm": {
+          "all_cases": 0.39312118732998924,
+          "gate_passed": 0.4186300181300666,
+          "gate_passed_sources": 3,
+          "sources": 5
+        },
+        "subtype": "peak_missing"
+      },
+      {
+        "calendar_median": {
+          "all_cases": 0.5908154394555033,
+          "gate_passed": 0.5961299854735048,
+          "gate_passed_sources": 5,
+          "sources": 6
+        },
+        "lstm": {
+          "all_cases": 0.4666407217601307,
+          "gate_passed": 0.4358335955242666,
+          "gate_passed_sources": 5,
+          "sources": 6
+        },
+        "subtype": "offpeak_peak"
+      }
+    ],
+    "calendar_median": 0.48628938761052964,
+    "lstm": 0.40736526415337354,
+    "passed": true
+  },
+  "global_5": {
+    "minimum_recall": 0.95,
+    "models": {
+      "calendar_median": {
+        "by_source": {
+          "api-01": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_24ae8d": {
+            "detected": 1,
+            "events": 6
+          },
+          "aws_77c1ca": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_825cc2": {
+            "detected": 1,
+            "events": 6
+          },
+          "aws_c6585a": {
+            "detected": 5,
+            "events": 6
+          },
+          "nyc_taxi": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-10": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-13": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-22": {
+            "detected": 6,
+            "events": 6
+          },
+          "purchase-02": {
+            "detected": 6,
+            "events": 6
+          },
+          "purchase-03": {
+            "detected": 6,
+            "events": 6
+          }
+        },
+        "detected": 55,
+        "event_recall": 0.8333333333333334,
+        "events": 66
+      },
+      "context_lstm": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "context_lstm_calendar": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "context_lstm_calendar_untrained": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "context_lstm_lags": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "context_lstm_lags_untrained": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "context_lstm_untrained": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "lstm": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "lstm_ae": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "lstm_ae_untrained": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "lstm_untrained": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "mlp": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "mlp_ae": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "mlp_ae_untrained": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "mlp_untrained": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "moving_average": {
+        "by_source": {
+          "api-01": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_24ae8d": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_77c1ca": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_825cc2": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_c6585a": {
+            "detected": 6,
+            "events": 6
+          },
+          "nyc_taxi": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-10": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-13": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-22": {
+            "detected": 6,
+            "events": 6
+          },
+          "purchase-02": {
+            "detected": 6,
+            "events": 6
+          },
+          "purchase-03": {
+            "detected": 6,
+            "events": 6
+          }
+        },
+        "detected": 66,
+        "event_recall": 1.0,
+        "events": 66
+      },
+      "persistence": {
+        "by_source": {
+          "api-01": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_24ae8d": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_77c1ca": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_825cc2": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_c6585a": {
+            "detected": 6,
+            "events": 6
+          },
+          "nyc_taxi": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-10": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-13": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-22": {
+            "detected": 6,
+            "events": 6
+          },
+          "purchase-02": {
+            "detected": 6,
+            "events": 6
+          },
+          "purchase-03": {
+            "detected": 6,
+            "events": 6
+          }
+        },
+        "detected": 66,
+        "event_recall": 1.0,
+        "events": 66
+      },
+      "rnn": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "rnn_untrained": {
+        "by_source": {
+          "api-01": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_24ae8d": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_77c1ca": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_825cc2": {
+            "detected": 18,
+            "events": 18
+          },
+          "aws_c6585a": {
+            "detected": 18,
+            "events": 18
+          },
+          "nyc_taxi": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-10": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-13": {
+            "detected": 18,
+            "events": 18
+          },
+          "outbound-22": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-02": {
+            "detected": 18,
+            "events": 18
+          },
+          "purchase-03": {
+            "detected": 18,
+            "events": 18
+          }
+        },
+        "detected": 198,
+        "event_recall": 1.0,
+        "events": 198
+      },
+      "segment_statistics": {
+        "by_source": {
+          "api-01": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_24ae8d": {
+            "detected": 1,
+            "events": 6
+          },
+          "aws_77c1ca": {
+            "detected": 6,
+            "events": 6
+          },
+          "aws_825cc2": {
+            "detected": 5,
+            "events": 6
+          },
+          "aws_c6585a": {
+            "detected": 1,
+            "events": 6
+          },
+          "nyc_taxi": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-10": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-13": {
+            "detected": 6,
+            "events": 6
+          },
+          "outbound-22": {
+            "detected": 6,
+            "events": 6
+          },
+          "purchase-02": {
+            "detected": 6,
+            "events": 6
+          },
+          "purchase-03": {
+            "detected": 6,
+            "events": 6
+          }
+        },
+        "detected": 55,
+        "event_recall": 0.8333333333333334,
+        "events": 66
+      }
+    },
+    "passed": false
+  },
+  "harness_frozen": false,
+  "local_2_3": {
+    "comparisons": [
+      {
+        "ci95": [
+          0.08903884486911337,
+          0.3633675204404525
+        ],
+        "delta": 0.21664051539403495,
+        "key": "local_spike:2",
+        "lstm": 0.24649114340446968,
+        "lstm_untrained": 0.029850628010434685,
+        "passed": true,
+        "sources": 11
+      },
+      {
+        "ci95": [
+          0.14071741863305345,
+          0.4659759767321814
+        ],
+        "delta": 0.2981236939793574,
+        "key": "local_spike:3",
+        "lstm": 0.377704381484536,
+        "lstm_untrained": 0.07958068750517858,
+        "passed": true,
+        "sources": 11
+      }
+    ],
+    "passed": true
+  },
+  "measurement_errors": 0
+}

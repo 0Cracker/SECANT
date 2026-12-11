@@ -1,0 +1,33 @@
+datasets:
+- synth_dev
+devices:
+  cpu_fallback_workers: 8
+  cpu_workers: 3
+  mps_workers: 1
+evaluation:
+  bootstrap_samples: 1000
+  bootstrap_seed: 0
+  e0_diagnostics: true
+  select_windows: true
+  vus_window: 100
+experiment: e0_repro
+horizons:
+- 2h
+models:
+- mlp
+- rnn
+- lstm
+- lstm_ae
+- context_lstm
+seeds:
+- 0
+training:
+  batch_size: 128
+  dropout: 0.1
+  epochs: 40
+  hidden: 32
+  layers: 2
+  learning_rate: 0.001
+  patience: 5
+  train_cap: 5000
+untrained: false

@@ -1,0 +1,23 @@
+{
+  "series": "app1-01",
+  "rows": 347,
+  "normal_val_windows": 21,
+  "test_scores": 69,
+  "fit_seconds": 0.48886687494814396,
+  "thresholds": {
+    "point": 5.010330820083604,
+    "window_mean": 18.068104281416154,
+    "ewma": 7.97642921598444
+  },
+  "point_metrics": {
+    "VUS-PR": 0.9694792938550041,
+    "PR-AUC": 0.7455719254104802,
+    "Event Recall": 1.0,
+    "FPR": 0.1,
+    "Precision": 0.6875,
+    "Recall": 0.5789473684210527,
+    "F1": 0.6285714285714286,
+    "scored_test_rows": 69,
+    "total_test_rows": 69
+  }
+}

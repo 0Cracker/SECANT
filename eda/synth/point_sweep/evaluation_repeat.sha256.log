@@ -1,0 +1,13 @@
+results/curves/e1_point_event_scores.csv: OK
+results/curves/e1_point_recall.png: OK
+results/curves/e1_point_recall.svg: OK
+results/tables/e1_point/echo_regions.csv: OK
+results/tables/e1_point/event_detection_matrix.csv: OK
+results/tables/e1_point/methods.csv: OK
+results/tables/e1_point/paired_contrasts.csv: OK
+results/tables/e1_point/per_series.csv: OK
+results/tables/e1_point/point_strength.csv: OK
+results/tables/e1_point/pr_auc.csv: OK
+results/tables/e1_point/recovery.csv: OK
+results/tables/e1_point/summary.csv: OK
+results/tables/e1_point/thresholds.csv: OK

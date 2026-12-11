@@ -1,0 +1,22 @@
+{
+  "dataset": "synth_dev2",
+  "dev_score_workspace": "secant-p3-synth_dev2-wkt2qe38",
+  "differences": {},
+  "hc_reports": 85,
+  "ok": true,
+  "runner_sha256": "4e81b222079f6dbfcadc63628c4ed4e555023020a55e4a5d9041e22b88794548",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "w18_fisher_fields": [
+    "pr_auc",
+    "by_type_pr_auc",
+    "counts",
+    "guards",
+    "missing_thresholds"
+  ],
+  "w18_fisher_paired_fields": 4,
+  "w18b_matched_rows": 12
+}

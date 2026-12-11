@@ -1,0 +1,36 @@
+EVAL nyc_taxi/global_spike: 18 events; gate PASS
+EVAL nyc_taxi/level_shift: 14 events; gate PASS
+EVAL nyc_taxi/amplitude_reduction: 14 events; gate PASS
+EVAL nyc_taxi/variance_increase: 14 events; gate PASS
+EVAL nyc_taxi/seasonal_removal: 14 events; gate FAIL
+EVAL nyc_taxi/peak_missing: 9 events; gate PASS
+EVAL nyc_taxi/offpeak_peak: 23 events; gate PASS
+EVAL nyc_taxi/day_profile_swap: 28 events; gate FAIL
+EVAL api-01/global_spike: 18 events; gate PASS
+EVAL api-01/level_shift: 14 events; gate PASS
+EVAL api-01/amplitude_reduction: 14 events; gate PASS
+EVAL api-01/variance_increase: 8 events; gate FAIL
+EVAL api-01/offpeak_peak: 17 events; gate FAIL
+EVAL purchase-03/global_spike: 18 events; gate PASS
+EVAL purchase-03/amplitude_reduction: 14 events; gate PASS
+EVAL purchase-03/variance_increase: 14 events; gate FAIL
+EVAL purchase-03/seasonal_removal: 14 events; gate FAIL
+EVAL purchase-03/peak_missing: 12 events; gate PASS
+EVAL outbound-13/global_spike: 18 events; gate PASS
+EVAL outbound-13/level_shift: 10 events; gate PASS
+EVAL outbound-13/amplitude_reduction: 14 events; gate FAIL
+EVAL outbound-13/variance_increase: 14 events; gate PASS
+EVAL outbound-13/seasonal_removal: 13 events; gate FAIL
+EVAL outbound-13/peak_missing: 3 events; gate PASS
+EVAL outbound-13/offpeak_peak: 7 events; gate PASS
+EVAL aws_24ae8d/global_spike: 18 events; gate PASS
+EVAL aws_24ae8d/level_shift: 9 events; gate PASS
+EVAL aws_24ae8d/amplitude_reduction: 6 events; gate PASS
+EVAL aws_c6585a/global_spike: 18 events; gate PASS
+EVAL aws_c6585a/level_shift: 7 events; gate PASS
+EVAL aws_c6585a/amplitude_reduction: 8 events; gate PASS
+PASS contract synth_eval: 31 series, 422 events; schema, bounds, labels, untouched train/val and clean values
+PASS contract synth_mixed: 4 series, 48 events; schema, bounds, labels, untouched train/val and clean values
+EVAL QUOTAS {'global_spike': 108, 'Contextual': 99, 'level_shift': 54, 'amplitude_reduction': 70, 'variance_increase': 50, 'seasonal_removal': 41}; target met=True
+EVAL COST cases=31, fit_groups=6, train_rows_unique=9768
+PASS frozen generation and data contracts; type gate outcomes are reported separately

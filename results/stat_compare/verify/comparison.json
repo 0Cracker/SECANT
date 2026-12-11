@@ -1,0 +1,275 @@
+{
+  "rows": [
+    {
+      "ci95_difference": [
+        -4.278993825934663e-11,
+        2.6370017280896718e-11
+      ],
+      "difference": -3.3799629761688266e-11,
+      "independent": {
+        "ci95": [
+          0.44514224545721004,
+          0.59092802852637
+        ],
+        "model": "rolling_z",
+        "sources": 9,
+        "type": "Point",
+        "value": 0.5166395576662004
+      },
+      "lead": {
+        "ci95": [
+          0.4451422455,
+          0.5909280285
+        ],
+        "model": "rolling_z",
+        "sources": 9,
+        "type": "Point",
+        "value": 0.5166395577
+      },
+      "matches": true,
+      "model": "rolling_z",
+      "type": "Point"
+    },
+    {
+      "ci95_difference": [
+        -3.2755020917818456e-11,
+        -4.3140713223976945e-11
+      ],
+      "difference": -2.3390067660500335e-11,
+      "independent": {
+        "ci95": [
+          0.506780617667245,
+          0.6722381834568593
+        ],
+        "model": "rolling_z",
+        "sources": 9,
+        "type": "Collective",
+        "value": 0.5918394058766099
+      },
+      "lead": {
+        "ci95": [
+          0.5067806177,
+          0.6722381835
+        ],
+        "model": "rolling_z",
+        "sources": 9,
+        "type": "Collective",
+        "value": 0.5918394059
+      },
+      "matches": true,
+      "model": "rolling_z",
+      "type": "Collective"
+    },
+    {
+      "ci95_difference": [
+        3.659872405137321e-11,
+        -4.9749537822663115e-11
+      ],
+      "difference": -1.3173684365597182e-11,
+      "independent": {
+        "ci95": [
+          0.2888521899365987,
+          0.38279909165025044
+        ],
+        "model": "rolling_z",
+        "sources": 7,
+        "type": "Contextual",
+        "value": 0.3333213334868263
+      },
+      "lead": {
+        "ci95": [
+          0.2888521899,
+          0.3827990917
+        ],
+        "model": "rolling_z",
+        "sources": 7,
+        "type": "Contextual",
+        "value": 0.3333213335
+      },
+      "matches": true,
+      "model": "rolling_z",
+      "type": "Contextual"
+    },
+    {
+      "ci95_difference": [
+        4.735511982545404e-11,
+        8.262612816167803e-12
+      ],
+      "difference": -4.090472405238188e-11,
+      "independent": {
+        "ci95": [
+          0.5787888418473551,
+          0.7964319265082627
+        ],
+        "model": "stl_resid",
+        "sources": 9,
+        "type": "Point",
+        "value": 0.6887692590590953
+      },
+      "lead": {
+        "ci95": [
+          0.5787888418,
+          0.7964319265
+        ],
+        "model": "stl_resid",
+        "sources": 9,
+        "type": "Point",
+        "value": 0.6887692591
+      },
+      "matches": true,
+      "model": "stl_resid",
+      "type": "Point"
+    },
+    {
+      "ci95_difference": [
+        -4.682365606356598e-12,
+        -7.041034422172743e-12
+      ],
+      "difference": 7.540287991769645e-07,
+      "independent": {
+        "ci95": [
+          0.5669873063953176,
+          0.739145324492959
+        ],
+        "model": "stl_resid",
+        "sources": 9,
+        "type": "Collective",
+        "value": 0.6558144909287992
+      },
+      "lead": {
+        "ci95": [
+          0.5669873064,
+          0.7391453245
+        ],
+        "model": "stl_resid",
+        "sources": 9,
+        "type": "Collective",
+        "value": 0.6558137369
+      },
+      "matches": true,
+      "model": "stl_resid",
+      "type": "Collective"
+    },
+    {
+      "ci95_difference": [
+        3.921413194163392e-11,
+        1.4933387859628056e-11
+      ],
+      "difference": -4.6099846162661606e-11,
+      "independent": {
+        "ci95": [
+          0.37319944883921413,
+          0.5784843396149334
+        ],
+        "model": "stl_resid",
+        "sources": 7,
+        "type": "Contextual",
+        "value": 0.46887727645390015
+      },
+      "lead": {
+        "ci95": [
+          0.3731994488,
+          0.5784843396
+        ],
+        "model": "stl_resid",
+        "sources": 7,
+        "type": "Contextual",
+        "value": 0.4688772765
+      },
+      "matches": true,
+      "model": "stl_resid",
+      "type": "Contextual"
+    },
+    {
+      "ci95_difference": [
+        -2.1452669501931254e-11,
+        3.3984981495649436e-11
+      ],
+      "difference": 7.923418865463105e-12,
+      "independent": {
+        "ci95": [
+          0.02372107417854733,
+          0.05277550133398498
+        ],
+        "model": "rolling_stats",
+        "sources": 9,
+        "type": "Point",
+        "value": 0.03677629720792342
+      },
+      "lead": {
+        "ci95": [
+          0.0237210742,
+          0.0527755013
+        ],
+        "model": "rolling_stats",
+        "sources": 9,
+        "type": "Point",
+        "value": 0.0367762972
+      },
+      "matches": true,
+      "model": "rolling_stats",
+      "type": "Point"
+    },
+    {
+      "ci95_difference": [
+        -3.3217539829877296e-11,
+        -1.0463706567875874e-09
+      ],
+      "difference": -4.327293745554073e-08,
+      "independent": {
+        "ci95": [
+          0.5854559307667825,
+          0.7354891037536293
+        ],
+        "model": "rolling_stats",
+        "sources": 9,
+        "type": "Collective",
+        "value": 0.6561966942270625
+      },
+      "lead": {
+        "ci95": [
+          0.5854559308,
+          0.7354891048
+        ],
+        "model": "rolling_stats",
+        "sources": 9,
+        "type": "Collective",
+        "value": 0.6561967375
+      },
+      "matches": true,
+      "model": "rolling_stats",
+      "type": "Collective"
+    },
+    {
+      "ci95_difference": [
+        -2.436487123169684e-11,
+        4.6739279113694465e-11
+      ],
+      "difference": 9.201417405790835e-12,
+      "independent": {
+        "ci95": [
+          0.22986526407563512,
+          0.3396009499467393
+        ],
+        "model": "rolling_stats",
+        "sources": 7,
+        "type": "Contextual",
+        "value": 0.2845442326092014
+      },
+      "lead": {
+        "ci95": [
+          0.2298652641,
+          0.3396009499
+        ],
+        "model": "rolling_stats",
+        "sources": 7,
+        "type": "Contextual",
+        "value": 0.2845442326
+      },
+      "matches": true,
+      "model": "rolling_stats",
+      "type": "Contextual"
+    }
+  ],
+  "tolerance": 1e-06
+}

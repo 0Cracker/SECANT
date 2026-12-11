@@ -1,0 +1,88 @@
+{
+  "system": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.11.18",
+  "torch": "2.15.0",
+  "logical_cpus": 10,
+  "warmup_seconds": {
+    "cpu": 0.5728673749836162,
+    "mps": 1.6746502079768106
+  },
+  "datasets": {
+    "taxi": {
+      "raw_rows": 10320,
+      "rows": 10320,
+      "day_window": 48,
+      "splits": {
+        "test": {
+          "rows": 2064,
+          "anomalies": 621
+        },
+        "train": {
+          "rows": 6192,
+          "anomalies": 207
+        },
+        "val": {
+          "rows": 2064,
+          "anomalies": 207
+        }
+      }
+    },
+    "ec2": {
+      "raw_rows": 4032,
+      "rows": 4032,
+      "day_window": 288,
+      "splits": {
+        "test": {
+          "rows": 807,
+          "anomalies": 0
+        },
+        "train": {
+          "rows": 2419,
+          "anomalies": 270
+        },
+        "val": {
+          "rows": 806,
+          "anomalies": 135
+        }
+      }
+    },
+    "temperature": {
+      "raw_rows": 22695,
+      "rows": 22683,
+      "day_window": 288,
+      "splits": {
+        "test": {
+          "rows": 4537,
+          "anomalies": 567
+        },
+        "train": {
+          "rows": 13609,
+          "anomalies": 1134
+        },
+        "val": {
+          "rows": 4537,
+          "anomalies": 567
+        }
+      }
+    },
+    "sine50k": {
+      "raw_rows": 50000,
+      "rows": 50000,
+      "day_window": 1440,
+      "splits": {
+        "test": {
+          "rows": 10000,
+          "anomalies": 0
+        },
+        "train": {
+          "rows": 30000,
+          "anomalies": 0
+        },
+        "val": {
+          "rows": 10000,
+          "anomalies": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "synth_dev2",
+  "model": "segstat_calres",
+  "rq": 2,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": {
+    "segstat_calres": {
+      "amplitude_pr_auc": {
+        "source_seed_cells": 11,
+        "sources": 11,
+        "value": 0.542102653463465
+      },
+      "rq2_pr_auc": 0.7011121292483936
+    }
+  }
+}

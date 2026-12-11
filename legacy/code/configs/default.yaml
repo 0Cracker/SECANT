@@ -1,0 +1,53 @@
+# 기본 실험 설정
+seed: 42
+
+data:
+  split: [0.45, 0.60]   # 방법 A: (train 끝, val 끝) 비율 → train 45% / val 15% / test 40%
+  window: 48            # W: 입력 길이 (5분 × 48 = 4시간)
+  horizon: 1            # h: 몇 칸 앞까지 예측할지
+  files:                # EDA로 고른 8개 (INFORMATION.md 3장)
+    - realAWSCloudwatch/ec2_cpu_utilization_24ae8d.csv
+    - realAWSCloudwatch/ec2_cpu_utilization_53ea38.csv
+    - realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv
+    - realAWSCloudwatch/ec2_cpu_utilization_ac20cd.csv
+    - realAWSCloudwatch/ec2_cpu_utilization_fe7f93.csv
+    - realAWSCloudwatch/rds_cpu_utilization_cc0c53.csv
+    - realAWSCloudwatch/rds_cpu_utilization_e47b3b.csv
+    - realKnownCause/cpu_utilization_asg_misconfiguration.csv
+
+detect:
+  threshold: percentile  # percentile | mean_std
+  q: 99                  # percentile: val 점수의 q번째 백분위수
+  k: 3                   # mean_std: 평균 + k × 표준편차
+  smooth:
+    method: none         # none | ewma (Hundman et al. 2018) | mean (직전 span개 평균). 효과는 ablation에서 비교
+    span: 48             # ewma: α = 2/(span+1), mean: 평균할 개수. 48 = W
+
+evaluate:
+  error_buffer: 6        # 판정 구간 확장 (telemanom error_buffer). 6 × 5분 = 앞뒤 30분 → 1시간 안의 판정은 한 경보
+  random_reps: 200       # 무작위 판정 점검(f1_random) 반복 횟수
+  vus_random_reps: 20    # 무작위 점수 VUS-PR(vus_pr_random) 반복 횟수
+
+model:                 # 학습 모델(mlp, rnn, lstm) 공통. 공정한 비교를 위해 크기를 맞춤
+  hidden: 64
+  layers: 2
+  dropout: 0.2
+  latent: 16           # LSTM-AE 압축 벡터 크기 (W = 48 → 16). 다른 모델은 무시
+  revin: true          # 윈도우별 정규화 (Kim et al., ICLR 2022). test에서 값 수준이 학습 범위를 벗어나는 파일 대응
+
+train:
+  lr: 0.001              # Adam
+  weight_decay: 0.0
+  batch_size: 64
+  max_epochs: 100
+  patience: 10           # val 손실이 이 epoch 동안 나아지지 않으면 중단 (early stopping)
+  grad_clip: 1.0         # gradient norm 상한 (기울기 폭발 방지, 강의 슬라이드 58-59). 0이면 끔
+  restore_best: true     # 끝나면 val 손실이 가장 낮았던 epoch의 가중치로 되돌림
+
+pretrain:                # UCR 사전학습 (src/pretrain.py). 모델 크기는 model과 같음
+  max_windows_per_file: 2000   # 파일마다 학습 구간에서 무작위로 뽑는 윈도우 수 (긴 파일 쏠림 방지)
+  val_frac: 0.1                # 각 파일 학습 구간의 마지막 10%를 val로 (early stopping)
+  train:                       # train 설정 중 덮어쓸 값
+    batch_size: 256
+    max_epochs: 30
+    patience: 3

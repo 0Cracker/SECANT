@@ -1,0 +1,1160 @@
+{
+  "canonical_sha256": {
+    "ctx_calres_mse_dropmed": "01beedda6f9983133f4e93dd673581fa3751277674d882f65b3004994fc84723",
+    "ctx_calres_mse_ens": "164b735463b219f780b640ec53374cb1da5b6cffd3be460eafb4dc737a051410",
+    "ctx_calres_mse_mh": "4c54adb51c051a7fc3b4c626339e273eee6245c225aca0d53f7b829b9f7468ac",
+    "ctx_ssl": "fbffae9a9f922425bed8159c9897bdbbcaa7281ca3eea344d94e2f2cc42e4154",
+    "ctx_ssl_headonly": "bf301391ac80396caf3d3c3cc612be1e3412300426cc556f5c652899e27f65f4",
+    "ctx_tf_mse": "44e14be0718b98dec6aa4240308a6e2a1e05e2af3e4562aca6a3efc36ca22677"
+  },
+  "dataset": "synth_dev2",
+  "models": {
+    "ctx_calres_mse_dropmed": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.018468923965829682,
+            "nyc_taxi": 0.009059010942811037,
+            "outbound-10": 0.019417475728155338,
+            "outbound-13": 0.09352869352869353,
+            "purchase-02": 0.0644287419754648,
+            "purchase-03": 0.024976258309591645
+          },
+          "sources": 6,
+          "value": 0.03831318407509101
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0016181229773462782,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.00040453074433656954
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.029946281102172807,
+            "nyc_taxi": 0.0034263338228095936,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.1598336304218657,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.04152663123781938
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 15,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 7,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 26,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "paired_training_effect": {
+        "ci95": [
+          -0.017840767403259187,
+          0.018227795561669202
+        ],
+        "value": 0.0005655510488427051
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.334000134802623,
+        "offpeak_peak": 0.6183703497304175,
+        "peak_missing": 0.5007273789223501
+      }
+    },
+    "ctx_calres_mse_dropmed_untrained": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.00975626414286771,
+            "nyc_taxi": 0.010721444560219123,
+            "outbound-10": 0.012944983818770225,
+            "outbound-13": 0.08962148962148962,
+            "purchase-02": 0.06255221969883724,
+            "purchase-03": 0.01932573599240266
+          },
+          "sources": 6,
+          "value": 0.03415368963909777
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.008090614886731391,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0020226537216828477
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.039997416504084594,
+            "nyc_taxi": 0.011228090335546349,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.1348781937017231,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.040342873770237035
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 20,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 27,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 22,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.3231786757180362,
+        "offpeak_peak": 0.5977108658729005,
+        "peak_missing": 0.5376445342539303
+      }
+    },
+    "ctx_calres_mse_ens": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.0046996916308893015,
+            "nyc_taxi": 0.0057671268680088116,
+            "outbound-10": 0.019417475728155338,
+            "outbound-13": 0.06727716727716727,
+            "purchase-02": 0.060675697422209664,
+            "purchase-03": 0.02535612535612536
+          },
+          "sources": 6,
+          "value": 0.030532214047092623
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0065533980582524265,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0016383495145631066
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.006397864310043266,
+            "nyc_taxi": 0.006678015107400397,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.09506833036244801,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.027349625309993308
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 4,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 17,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 16,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "paired_training_effect": {
+        "ci95": [
+          -0.010602395932478694,
+          0.06209802174958102
+        ],
+        "value": 0.023419398559249682
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.3607716956706798,
+        "offpeak_peak": 0.6499927047142685,
+        "peak_missing": 0.5111581224652123
+      }
+    },
+    "ctx_calres_mse_ens_untrained": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.006888640161301247,
+            "nyc_taxi": 0.010721444560219123,
+            "outbound-10": 0.009708737864077669,
+            "outbound-13": 0.08620268620268619,
+            "purchase-02": 0.060675697422209664,
+            "purchase-03": 0.019943019943019943
+          },
+          "sources": 6,
+          "value": 0.03235670435891897
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.008090614886731391,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0020226537216828477
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.02838133587525575,
+            "nyc_taxi": 0.011228090335546349,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.1200237670825906,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.03593112256224348
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 14,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 27,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 20,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.3238565405582569,
+        "offpeak_peak": 0.6060483968238369,
+        "peak_missing": 0.534195232546597
+      }
+    },
+    "ctx_calres_mse_mh": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.008221847100623948,
+            "nyc_taxi": 0.015075894930451637,
+            "outbound-10": 0.019417475728155338,
+            "outbound-13": 0.07435897435897436,
+            "purchase-02": 0.05928017562658258,
+            "purchase-03": 0.01918328584995252
+          },
+          "sources": 6,
+          "value": 0.03258960893245673
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0026968716289104636,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0006742179072276159
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.008348106772619693,
+            "nyc_taxi": 0.01349292106502646,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.10011883541295306,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.029652234221777898
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 4,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 31,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 17,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "paired_training_effect": {
+        "ci95": [
+          -0.016814001260248956,
+          0.043330732879224065
+        ],
+        "value": 0.012198628614126905
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.3418287401138382,
+        "offpeak_peak": 0.6413176996520373,
+        "peak_missing": 0.500651474757998
+      }
+    },
+    "ctx_calres_mse_mh_untrained": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.009756264142867711,
+            "nyc_taxi": 0.010930091449973858,
+            "outbound-10": 0.009708737864077669,
+            "outbound-13": 0.07594627594627594,
+            "purchase-02": 0.05692265286895454,
+            "purchase-03": 0.018423551756885093
+          },
+          "sources": 6,
+          "value": 0.030281262338172465
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.008629989212513484,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.002157497303128371
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.0399974165040846,
+            "nyc_taxi": 0.011228090335546349,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.1051693404634581,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.03539139823052621
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 20,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 27,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 18,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.3226233067415648,
+        "offpeak_peak": 0.609642947810462,
+        "peak_missing": 0.5344646828768809
+      }
+    },
+    "ctx_ssl": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.03113532170685429,
+            "nyc_taxi": 0.023366287639844815,
+            "outbound-10": 0.019417475728155338,
+            "outbound-13": 0.06752136752136752,
+            "purchase-02": 0.058799175145582104,
+            "purchase-03": 0.01885090218423552
+          },
+          "sources": 6,
+          "value": 0.0365150883210066
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0032362459546925564,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0008090614886731391
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.04357644920757944,
+            "nyc_taxi": 0.032752630991674664,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.09506833036244801,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.03789182544029505
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 25,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 80,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 16,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "paired_training_effect": {
+        "ci95": [
+          -0.013821956865805174,
+          0.039272648197920534
+        ],
+        "value": 0.010832630391118703
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.34576409359386084,
+        "offpeak_peak": 0.6219763026299682,
+        "peak_missing": 0.5072477000092404
+      }
+    },
+    "ctx_ssl_headonly": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.01895781058504029,
+            "nyc_taxi": 0.008433124373863968,
+            "outbound-10": 0.019417475728155338,
+            "outbound-13": 0.07985347985347985,
+            "purchase-02": 0.0596473515662776,
+            "purchase-03": 0.023599240265906932
+          },
+          "sources": 6,
+          "value": 0.03498474706212066
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.008629989212513485,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0021574973031283713
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.04389790142923745,
+            "nyc_taxi": 0.007974869817432268,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.10011883541295306,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.03465752478994849
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 20,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 19,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 17,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "paired_training_effect": {
+        "ci95": [
+          -0.016638921385575434,
+          0.010982025181246302
+        ],
+        "value": -0.002653607436636951
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.32717418921108116,
+        "offpeak_peak": 0.6054952031979021,
+        "peak_missing": 0.51451310235476
+      }
+    },
+    "ctx_ssl_headonly_untrained": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.00975626414286771,
+            "nyc_taxi": 0.010938075755111187,
+            "outbound-10": 0.012944983818770225,
+            "outbound-13": 0.08962148962148962,
+            "purchase-02": 0.06255221969883724,
+            "purchase-03": 0.01932573599240266
+          },
+          "sources": 6,
+          "value": 0.03418979483824644
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.008090614886731391,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0020226537216828477
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.039997416504084594,
+            "nyc_taxi": 0.011228090335546349,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.1348781937017231,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.040342873770237035
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 20,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 27,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 22,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.32314219490224044,
+        "offpeak_peak": 0.6003129853539141,
+        "peak_missing": 0.5365150085361929
+      }
+    },
+    "ctx_ssl_untrained": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.00975626414286771,
+            "nyc_taxi": 0.010938075755111187,
+            "outbound-10": 0.012944983818770225,
+            "outbound-13": 0.08962148962148962,
+            "purchase-02": 0.06255221969883724,
+            "purchase-03": 0.01932573599240266
+          },
+          "sources": 6,
+          "value": 0.03418979483824644
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.008090614886731391,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0020226537216828477
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.039997416504084594,
+            "nyc_taxi": 0.011228090335546349,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.1348781937017231,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.040342873770237035
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 20,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 27,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 22,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.32314219490224044,
+        "offpeak_peak": 0.6003129853539141,
+        "peak_missing": 0.5365150085361929
+      }
+    },
+    "ctx_tf_mse": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.005086838359499445,
+            "nyc_taxi": 0.023991298084211594,
+            "outbound-10": 0.022653721682847894,
+            "outbound-13": 0.078998778998779,
+            "purchase-02": 0.0644287419754648,
+            "purchase-03": 0.029297245963912633
+          },
+          "sources": 6,
+          "value": 0.037409437510785896
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.006014023732470335,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0015035059331175837
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.008031851238147841,
+            "nyc_taxi": 0.036349100585479015,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.12507427213309566,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.03756812767279845
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 5,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 97,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 21,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "paired_training_effect": {
+        "ci95": [
+          -0.01882218936800367,
+          0.0459333891132494
+        ],
+        "value": 0.010462155323762934
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.35614365854122676,
+        "offpeak_peak": 0.6245070565204631,
+        "peak_missing": 0.5067804105392922
+      }
+    },
+    "ctx_tf_mse_untrained": {
+      "guards": {
+        "FPR": {
+          "by_source": {
+            "api-01": 0.013707253459710684,
+            "nyc_taxi": 0.009671109444821344,
+            "outbound-10": 0.019417475728155338,
+            "outbound-13": 0.05702075702075702,
+            "purchase-02": 0.057109659373413,
+            "purchase-03": 0.012108262108262107
+          },
+          "sources": 6,
+          "value": 0.028172419522519917
+        },
+        "FPR_echo_1d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.0,
+            "outbound-10": null,
+            "outbound-13": 0.0,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 5,
+          "value": 0.0
+        },
+        "FPR_echo_7d": {
+          "by_source": {
+            "api-01": 0.0,
+            "nyc_taxi": 0.007551240560949299,
+            "outbound-10": null,
+            "outbound-13": null,
+            "purchase-02": 0.0,
+            "purchase-03": 0.0
+          },
+          "sources": 4,
+          "value": 0.0018878101402373248
+        },
+        "FPR_normal_peak": {
+          "by_source": {
+            "api-01": 0.05408712023352427,
+            "nyc_taxi": 0.006400473639818448,
+            "outbound-10": 0.030303030303030304,
+            "outbound-13": 0.08021390374331551,
+            "purchase-02": 0.025650511777037855,
+            "purchase-03": 0.0
+          },
+          "sources": 6,
+          "value": 0.0327758399494544
+        }
+      },
+      "normal_peak_counts": {
+        "api-01": {
+          "alerts": 25,
+          "points": 510
+        },
+        "nyc_taxi": {
+          "alerts": 16,
+          "points": 2367
+        },
+        "outbound-10": {
+          "alerts": 3,
+          "points": 99
+        },
+        "outbound-13": {
+          "alerts": 14,
+          "points": 150
+        },
+        "purchase-02": {
+          "alerts": 12,
+          "points": 390
+        },
+        "purchase-03": {
+          "alerts": 0,
+          "points": 492
+        }
+      },
+      "subtype_events": {
+        "day_profile_swap": 62,
+        "offpeak_peak": 75,
+        "peak_missing": 44
+      },
+      "subtype_pr_auc": {
+        "day_profile_swap": 0.3267705938341351,
+        "offpeak_peak": 0.6036640535954754,
+        "peak_missing": 0.52870810828688
+      }
+    }
+  },
+  "paired_pr_auc_differences": {
+    "ctx_calres_mse_dropmed - ctx_calres_mse": {
+      "ci95": [
+        -0.0517989070257337,
+        0.0022364819007518744
+      ],
+      "value": -0.024632611105266933
+    },
+    "ctx_calres_mse_ens - ctx_calres_mse": {
+      "ci95": [
+        -0.0023990142330486686,
+        0.003104336761585169
+      ],
+      "value": 0.0005140606496568667
+    },
+    "ctx_calres_mse_mh - ctx_calres_mse": {
+      "ci95": [
+        -0.019690389390942586,
+        0.0025296876381140287
+      ],
+      "value": -0.008281891059945035
+    },
+    "ctx_ssl - ctx_calres_mse": {
+      "ci95": [
+        -0.03484015723543732,
+        -6.269059710462932e-05
+      ],
+      "value": -0.013566386029259747
+    },
+    "ctx_ssl - ctx_ssl_headonly": {
+      "ci95": [
+        -0.0006930768330642572,
+        0.03226251402711314
+      ],
+      "value": 0.013486237827755654
+    },
+    "ctx_tf_mse - ctx_transformer": {
+      "ci95": [
+        -0.005541548585843548,
+        0.02341218274452528
+      ],
+      "value": 0.007677911040206986
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

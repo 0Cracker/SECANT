@@ -1,0 +1,38 @@
+experiment: e2
+datasets:
+- synth_eval
+- synth_mixed
+- real_nab
+- real_microsoft
+models:
+- persistence
+- moving_average
+- segment_statistics
+- calendar_median
+- id: mlp_ae
+  horizons:
+  - 24h
+- id: lstm_ae
+  horizons:
+  - 12h
+  - 24h
+- id: lstm
+  horizons:
+  - 12h
+  - 24h
+horizons:
+- 2h
+seeds:
+- 0
+- 1
+- 2
+untrained: true
+evaluation:
+  aggregation:
+    horizon: 2h
+    min_steps: 4
+    sensitivity_horizons:
+    - 12h
+  plan_tables: true
+  workers: 6
+  normal_peak: true

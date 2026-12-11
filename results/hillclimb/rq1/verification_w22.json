@@ -1,0 +1,54 @@
+{
+  "checked_partitions": 48,
+  "dataset": "synth_dev2",
+  "existing_json": {
+    "ctx_calres_mse.json": {
+      "expected_sha256": "c6af45570c1ef7c2083c1d4239c0f3998b9d73a555604cb426b5751c9ffa36b7",
+      "match": true,
+      "measured_sha256": "c6af45570c1ef7c2083c1d4239c0f3998b9d73a555604cb426b5751c9ffa36b7"
+    },
+    "rq1__calendar_median.json": {
+      "expected_sha256": "a9adc710994afa53e9ff4ab8165eba091e0454f7d1420a4e1d93a585e843580a",
+      "match": true,
+      "measured_sha256": "a9adc710994afa53e9ff4ab8165eba091e0454f7d1420a4e1d93a585e843580a"
+    },
+    "rq1__lstm.json": {
+      "expected_sha256": "3e83e0bfb326c4431bbda44181b163560a11763ea6f43b7e0a1592ae2eb24911",
+      "match": true,
+      "measured_sha256": "3e83e0bfb326c4431bbda44181b163560a11763ea6f43b7e0a1592ae2eb24911"
+    },
+    "rq1__lstm_untrained.json": {
+      "expected_sha256": "81456eb7d146b27f56a799ae2645cda45f7c36e5fb99a7631d2e1e2e1259af1d",
+      "match": true,
+      "measured_sha256": "81456eb7d146b27f56a799ae2645cda45f7c36e5fb99a7631d2e1e2e1259af1d"
+    },
+    "rq1__moving_average.json": {
+      "expected_sha256": "2e912b4d7e8e7e0a8692e6ae3d45a33f0f7bbb7f787bb5e906278f4a36221ba4",
+      "match": true,
+      "measured_sha256": "2e912b4d7e8e7e0a8692e6ae3d45a33f0f7bbb7f787bb5e906278f4a36221ba4"
+    },
+    "rq1__persistence.json": {
+      "expected_sha256": "f4b4911b3ba2f0aae3dcd8ebd7c2428432c2bc73a7f7a486b972eb14b7341b17",
+      "match": true,
+      "measured_sha256": "f4b4911b3ba2f0aae3dcd8ebd7c2428432c2bc73a7f7a486b972eb14b7341b17"
+    },
+    "rq1__segment_statistics.json": {
+      "expected_sha256": "75b6b06604cb6360f45a3a97fcd4ba6fbc4bc3f8ae0075863fce2044c4747f41",
+      "match": true,
+      "measured_sha256": "75b6b06604cb6360f45a3a97fcd4ba6fbc4bc3f8ae0075863fce2044c4747f41"
+    }
+  },
+  "fresh_replay": {
+    "rq1__lstm.json": {
+      "expected_sha256": "3e83e0bfb326c4431bbda44181b163560a11763ea6f43b7e0a1592ae2eb24911",
+      "match": true,
+      "measured_sha256": "3e83e0bfb326c4431bbda44181b163560a11763ea6f43b7e0a1592ae2eb24911"
+    }
+  },
+  "reuse": "W20 raw scores checked against current partition and fit signatures",
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

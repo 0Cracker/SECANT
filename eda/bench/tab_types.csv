@@ -1,0 +1,7 @@
+series_type,series,events_in_series,series_with_clean_train
+contextual,67,541,27
+global,219,1407,91
+mix,113,1395,40
+seasonal,163,1217,54
+shapelet,1031,9296,481
+trend,42,133,40

@@ -1,0 +1,13 @@
+subset,split,test_status,Point,Collective,Contextual,판단불가,total
+legacy_files,legacy,full,3,6,0,1,10
+legacy_files,legacy,clipped,0,0,0,0,0
+legacy_files,legacy,outside,1,4,0,0,5
+legacy_files,proposed,full,4,10,0,1,15
+legacy_files,proposed,clipped,0,0,0,0,0
+legacy_files,proposed,outside,0,0,0,0,0
+primary_files,legacy,full,5,13,3,3,24
+primary_files,legacy,clipped,0,1,0,0,1
+primary_files,legacy,outside,3,14,0,7,24
+primary_files,proposed,full,8,28,3,10,49
+primary_files,proposed,clipped,0,0,0,0,0
+primary_files,proposed,outside,0,0,0,0,0

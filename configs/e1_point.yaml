@@ -1,0 +1,30 @@
+experiment: e1_point
+datasets:
+- synth_point
+models:
+- persistence
+- moving_average
+- segment_statistics
+- calendar_median
+- id: mlp
+  horizons: [24h]
+- id: rnn
+  horizons: [12h]
+- id: lstm
+  horizons: [24h]
+- id: lstm_ae
+  horizons: [12h]
+- id: context_lstm
+  horizons: [24h]
+horizons: [2h]
+seeds: [0, 1, 2]
+untrained: true
+evaluation:
+  aggregation:
+    horizon: 2h
+    min_steps: 4
+    sensitivity_horizons: [12h]
+  bootstrap_samples: 1000
+  bootstrap_seed: 0
+  workers: 6
+  normal_peak: true

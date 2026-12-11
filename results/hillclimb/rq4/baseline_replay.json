@@ -1,0 +1,32 @@
+{
+  "all_fields_exact": true,
+  "differences": {},
+  "failures": {},
+  "models": [
+    "calendar_median",
+    "context_lstm",
+    "context_lstm_calendar",
+    "context_lstm_calendar_untrained",
+    "context_lstm_untrained",
+    "lstm",
+    "lstm_ae",
+    "lstm_ae_untrained",
+    "lstm_untrained",
+    "moving_average",
+    "persistence",
+    "segment_statistics"
+  ],
+  "reports_compared": 48,
+  "rq": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "score_workspace": "results",
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "existing_outputs": {
+    "rq1__mlp": {
+      "byte_identical": true,
+      "reference": "results/hillclimb/baseline/rq1__mlp.json",
+      "reruns": [
+        "results/hillclimb/rq2/baseline/rq1__mlp.json",
+        "results/hillclimb/rq2/baseline/rq1__mlp_after.json"
+      ],
+      "sha256": "6373c3a60302921daffbc733d70cb381762a645fdb3b5171f62edffd29545593"
+    },
+    "rq2__segment_statistics": {
+      "byte_identical": true,
+      "reference": "results/hillclimb/baseline/rq2__segment_statistics.json",
+      "reruns": [
+        "results/hillclimb/rq2/baseline/rq2__segment_statistics.json"
+      ],
+      "sha256": "49d58c258cfeca37690bf1601a913d347b2aa2fed01c1107a17c6029789d6114"
+    }
+  },
+  "holdout_guard": {
+    "exit_code": 2,
+    "scores_generated": false
+  },
+  "pytest": {
+    "deselected": [
+      "test_v31_source_split_and_eval_lock",
+      "test_eval_is_refused_before_model_execution"
+    ],
+    "output": "results/hillclimb/rq2/pytest.txt",
+    "passed": 59
+  }
+}

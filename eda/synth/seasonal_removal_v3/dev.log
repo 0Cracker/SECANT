@@ -1,0 +1,2 @@
+PASS contract synth_dev: 123 series, 486 events; schema, bounds, labels, untouched train/val and clean values
+PASS seasonal development: locked 2h blends for nyc_taxi, purchase-03, outbound-13

@@ -1,0 +1,249 @@
+{
+  "C": 1.0,
+  "compositions": {
+    "learned": {
+      "members": [
+        "lstm",
+        "lstm_ae",
+        "context_lstm"
+      ],
+      "seeds": {
+        "0": {
+          "anomalies": 9314,
+          "coefficients": [
+            0.008111452753472808,
+            -0.0010792046160433123,
+            0.058082700516053964
+          ],
+          "intercept": -2.4773023487374917,
+          "points": 97978,
+          "sources": [
+            "api-01",
+            "aws_24ae8d",
+            "aws_77c1ca",
+            "aws_825cc2",
+            "aws_c6585a",
+            "nyc_taxi",
+            "outbound-10",
+            "outbound-13",
+            "outbound-22",
+            "purchase-02",
+            "purchase-03"
+          ]
+        },
+        "1": {
+          "anomalies": 9314,
+          "coefficients": [
+            -0.00808964726825841,
+            0.010793418119609596,
+            0.07801619993351407
+          ],
+          "intercept": -2.516772851266697,
+          "points": 97978,
+          "sources": [
+            "api-01",
+            "aws_24ae8d",
+            "aws_77c1ca",
+            "aws_825cc2",
+            "aws_c6585a",
+            "nyc_taxi",
+            "outbound-10",
+            "outbound-13",
+            "outbound-22",
+            "purchase-02",
+            "purchase-03"
+          ]
+        },
+        "2": {
+          "anomalies": 9314,
+          "coefficients": [
+            -0.019820160142943282,
+            0.09260927269773842,
+            0.042559489688739655
+          ],
+          "intercept": -2.5324762545299953,
+          "points": 97978,
+          "sources": [
+            "api-01",
+            "aws_24ae8d",
+            "aws_77c1ca",
+            "aws_825cc2",
+            "aws_c6585a",
+            "nyc_taxi",
+            "outbound-10",
+            "outbound-13",
+            "outbound-22",
+            "purchase-02",
+            "purchase-03"
+          ]
+        }
+      }
+    },
+    "mixed": {
+      "members": [
+        "lstm",
+        "context_lstm_calendar",
+        "segment_statistics",
+        "calendar_median"
+      ],
+      "seeds": {
+        "0": {
+          "anomalies": 9314,
+          "coefficients": [
+            0.017133087733184515,
+            -0.0005325603106630178,
+            0.007442753711066101,
+            0.2837418242456229
+          ],
+          "intercept": -2.8432582090306253,
+          "points": 97978,
+          "sources": [
+            "api-01",
+            "aws_24ae8d",
+            "aws_77c1ca",
+            "aws_825cc2",
+            "aws_c6585a",
+            "nyc_taxi",
+            "outbound-10",
+            "outbound-13",
+            "outbound-22",
+            "purchase-02",
+            "purchase-03"
+          ]
+        },
+        "1": {
+          "anomalies": 9314,
+          "coefficients": [
+            0.0019500564859668435,
+            -8.985121856484643e-05,
+            0.01616190635649141,
+            0.30308573935841804
+          ],
+          "intercept": -2.845560658231554,
+          "points": 97978,
+          "sources": [
+            "api-01",
+            "aws_24ae8d",
+            "aws_77c1ca",
+            "aws_825cc2",
+            "aws_c6585a",
+            "nyc_taxi",
+            "outbound-10",
+            "outbound-13",
+            "outbound-22",
+            "purchase-02",
+            "purchase-03"
+          ]
+        },
+        "2": {
+          "anomalies": 9314,
+          "coefficients": [
+            7.909987707194348e-05,
+            0.0005693138092214332,
+            0.017393068102154872,
+            0.30607295302252635
+          ],
+          "intercept": -2.8460736770010993,
+          "points": 97978,
+          "sources": [
+            "api-01",
+            "aws_24ae8d",
+            "aws_77c1ca",
+            "aws_825cc2",
+            "aws_c6585a",
+            "nyc_taxi",
+            "outbound-10",
+            "outbound-13",
+            "outbound-22",
+            "purchase-02",
+            "purchase-03"
+          ]
+        }
+      }
+    },
+    "no_training": {
+      "members": [
+        "moving_average",
+        "segment_statistics",
+        "calendar_median"
+      ],
+      "seeds": {
+        "0": {
+          "anomalies": 9314,
+          "coefficients": [
+            -7.679832454045215e-05,
+            0.028682237747246975,
+            0.3069015687747897
+          ],
+          "intercept": -2.8627852639797013,
+          "points": 97978,
+          "sources": [
+            "api-01",
+            "aws_24ae8d",
+            "aws_77c1ca",
+            "aws_825cc2",
+            "aws_c6585a",
+            "nyc_taxi",
+            "outbound-10",
+            "outbound-13",
+            "outbound-22",
+            "purchase-02",
+            "purchase-03"
+          ]
+        },
+        "1": {
+          "anomalies": 9314,
+          "coefficients": [
+            -7.679832454045215e-05,
+            0.028682237747246975,
+            0.3069015687747897
+          ],
+          "intercept": -2.8627852639797013,
+          "points": 97978,
+          "sources": [
+            "api-01",
+            "aws_24ae8d",
+            "aws_77c1ca",
+            "aws_825cc2",
+            "aws_c6585a",
+            "nyc_taxi",
+            "outbound-10",
+            "outbound-13",
+            "outbound-22",
+            "purchase-02",
+            "purchase-03"
+          ]
+        },
+        "2": {
+          "anomalies": 9314,
+          "coefficients": [
+            -7.679832454045215e-05,
+            0.028682237747246975,
+            0.3069015687747897
+          ],
+          "intercept": -2.8627852639797013,
+          "points": 97978,
+          "sources": [
+            "api-01",
+            "aws_24ae8d",
+            "aws_77c1ca",
+            "aws_825cc2",
+            "aws_c6585a",
+            "nyc_taxi",
+            "outbound-10",
+            "outbound-13",
+            "outbound-22",
+            "purchase-02",
+            "purchase-03"
+          ]
+        }
+      }
+    }
+  },
+  "dataset": "synth_dev2",
+  "feature": "negative_log_empirical_upper_tail",
+  "max_iter": 1000,
+  "method": "fuse_stack",
+  "solver": "lbfgs",
+  "tol": 1e-08
+}

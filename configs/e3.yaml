@@ -1,0 +1,39 @@
+experiment: e3
+datasets:
+- synth_eval
+- synth_mixed
+- real_nab
+- real_microsoft
+models:
+- persistence
+- moving_average
+- segment_statistics
+- calendar_median
+- id: lstm
+  horizons:
+  - 24h
+- id: context_lstm
+  horizons:
+  - 24h
+- id: context_lstm_calendar
+  horizons:
+  - 24h
+- id: context_lstm_lags
+  horizons:
+  - 24h
+horizons:
+- 2h
+seeds:
+- 0
+- 1
+- 2
+untrained: true
+evaluation:
+  aggregation:
+    horizon: 2h
+    min_steps: 4
+    sensitivity_horizons:
+    - 12h
+  plan_tables: true
+  workers: 6
+  normal_peak: true

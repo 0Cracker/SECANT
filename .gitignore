@@ -1,0 +1,15 @@
+# 환경, 캐시
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+
+# 원본/가공 데이터 (README의 다운로드 절차로 재생성)
+data/
+
+# 대용량 산출물 (점수, 곡선, 초기 E0~E4 원시 표)
+results/scores/
+results/curves/
+results/tables/

@@ -1,0 +1,11 @@
+{
+  "artifact_count": 241,
+  "changed_artifacts": [],
+  "changed_inputs": [],
+  "dataset": "synth_eval2",
+  "expected_prereg_sha256": "1d012460a55046e7ee20b2867ec4fb0cac6b5ec09b06020a6362ff9920a4833c",
+  "input_count": 14,
+  "lock_sha256": "49448f64a935bc3afa52c6ad1b44bd63b9576f44dae49954ff777fbe3ef05536",
+  "ok": true,
+  "prereg_sha256": "1d012460a55046e7ee20b2867ec4fb0cac6b5ec09b06020a6362ff9920a4833c"
+}

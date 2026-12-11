@@ -1,0 +1,94 @@
+{
+  "any_other_high_and_calendar_low_fraction": 0.05414268919002537,
+  "any_other_high_fraction": 0.06757007610915167,
+  "any_other_high_given_calendar_low": 0.05549917544082202,
+  "calendar_high_fraction": 0.02444155683435431,
+  "compositions": {
+    "learned": [
+      "lstm",
+      "lstm_ae",
+      "context_lstm"
+    ],
+    "mixed": [
+      "lstm",
+      "context_lstm_calendar",
+      "segment_statistics",
+      "calendar_median"
+    ],
+    "no_training": [
+      "moving_average",
+      "segment_statistics",
+      "calendar_median"
+    ]
+  },
+  "context_pr_auc": {
+    "calibrated": 0.49598763162924103,
+    "fuse_fisher": 0.49414301395211774,
+    "mean": 0.4894345925009096,
+    "raw": 0.4996742543785604
+  },
+  "dataset": "synth_dev2",
+  "normal_high_threshold_neg_log_p": 4.605170185988091,
+  "normal_points": 16161,
+  "other_normal_high_fractions": {
+    "calendar_median": 0.014108037868943754,
+    "lstm": 0.042138481529608314,
+    "segment_statistics": 0.014664934100612585
+  },
+  "precision_contributions": {
+    "calibration": {
+      "after": "calibrated",
+      "before": "raw",
+      "gains": 0.00251654315379559,
+      "losses": -0.00620316590311493,
+      "net": -0.003686622749319357
+    },
+    "fisher_after_calibration": {
+      "after": "fuse_fisher",
+      "before": "calibrated",
+      "gains": 0.044229580033670446,
+      "losses": -0.04607419771079369,
+      "net": -0.0018446176771232947
+    },
+    "fisher_total": {
+      "after": "fuse_fisher",
+      "before": "raw",
+      "gains": 0.0430456468544329,
+      "losses": -0.048576887280875496,
+      "net": -0.005531240426442652
+    },
+    "mean_total": {
+      "after": "mean",
+      "before": "raw",
+      "gains": 0.04174905955089114,
+      "losses": -0.05198872142854192,
+      "net": -0.010239661877650796
+    }
+  },
+  "rankings": {
+    "fuse_fisher": {
+      "anomaly_points": 6042,
+      "fraction_higher": 0.4867593512082092,
+      "fraction_losing_position_against_normals": 0.3836477987421384,
+      "fraction_lower": 0.4968553459119497,
+      "mean_drop_percentile_points": -2.216413246546249,
+      "median_drop_against_normals_pp": -0.19762845849802257,
+      "median_drop_percentile_points": 0.0
+    },
+    "mean": {
+      "anomaly_points": 6042,
+      "fraction_higher": 0.4899040052962595,
+      "fraction_losing_position_against_normals": 0.40152267461105595,
+      "fraction_lower": 0.49271764316451505,
+      "mean_drop_percentile_points": -1.8645851777157916,
+      "median_drop_against_normals_pp": -0.09881422924901129,
+      "median_drop_percentile_points": 0.0
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "w18_context_pr_auc_reproduced": true
+}

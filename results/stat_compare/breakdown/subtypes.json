@@ -1,0 +1,3632 @@
+[
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "rolling_z",
+    "pr_auc": 0.9570987654320988,
+    "pr_auc_ci95": [
+      0.8712962962962963,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 0.9444444444444444,
+    "event_recall_ci95": [
+      0.8703703703703703,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "stl_resid",
+    "pr_auc": 0.9297677836566725,
+    "pr_auc_ci95": [
+      0.859535567313345,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 0.9407407407407408,
+    "event_recall_ci95": [
+      0.8518518518518519,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "rolling_stats",
+    "pr_auc": 0.051590116416506106,
+    "pr_auc_ci95": [
+      0.028849394602134072,
+      0.07846586155498123
+    ],
+    "sources": 9,
+    "event_recall": 0.041666666666666664,
+    "event_recall_ci95": [
+      0.0,
+      0.125
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.9462742504409172,
+    "pr_auc_ci95": [
+      0.8660273368606701,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 0.9703703703703704,
+    "event_recall_ci95": [
+      0.925925925925926,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "lstm",
+    "pr_auc": 0.9254923574368019,
+    "pr_auc_ci95": [
+      0.8474434156378602,
+      0.980540858318636
+    ],
+    "sources": 9,
+    "event_recall": 0.980246913580247,
+    "event_recall_ci95": [
+      0.9506172839506173,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "lstm_ae",
+    "pr_auc": 0.9493995510662177,
+    "pr_auc_ci95": [
+      0.8691526374859708,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.8740201842053694,
+    "pr_auc_ci95": [
+      0.7430592298647853,
+      0.9879482657260437
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "moving_average",
+    "pr_auc": 0.894524896317011,
+    "pr_auc_ci95": [
+      0.8060813537650455,
+      0.9725387780943335
+    ],
+    "sources": 9,
+    "event_recall": 0.9222222222222223,
+    "event_recall_ci95": [
+      0.8444444444444444,
+      0.9814814814814815
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "segment_statistics",
+    "pr_auc": 0.4150365966224466,
+    "pr_auc_ci95": [
+      0.2539975007191076,
+      0.5838615977564603
+    ],
+    "sources": 9,
+    "event_recall": 0.5314814814814814,
+    "event_recall_ci95": [
+      0.2777777777777778,
+      0.7611574074074074
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "calendar_median",
+    "pr_auc": 0.513191450570194,
+    "pr_auc_ci95": [
+      0.3340748228992124,
+      0.7030681978922074
+    ],
+    "sources": 9,
+    "event_recall": 0.5527777777777778,
+    "event_recall_ci95": [
+      0.32962962962962966,
+      0.7796296296296297
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:1",
+    "kind": "Point",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.949538506760729,
+    "pr_auc_ci95": [
+      0.869291593180482,
+      0.9963492063492063
+    ],
+    "sources": 9,
+    "event_recall": 0.9962962962962963,
+    "event_recall_ci95": [
+      0.9888888888888889,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "rolling_z",
+    "pr_auc": 0.9953703703703705,
+    "pr_auc_ci95": [
+      0.9861111111111112,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 0.9814814814814815,
+    "event_recall_ci95": [
+      0.9444444444444444,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "stl_resid",
+    "pr_auc": 0.9835578002244669,
+    "pr_auc_ci95": [
+      0.955611672278339,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 0.9703703703703704,
+    "event_recall_ci95": [
+      0.925925925925926,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "rolling_stats",
+    "pr_auc": 0.08176342186066055,
+    "pr_auc_ci95": [
+      0.044357122201476334,
+      0.12869829322031337
+    ],
+    "sources": 9,
+    "event_recall": 0.041666666666666664,
+    "event_recall_ci95": [
+      0.0,
+      0.125
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.9953703703703705,
+    "pr_auc_ci95": [
+      0.9861111111111112,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "lstm",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "lstm_ae",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.9973544973544973,
+    "pr_auc_ci95": [
+      0.9920634920634919,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "moving_average",
+    "pr_auc": 0.9745370370370369,
+    "pr_auc_ci95": [
+      0.9458333333333333,
+      0.9950617283950618
+    ],
+    "sources": 9,
+    "event_recall": 0.9518518518518518,
+    "event_recall_ci95": [
+      0.8666666666666667,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "segment_statistics",
+    "pr_auc": 0.489313349758575,
+    "pr_auc_ci95": [
+      0.3154689962805334,
+      0.6570603521992411
+    ],
+    "sources": 9,
+    "event_recall": 0.7037037037037037,
+    "event_recall_ci95": [
+      0.4074074074074074,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "calendar_median",
+    "pr_auc": 0.5950906867914395,
+    "pr_auc_ci95": [
+      0.3953401623095597,
+      0.7940371592488505
+    ],
+    "sources": 9,
+    "event_recall": 0.6305555555555555,
+    "event_recall_ci95": [
+      0.4046064814814815,
+      0.8703935185185184
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:2",
+    "kind": "Point",
+    "model": "context_lstm_calendar",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "rolling_z",
+    "pr_auc": 0.9953703703703705,
+    "pr_auc_ci95": [
+      0.9861111111111112,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "stl_resid",
+    "pr_auc": 0.9938271604938271,
+    "pr_auc_ci95": [
+      0.9814814814814814,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "rolling_stats",
+    "pr_auc": 0.13462355098722625,
+    "pr_auc_ci95": [
+      0.068696309645447,
+      0.21326868604754615
+    ],
+    "sources": 9,
+    "event_recall": 0.14814814814814814,
+    "event_recall_ci95": [
+      0.037037037037037035,
+      0.2777777777777778
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "lstm",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "lstm_ae",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "moving_average",
+    "pr_auc": 0.9968253968253968,
+    "pr_auc_ci95": [
+      0.9904761904761905,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "segment_statistics",
+    "pr_auc": 0.5041885918361814,
+    "pr_auc_ci95": [
+      0.33375289051540963,
+      0.6677468801774357
+    ],
+    "sources": 9,
+    "event_recall": 0.8333333333333334,
+    "event_recall_ci95": [
+      0.6111111111111112,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "calendar_median",
+    "pr_auc": 0.6461380237150546,
+    "pr_auc_ci95": [
+      0.4375556364413157,
+      0.8407001062209396
+    ],
+    "sources": 9,
+    "event_recall": 0.7231481481481481,
+    "event_recall_ci95": [
+      0.47402777777777777,
+      0.9407407407407408
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:3",
+    "kind": "Point",
+    "model": "context_lstm_calendar",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "rolling_z",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "stl_resid",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "rolling_stats",
+    "pr_auc": 0.27419771780009555,
+    "pr_auc_ci95": [
+      0.16787616692921808,
+      0.3855526343738046
+    ],
+    "sources": 9,
+    "event_recall": 0.4583333333333333,
+    "event_recall_ci95": [
+      0.27314814814814814,
+      0.6296296296296297
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "lstm",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "lstm_ae",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "moving_average",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "segment_statistics",
+    "pr_auc": 0.5278180234096923,
+    "pr_auc_ci95": [
+      0.3787574093173192,
+      0.6679138775319331
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "calendar_median",
+    "pr_auc": 0.7432995662245621,
+    "pr_auc_ci95": [
+      0.527700755928491,
+      0.9375903880070546
+    ],
+    "sources": 9,
+    "event_recall": 0.7962962962962963,
+    "event_recall_ci95": [
+      0.5731481481481482,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "global_spike:5",
+    "kind": "Point",
+    "model": "context_lstm_calendar",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 9,
+    "event_recall": 1.0,
+    "event_recall_ci95": [
+      1.0,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 15,
+    "recall_series": 15,
+    "events": 54,
+    "recall_events": 54,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "rolling_z",
+    "pr_auc": 0.08103640837400061,
+    "pr_auc_ci95": [
+      0.05350753997185047,
+      0.11944981832412678
+    ],
+    "sources": 9,
+    "event_recall": 0.019135802469135803,
+    "event_recall_ci95": [
+      0.0,
+      0.04521604938271591
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "stl_resid",
+    "pr_auc": 0.26667475467868934,
+    "pr_auc_ci95": [
+      0.13347978486397039,
+      0.40494532939721845
+    ],
+    "sources": 9,
+    "event_recall": 0.09753086419753086,
+    "event_recall_ci95": [
+      0.02962962962962963,
+      0.1790123456790123
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "rolling_stats",
+    "pr_auc": 0.021457297284678302,
+    "pr_auc_ci95": [
+      0.016895104719836795,
+      0.02526593870704238
+    ],
+    "sources": 9,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.10149059151807066,
+    "pr_auc_ci95": [
+      0.06344074902897703,
+      0.14543774365107545
+    ],
+    "sources": 9,
+    "event_recall": 0.0851851851851852,
+    "event_recall_ci95": [
+      0.022222222222222227,
+      0.16604938271604938
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "lstm",
+    "pr_auc": 0.1876468148012337,
+    "pr_auc_ci95": [
+      0.11644494166736354,
+      0.26883262260584
+    ],
+    "sources": 9,
+    "event_recall": 0.11606995884773662,
+    "event_recall_ci95": [
+      0.053004115226337446,
+      0.1853389917695473
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "lstm_ae",
+    "pr_auc": 0.14765155247560946,
+    "pr_auc_ci95": [
+      0.08424835426490655,
+      0.21808470951993106
+    ],
+    "sources": 9,
+    "event_recall": 0.06617283950617284,
+    "event_recall_ci95": [
+      0.021226337448559673,
+      0.11660082304526746
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.19260519360523162,
+    "pr_auc_ci95": [
+      0.11177145712043171,
+      0.2802403351446111
+    ],
+    "sources": 9,
+    "event_recall": 0.1887037037037037,
+    "event_recall_ci95": [
+      0.08797427983539095,
+      0.3089819958847736
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "moving_average",
+    "pr_auc": 0.20324899323651785,
+    "pr_auc_ci95": [
+      0.10335036029607873,
+      0.32602282414760636
+    ],
+    "sources": 9,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "segment_statistics",
+    "pr_auc": 0.04271080626490667,
+    "pr_auc_ci95": [
+      0.031007087981852918,
+      0.053956250018331965
+    ],
+    "sources": 9,
+    "event_recall": 0.006172839506172839,
+    "event_recall_ci95": [
+      0.0,
+      0.018518518518518517
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "calendar_median",
+    "pr_auc": 0.15995742568279012,
+    "pr_auc_ci95": [
+      0.08933105383993292,
+      0.2404030313036889
+    ],
+    "sources": 9,
+    "event_recall": 0.11895061728395061,
+    "event_recall_ci95": [
+      0.03592283950617284,
+      0.21698302469135805
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:2",
+    "kind": "Point",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.19201209291262467,
+    "pr_auc_ci95": [
+      0.11861982960021371,
+      0.2671995544542216
+    ],
+    "sources": 9,
+    "event_recall": 0.1159670781893004,
+    "event_recall_ci95": [
+      0.05965637860082304,
+      0.17596090534979422
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "rolling_z",
+    "pr_auc": 0.18310985873778643,
+    "pr_auc_ci95": [
+      0.10577072291705522,
+      0.28063454443529995
+    ],
+    "sources": 9,
+    "event_recall": 0.16771604938271603,
+    "event_recall_ci95": [
+      0.04102932098765432,
+      0.36124999999999996
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "stl_resid",
+    "pr_auc": 0.4588966157661928,
+    "pr_auc_ci95": [
+      0.26200039094545075,
+      0.6712384406826233
+    ],
+    "sources": 9,
+    "event_recall": 0.2924074074074074,
+    "event_recall_ci95": [
+      0.12033487654320987,
+      0.48676697530864194
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "rolling_stats",
+    "pr_auc": 0.020189060921632956,
+    "pr_auc_ci95": [
+      0.014786022558202404,
+      0.025263051278852713
+    ],
+    "sources": 9,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.2715180734908738,
+    "pr_auc_ci95": [
+      0.16690929407638325,
+      0.38617614753715457
+    ],
+    "sources": 9,
+    "event_recall": 0.23407407407407405,
+    "event_recall_ci95": [
+      0.0866604938271605,
+      0.4087654320987654
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "lstm",
+    "pr_auc": 0.39339995084969215,
+    "pr_auc_ci95": [
+      0.26983155467635517,
+      0.5186336945674513
+    ],
+    "sources": 9,
+    "event_recall": 0.3683539094650205,
+    "event_recall_ci95": [
+      0.18823765432098763,
+      0.5679218106995885
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "lstm_ae",
+    "pr_auc": 0.33361686895694953,
+    "pr_auc_ci95": [
+      0.19587272729712854,
+      0.47767923435596255
+    ],
+    "sources": 9,
+    "event_recall": 0.3379423868312757,
+    "event_recall_ci95": [
+      0.15686008230452672,
+      0.5379609053497942
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.3472104632822974,
+    "pr_auc_ci95": [
+      0.21020844771105204,
+      0.48871620047079617
+    ],
+    "sources": 9,
+    "event_recall": 0.42689300411522635,
+    "event_recall_ci95": [
+      0.24594032921810702,
+      0.6150241769547325
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "moving_average",
+    "pr_auc": 0.4337480609100101,
+    "pr_auc_ci95": [
+      0.24043078258412867,
+      0.6374177517479808
+    ],
+    "sources": 9,
+    "event_recall": 0.3333333333333333,
+    "event_recall_ci95": [
+      0.0,
+      0.6666666666666666
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "segment_statistics",
+    "pr_auc": 0.04218195680559975,
+    "pr_auc_ci95": [
+      0.027587994432202285,
+      0.059397063844209036
+    ],
+    "sources": 9,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "calendar_median",
+    "pr_auc": 0.23320587794164854,
+    "pr_auc_ci95": [
+      0.12534026640963766,
+      0.3564812430227104
+    ],
+    "sources": 9,
+    "event_recall": 0.19703703703703704,
+    "event_recall_ci95": [
+      0.07898456790123456,
+      0.3409537037037036
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:3",
+    "kind": "Point",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.3595306457385432,
+    "pr_auc_ci95": [
+      0.22917392662719166,
+      0.5043772420528433
+    ],
+    "sources": 9,
+    "event_recall": 0.333477366255144,
+    "event_recall_ci95": [
+      0.15033281893004113,
+      0.5389634773662552
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 43,
+    "recall_series": 43,
+    "events": 162,
+    "recall_events": 162,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "rolling_z",
+    "pr_auc": 0.33119282105629855,
+    "pr_auc_ci95": [
+      0.20344397998805838,
+      0.46380612256242526
+    ],
+    "sources": 8,
+    "event_recall": 0.24465277777777777,
+    "event_recall_ci95": [
+      0.14933506944444444,
+      0.3332708333333333
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "stl_resid",
+    "pr_auc": 0.6612005150754325,
+    "pr_auc_ci95": [
+      0.4525305543480436,
+      0.8602928956631968
+    ],
+    "sources": 8,
+    "event_recall": 0.5207638888888888,
+    "event_recall_ci95": [
+      0.29753125,
+      0.7434548611111111
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "rolling_stats",
+    "pr_auc": 0.023390749163137894,
+    "pr_auc_ci95": [
+      0.01690733496870102,
+      0.029094686011515193
+    ],
+    "sources": 8,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.5460274001834757,
+    "pr_auc_ci95": [
+      0.3412651970036164,
+      0.7480235369676154
+    ],
+    "sources": 8,
+    "event_recall": 0.5036805555555556,
+    "event_recall_ci95": [
+      0.3061822916666667,
+      0.702092013888889
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "lstm",
+    "pr_auc": 0.6873888560148615,
+    "pr_auc_ci95": [
+      0.518870169087236,
+      0.8378753020772458
+    ],
+    "sources": 8,
+    "event_recall": 0.5654398148148149,
+    "event_recall_ci95": [
+      0.33702488425925925,
+      0.7609953703703705
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "lstm_ae",
+    "pr_auc": 0.5373466809110505,
+    "pr_auc_ci95": [
+      0.34067690873932555,
+      0.740863870838992
+    ],
+    "sources": 8,
+    "event_recall": 0.5419675925925926,
+    "event_recall_ci95": [
+      0.2893263888888889,
+      0.7664508101851851
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.5698652997680741,
+    "pr_auc_ci95": [
+      0.37126155571799807,
+      0.7520418751002638
+    ],
+    "sources": 8,
+    "event_recall": 0.5808333333333333,
+    "event_recall_ci95": [
+      0.35518750000000004,
+      0.7794386574074075
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "moving_average",
+    "pr_auc": 0.6332158547471047,
+    "pr_auc_ci95": [
+      0.4308412505896881,
+      0.8328840112433863
+    ],
+    "sources": 8,
+    "event_recall": 0.5,
+    "event_recall_ci95": [
+      0.125,
+      0.875
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "segment_statistics",
+    "pr_auc": 0.06573729658480595,
+    "pr_auc_ci95": [
+      0.037383976271813835,
+      0.09793145580976437
+    ],
+    "sources": 8,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "calendar_median",
+    "pr_auc": 0.3344564620865217,
+    "pr_auc_ci95": [
+      0.17913607560280428,
+      0.48966716135163546
+    ],
+    "sources": 8,
+    "event_recall": 0.29472222222222216,
+    "event_recall_ci95": [
+      0.12388888888888888,
+      0.4544548611111111
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:4",
+    "kind": "Point",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.615442241256015,
+    "pr_auc_ci95": [
+      0.4387186439976952,
+      0.7800783985581896
+    ],
+    "sources": 8,
+    "event_recall": 0.522824074074074,
+    "event_recall_ci95": [
+      0.28886805555555556,
+      0.7587384259259259
+    ],
+    "recall_sources": 8,
+    "pr_auc_series": 34,
+    "recall_series": 34,
+    "events": 144,
+    "recall_events": 144,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "rolling_z",
+    "pr_auc": 0.5356707553857094,
+    "pr_auc_ci95": [
+      0.30482235872117336,
+      0.7854784156721987
+    ],
+    "sources": 7,
+    "event_recall": 0.4928571428571428,
+    "event_recall_ci95": [
+      0.2619047619047619,
+      0.7310714285714285
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "stl_resid",
+    "pr_auc": 0.9392857142857143,
+    "pr_auc_ci95": [
+      0.8297619047619048,
+      1.0
+    ],
+    "sources": 7,
+    "event_recall": 0.9642857142857143,
+    "event_recall_ci95": [
+      0.8928571428571429,
+      1.0
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "rolling_stats",
+    "pr_auc": 0.027756045381255708,
+    "pr_auc_ci95": [
+      0.022869503267039865,
+      0.0341214393665772
+    ],
+    "sources": 7,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.8406755531755532,
+    "pr_auc_ci95": [
+      0.6866056401770688,
+      0.9678811928811929
+    ],
+    "sources": 7,
+    "event_recall": 0.8547619047619046,
+    "event_recall_ci95": [
+      0.7476190476190476,
+      0.9523809523809524
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "lstm",
+    "pr_auc": 0.9302248677248678,
+    "pr_auc_ci95": [
+      0.8529471371882087,
+      0.990400604686319
+    ],
+    "sources": 7,
+    "event_recall": 0.9285714285714286,
+    "event_recall_ci95": [
+      0.8412698412698413,
+      0.9920634920634921
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "lstm_ae",
+    "pr_auc": 0.7872896545074374,
+    "pr_auc_ci95": [
+      0.6212492683507964,
+      0.9353458049886622
+    ],
+    "sources": 7,
+    "event_recall": 0.8373015873015872,
+    "event_recall_ci95": [
+      0.6230158730158731,
+      0.9761904761904763
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.872222857843519,
+    "pr_auc_ci95": [
+      0.7742912350153397,
+      0.9598826160899142
+    ],
+    "sources": 7,
+    "event_recall": 0.9126984126984128,
+    "event_recall_ci95": [
+      0.7857142857142856,
+      1.0
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "moving_average",
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      1.0,
+      1.0
+    ],
+    "sources": 7,
+    "event_recall": 0.8571428571428571,
+    "event_recall_ci95": [
+      0.5714285714285714,
+      1.0
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "segment_statistics",
+    "pr_auc": 0.10215124480798261,
+    "pr_auc_ci95": [
+      0.07197765467938112,
+      0.13234018317961085
+    ],
+    "sources": 7,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "calendar_median",
+    "pr_auc": 0.5306508757072184,
+    "pr_auc_ci95": [
+      0.40235260194068967,
+      0.6990066802627553
+    ],
+    "sources": 7,
+    "event_recall": 0.5928571428571429,
+    "event_recall_ci95": [
+      0.4023809523809524,
+      0.7810714285714284
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "local_spike:6",
+    "kind": "Point",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.9220202742200672,
+    "pr_auc_ci95": [
+      0.8674429468574136,
+      0.9722537163013353
+    ],
+    "sources": 7,
+    "event_recall": 0.8928571428571429,
+    "event_recall_ci95": [
+      0.7936507936507936,
+      0.9761904761904763
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 10,
+    "recall_series": 10,
+    "events": 42,
+    "recall_events": 42,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "rolling_z",
+    "pr_auc": 0.5990358393689781,
+    "pr_auc_ci95": [
+      0.4584978193037131,
+      0.7223771340711197
+    ],
+    "sources": 9,
+    "event_recall": 0.17566137566137566,
+    "event_recall_ci95": [
+      0.04628968253968254,
+      0.3531878306878307
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "stl_resid",
+    "pr_auc": 0.6136505994154358,
+    "pr_auc_ci95": [
+      0.4591233814833169,
+      0.7461175251425803
+    ],
+    "sources": 9,
+    "event_recall": 0.7243589743589743,
+    "event_recall_ci95": [
+      0.44861111111111107,
+      0.9722222222222222
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "rolling_stats",
+    "pr_auc": 0.6700951012602906,
+    "pr_auc_ci95": [
+      0.6233301461023916,
+      0.717782533808985
+    ],
+    "sources": 9,
+    "event_recall": 0.39587912087912086,
+    "event_recall_ci95": [
+      0.19627442002442003,
+      0.6115476190476189
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.6987367868584988,
+    "pr_auc_ci95": [
+      0.6684372718176876,
+      0.7303281365959956
+    ],
+    "sources": 9,
+    "event_recall": 0.7828652828652829,
+    "event_recall_ci95": [
+      0.6134818884818884,
+      0.9444444444444444
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "lstm",
+    "pr_auc": 0.7509475265785505,
+    "pr_auc_ci95": [
+      0.5899302570338651,
+      0.9013098689766632
+    ],
+    "sources": 9,
+    "event_recall": 0.8739316239316239,
+    "event_recall_ci95": [
+      0.6517094017094016,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "lstm_ae",
+    "pr_auc": 0.7353135727243093,
+    "pr_auc_ci95": [
+      0.5534132970431878,
+      0.8923511312747368
+    ],
+    "sources": 9,
+    "event_recall": 0.9259259259259258,
+    "event_recall_ci95": [
+      0.7777777777777777,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.8843558627464421,
+    "pr_auc_ci95": [
+      0.7932109630923859,
+      0.9536994870836687
+    ],
+    "sources": 9,
+    "event_recall": 0.9783950617283951,
+    "event_recall_ci95": [
+      0.9351851851851851,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "moving_average",
+    "pr_auc": 0.6588318609428244,
+    "pr_auc_ci95": [
+      0.49154387803365246,
+      0.8018677973165778
+    ],
+    "sources": 9,
+    "event_recall": 0.6830484330484331,
+    "event_recall_ci95": [
+      0.37535612535612534,
+      0.9724537037037034
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "segment_statistics",
+    "pr_auc": 0.8803322386274189,
+    "pr_auc_ci95": [
+      0.8132624805963485,
+      0.9399257042210204
+    ],
+    "sources": 9,
+    "event_recall": 0.8634004884004884,
+    "event_recall_ci95": [
+      0.7627709096459097,
+      0.9544146825396826
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "calendar_median",
+    "pr_auc": 0.7515163282398541,
+    "pr_auc_ci95": [
+      0.5742134849973138,
+      0.909167573763218
+    ],
+    "sources": 9,
+    "event_recall": 0.61494708994709,
+    "event_recall_ci95": [
+      0.38599537037037035,
+      0.8399801587301586
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "level_shift",
+    "kind": "Collective",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.800825526310843,
+    "pr_auc_ci95": [
+      0.6361091815290508,
+      0.9351684663520502
+    ],
+    "sources": 9,
+    "event_recall": 0.9012345679012346,
+    "event_recall_ci95": [
+      0.7685185185185185,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 88,
+    "recall_events": 88,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "rolling_z",
+    "pr_auc": 0.5922987003160656,
+    "pr_auc_ci95": [
+      0.5166040981294229,
+      0.6759156965394653
+    ],
+    "sources": 9,
+    "event_recall": 0.20158730158730157,
+    "event_recall_ci95": [
+      0.06349206349206349,
+      0.3428571428571428
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "stl_resid",
+    "pr_auc": 0.6355289400915916,
+    "pr_auc_ci95": [
+      0.5695628712979833,
+      0.6994861797994137
+    ],
+    "sources": 9,
+    "event_recall": 0.07936507936507936,
+    "event_recall_ci95": [
+      0.0,
+      0.16666666666666666
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "rolling_stats",
+    "pr_auc": 0.8308989200743616,
+    "pr_auc_ci95": [
+      0.7698175144139795,
+      0.8890952633162318
+    ],
+    "sources": 9,
+    "event_recall": 0.8968253968253967,
+    "event_recall_ci95": [
+      0.7775793650793651,
+      1.0
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.8072849768871334,
+    "pr_auc_ci95": [
+      0.7391016185525742,
+      0.8629259080131556
+    ],
+    "sources": 9,
+    "event_recall": 0.5721500721500721,
+    "event_recall_ci95": [
+      0.31960678210678206,
+      0.7936868686868687
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "lstm",
+    "pr_auc": 0.5867054738795622,
+    "pr_auc_ci95": [
+      0.5353684390206241,
+      0.6431320018508275
+    ],
+    "sources": 9,
+    "event_recall": 0.1075998075998076,
+    "event_recall_ci95": [
+      0.025589225589225592,
+      0.20106301106301105
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "lstm_ae",
+    "pr_auc": 0.6167149579665323,
+    "pr_auc_ci95": [
+      0.5504630535824853,
+      0.6898186443033545
+    ],
+    "sources": 9,
+    "event_recall": 0.13020683020683022,
+    "event_recall_ci95": [
+      0.040885040885040885,
+      0.244580327080327
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.6526411928943953,
+    "pr_auc_ci95": [
+      0.5496154152810966,
+      0.7446786128833824
+    ],
+    "sources": 9,
+    "event_recall": 0.2343915343915344,
+    "event_recall_ci95": [
+      0.08458994708994709,
+      0.41223544973544973
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "moving_average",
+    "pr_auc": 0.542631173415161,
+    "pr_auc_ci95": [
+      0.48829047828159167,
+      0.5987071350416783
+    ],
+    "sources": 9,
+    "event_recall": 0.072005772005772,
+    "event_recall_ci95": [
+      0.025974025974025972,
+      0.11962481962481962
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "segment_statistics",
+    "pr_auc": 0.6724692064440582,
+    "pr_auc_ci95": [
+      0.5310425364026178,
+      0.8108959817144905
+    ],
+    "sources": 9,
+    "event_recall": 0.24603174603174605,
+    "event_recall_ci95": [
+      0.015873015873015872,
+      0.49365079365079223
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "calendar_median",
+    "pr_auc": 0.611078644940125,
+    "pr_auc_ci95": [
+      0.539029219627388,
+      0.6808057205363023
+    ],
+    "sources": 9,
+    "event_recall": 0.16984126984126982,
+    "event_recall_ci95": [
+      0.07936507936507936,
+      0.28742063492063485
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "amplitude_reduction",
+    "kind": "Collective",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.6182046416239703,
+    "pr_auc_ci95": [
+      0.5659824798209289,
+      0.6697701470223429
+    ],
+    "sources": 9,
+    "event_recall": 0.12275132275132276,
+    "event_recall_ci95": [
+      0.03703703703703704,
+      0.209021164021164
+    ],
+    "recall_sources": 9,
+    "pr_auc_series": 9,
+    "recall_series": 9,
+    "events": 107,
+    "recall_events": 107,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "rolling_z",
+    "pr_auc": 0.6400658111194314,
+    "pr_auc_ci95": [
+      0.579044745298296,
+      0.7064576186931381
+    ],
+    "sources": 7,
+    "event_recall": 0.23920068027210886,
+    "event_recall_ci95": [
+      0.11904761904761904,
+      0.37272959183673465
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "stl_resid",
+    "pr_auc": 0.8011716810278677,
+    "pr_auc_ci95": [
+      0.7704991542307522,
+      0.844125489346777
+    ],
+    "sources": 7,
+    "event_recall": 0.6401360544217687,
+    "event_recall_ci95": [
+      0.40203231292517005,
+      0.8668452380952381
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "rolling_stats",
+    "pr_auc": 0.35915303860232317,
+    "pr_auc_ci95": [
+      0.281269597508512,
+      0.43149135748284445
+    ],
+    "sources": 7,
+    "event_recall": 0.03265306122448979,
+    "event_recall_ci95": [
+      0.0,
+      0.0707482993197279
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.7017424348861157,
+    "pr_auc_ci95": [
+      0.6437978774817983,
+      0.7714314853242333
+    ],
+    "sources": 7,
+    "event_recall": 0.5785714285714285,
+    "event_recall_ci95": [
+      0.34761904761904766,
+      0.8119047619047618
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "lstm",
+    "pr_auc": 0.7711372190060081,
+    "pr_auc_ci95": [
+      0.7198290056162037,
+      0.826935417401694
+    ],
+    "sources": 7,
+    "event_recall": 0.822108843537415,
+    "event_recall_ci95": [
+      0.5982993197278912,
+      0.9705442176870748
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "lstm_ae",
+    "pr_auc": 0.7587564894435667,
+    "pr_auc_ci95": [
+      0.7172146787490208,
+      0.8089104627655194
+    ],
+    "sources": 7,
+    "event_recall": 0.7605442176870749,
+    "event_recall_ci95": [
+      0.5845351473922902,
+      0.934920634920635
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.7831023087602079,
+    "pr_auc_ci95": [
+      0.7346951059835358,
+      0.8320943721404943
+    ],
+    "sources": 7,
+    "event_recall": 0.8977324263038549,
+    "event_recall_ci95": [
+      0.8058758503401362,
+      0.9746031746031747
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "moving_average",
+    "pr_auc": 0.7406182043998008,
+    "pr_auc_ci95": [
+      0.7109161220361413,
+      0.7748054538737594
+    ],
+    "sources": 7,
+    "event_recall": 0.6580782312925171,
+    "event_recall_ci95": [
+      0.3911288265306122,
+      0.889030612244898
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "segment_statistics",
+    "pr_auc": 0.5912174088276341,
+    "pr_auc_ci95": [
+      0.4779104226359552,
+      0.6888425252793169
+    ],
+    "sources": 7,
+    "event_recall": 0.14464285714285713,
+    "event_recall_ci95": [
+      0.04974489795918367,
+      0.25517857142857137
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "calendar_median",
+    "pr_auc": 0.6684924468047032,
+    "pr_auc_ci95": [
+      0.5821079220409844,
+      0.7515839386735818
+    ],
+    "sources": 7,
+    "event_recall": 0.3270408163265306,
+    "event_recall_ci95": [
+      0.1464285714285714,
+      0.5038095238095237
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "variance_increase",
+    "kind": "Collective",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.7837988366258858,
+    "pr_auc_ci95": [
+      0.7489117365731076,
+      0.8233763582605962
+    ],
+    "sources": 7,
+    "event_recall": 0.7625850340136054,
+    "event_recall_ci95": [
+      0.5555555555555556,
+      0.9356802721088434
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 118,
+    "recall_events": 118,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "rolling_z",
+    "pr_auc": 0.4848383593273958,
+    "pr_auc_ci95": [
+      0.39688681625219946,
+      0.6324298814196221
+    ],
+    "sources": 6,
+    "event_recall": 0.2563492063492063,
+    "event_recall_ci95": [
+      0.027777777777777776,
+      0.5333333333333333
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "stl_resid",
+    "pr_auc": 0.700517559554842,
+    "pr_auc_ci95": [
+      0.5740271124013396,
+      0.8152024970190382
+    ],
+    "sources": 6,
+    "event_recall": 0.5888888888888889,
+    "event_recall_ci95": [
+      0.25555555555555554,
+      0.8888888888888888
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "rolling_stats",
+    "pr_auc": 0.4605690067876893,
+    "pr_auc_ci95": [
+      0.3904531292370621,
+      0.5346914361506355
+    ],
+    "sources": 6,
+    "event_recall": 0.15,
+    "event_recall_ci95": [
+      0.03333333333333333,
+      0.31666666666666665
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.5843086939458922,
+    "pr_auc_ci95": [
+      0.46178874955814714,
+      0.7139866040003546
+    ],
+    "sources": 6,
+    "event_recall": 0.5333333333333333,
+    "event_recall_ci95": [
+      0.19999999999999998,
+      0.8666666666666667
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "lstm",
+    "pr_auc": 0.5270064132872597,
+    "pr_auc_ci95": [
+      0.4453039300883174,
+      0.610379877757983
+    ],
+    "sources": 6,
+    "event_recall": 0.506084656084656,
+    "event_recall_ci95": [
+      0.18386243386243387,
+      0.817361111111111
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "lstm_ae",
+    "pr_auc": 0.5773516975778361,
+    "pr_auc_ci95": [
+      0.4777651504961972,
+      0.7013918161357073
+    ],
+    "sources": 6,
+    "event_recall": 0.42698412698412697,
+    "event_recall_ci95": [
+      0.16666666666666666,
+      0.7047619047619048
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.6506635294892151,
+    "pr_auc_ci95": [
+      0.516680769927595,
+      0.7671133873624524
+    ],
+    "sources": 6,
+    "event_recall": 0.6814814814814815,
+    "event_recall_ci95": [
+      0.4148148148148148,
+      0.9259259259259259
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "moving_average",
+    "pr_auc": 0.5282877573442718,
+    "pr_auc_ci95": [
+      0.43389469019701377,
+      0.6267970849232182
+    ],
+    "sources": 6,
+    "event_recall": 0.03333333333333333,
+    "event_recall_ci95": [
+      0.0,
+      0.10000000000000002
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "segment_statistics",
+    "pr_auc": 0.47828984558273097,
+    "pr_auc_ci95": [
+      0.3310329078300252,
+      0.6626294781712049
+    ],
+    "sources": 6,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "calendar_median",
+    "pr_auc": 0.6837164123272248,
+    "pr_auc_ci95": [
+      0.5613079231157322,
+      0.7822407950399638
+    ],
+    "sources": 6,
+    "event_recall": 0.5873015873015873,
+    "event_recall_ci95": [
+      0.25396825396825395,
+      0.9206349206349206
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "seasonal_removal",
+    "kind": "Collective",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.7284092673164432,
+    "pr_auc_ci95": [
+      0.5961982086042396,
+      0.8389106398951273
+    ],
+    "sources": 6,
+    "event_recall": 0.6947089947089947,
+    "event_recall_ci95": [
+      0.4411640211640212,
+      0.9391534391534391
+    ],
+    "recall_sources": 6,
+    "pr_auc_series": 6,
+    "recall_series": 6,
+    "events": 32,
+    "recall_events": 32,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "rolling_z",
+    "pr_auc": 0.270513600172688,
+    "pr_auc_ci95": [
+      0.21343939701629605,
+      0.31627327919246495
+    ],
+    "sources": 4,
+    "event_recall": 0.15476190476190477,
+    "event_recall_ci95": [
+      0.0,
+      0.30952380952380953
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "stl_resid",
+    "pr_auc": 0.2219577736458019,
+    "pr_auc_ci95": [
+      0.148772772613748,
+      0.2951427746778558
+    ],
+    "sources": 4,
+    "event_recall": 0.11904761904761904,
+    "event_recall_ci95": [
+      0.0,
+      0.25
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "rolling_stats",
+    "pr_auc": 0.12417288851913877,
+    "pr_auc_ci95": [
+      0.10136670726490685,
+      0.1590111979770536
+    ],
+    "sources": 4,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.2528516971108076,
+    "pr_auc_ci95": [
+      0.20197497269997783,
+      0.3037284215216374
+    ],
+    "sources": 4,
+    "event_recall": 0.22619047619047616,
+    "event_recall_ci95": [
+      0.0,
+      0.45238095238095233
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "lstm",
+    "pr_auc": 0.288893787563842,
+    "pr_auc_ci95": [
+      0.20639895623325674,
+      0.3713886188944272
+    ],
+    "sources": 4,
+    "event_recall": 0.10714285714285714,
+    "event_recall_ci95": [
+      0.0,
+      0.3214285714285714
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "lstm_ae",
+    "pr_auc": 0.32689958171533845,
+    "pr_auc_ci95": [
+      0.22088257267194025,
+      0.43015738162392353
+    ],
+    "sources": 4,
+    "event_recall": 0.251984126984127,
+    "event_recall_ci95": [
+      0.05555555555555555,
+      0.5059523809523809
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.2633716927832601,
+    "pr_auc_ci95": [
+      0.16536236956449663,
+      0.346813506558034
+    ],
+    "sources": 4,
+    "event_recall": 0.21428571428571425,
+    "event_recall_ci95": [
+      0.0,
+      0.4285714285714285
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "moving_average",
+    "pr_auc": 0.243351936782072,
+    "pr_auc_ci95": [
+      0.1583425820476153,
+      0.3311419997248612
+    ],
+    "sources": 4,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "segment_statistics",
+    "pr_auc": 0.2672754047717335,
+    "pr_auc_ci95": [
+      0.21901833552507094,
+      0.3209209589455311
+    ],
+    "sources": 4,
+    "event_recall": 0.11904761904761904,
+    "event_recall_ci95": [
+      0.0,
+      0.25
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "calendar_median",
+    "pr_auc": 0.16876847842076814,
+    "pr_auc_ci95": [
+      0.09110332755519579,
+      0.2396919876273491
+    ],
+    "sources": 4,
+    "event_recall": 0.11904761904761904,
+    "event_recall_ci95": [
+      0.0,
+      0.25
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "day_profile_swap",
+    "kind": "Contextual",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.24600287971175006,
+    "pr_auc_ci95": [
+      0.17472841908247372,
+      0.3172773403410264
+    ],
+    "sources": 4,
+    "event_recall": 0.14285714285714285,
+    "event_recall_ci95": [
+      0.0,
+      0.2857142857142857
+    ],
+    "recall_sources": 4,
+    "pr_auc_series": 4,
+    "recall_series": 4,
+    "events": 15,
+    "recall_events": 15,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "rolling_z",
+    "pr_auc": 0.32787387834339576,
+    "pr_auc_ci95": [
+      0.23659126500387465,
+      0.4105677570205183
+    ],
+    "sources": 7,
+    "event_recall": 0.2704081632653061,
+    "event_recall_ci95": [
+      0.16318027210884353,
+      0.36904761904761907
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "stl_resid",
+    "pr_auc": 0.49648908239737555,
+    "pr_auc_ci95": [
+      0.3631965804051598,
+      0.6479439529763376
+    ],
+    "sources": 7,
+    "event_recall": 0.38945578231292516,
+    "event_recall_ci95": [
+      0.13945578231292516,
+      0.6395408163265306
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "rolling_stats",
+    "pr_auc": 0.3107924731878292,
+    "pr_auc_ci95": [
+      0.20275684806447772,
+      0.41195830931475813
+    ],
+    "sources": 7,
+    "event_recall": 0.23129251700680273,
+    "event_recall_ci95": [
+      0.09523809523809523,
+      0.38095238095238093
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.40199088133328315,
+    "pr_auc_ci95": [
+      0.2930556628141636,
+      0.5251839611442404
+    ],
+    "sources": 7,
+    "event_recall": 0.37755102040816324,
+    "event_recall_ci95": [
+      0.2074829931972789,
+      0.5481292517006798
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "lstm",
+    "pr_auc": 0.3628600663980522,
+    "pr_auc_ci95": [
+      0.2735358870051213,
+      0.45425057120546075
+    ],
+    "sources": 7,
+    "event_recall": 0.3758503401360544,
+    "event_recall_ci95": [
+      0.15756802721088436,
+      0.628784013605442
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "lstm_ae",
+    "pr_auc": 0.3508953757064823,
+    "pr_auc_ci95": [
+      0.23836610773522013,
+      0.4544183726656414
+    ],
+    "sources": 7,
+    "event_recall": 0.2704081632653061,
+    "event_recall_ci95": [
+      0.05612244897959184,
+      0.5396967120181406
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.4659262282446052,
+    "pr_auc_ci95": [
+      0.33969711054132384,
+      0.6134026782644778
+    ],
+    "sources": 7,
+    "event_recall": 0.5102040816326531,
+    "event_recall_ci95": [
+      0.30385487528344673,
+      0.7166099773242631
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "moving_average",
+    "pr_auc": 0.3663440724364056,
+    "pr_auc_ci95": [
+      0.25287013699372546,
+      0.4729455727258626
+    ],
+    "sources": 7,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "segment_statistics",
+    "pr_auc": 0.2957432248343546,
+    "pr_auc_ci95": [
+      0.20250197718610444,
+      0.38113576068671434
+    ],
+    "sources": 7,
+    "event_recall": 0.0,
+    "event_recall_ci95": [
+      0.0,
+      0.0
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "calendar_median",
+    "pr_auc": 0.47995503946498685,
+    "pr_auc_ci95": [
+      0.3017003848920196,
+      0.6668227957102562
+    ],
+    "sources": 7,
+    "event_recall": 0.29251700680272114,
+    "event_recall_ci95": [
+      0.07142857142857142,
+      0.56828231292517
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "peak_missing",
+    "kind": "Contextual",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.5514493968743005,
+    "pr_auc_ci95": [
+      0.42215795693191077,
+      0.6789968593440818
+    ],
+    "sources": 7,
+    "event_recall": 0.4801587301587302,
+    "event_recall_ci95": [
+      0.3174603174603174,
+      0.6785714285714285
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 30,
+    "recall_events": 30,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "rolling_z",
+    "pr_auc": 0.34961987105210607,
+    "pr_auc_ci95": [
+      0.23016779984163044,
+      0.46274632547303574
+    ],
+    "sources": 7,
+    "event_recall": 0.15476190476190474,
+    "event_recall_ci95": [
+      0.047619047619047616,
+      0.26785714285714285
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "stl_resid",
+    "pr_auc": 0.5275663771056559,
+    "pr_auc_ci95": [
+      0.369984736227638,
+      0.6563008122533098
+    ],
+    "sources": 7,
+    "event_recall": 0.30238095238095236,
+    "event_recall_ci95": [
+      0.09523809523809523,
+      0.5119047619047619
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "rolling_stats",
+    "pr_auc": 0.3214670105667469,
+    "pr_auc_ci95": [
+      0.21520217340492725,
+      0.4323481662706283
+    ],
+    "sources": 7,
+    "event_recall": 0.11190476190476191,
+    "event_recall_ci95": [
+      0.028571428571428574,
+      0.214345238095238
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "stat_hybrid_fisher",
+    "pr_auc": 0.4387719243076043,
+    "pr_auc_ci95": [
+      0.2833518313497408,
+      0.5696610395024847
+    ],
+    "sources": 7,
+    "event_recall": 0.3297619047619048,
+    "event_recall_ci95": [
+      0.10357142857142856,
+      0.5620535714285713
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "lstm",
+    "pr_auc": 0.46194923456326953,
+    "pr_auc_ci95": [
+      0.3317853148643763,
+      0.5698790489865198
+    ],
+    "sources": 7,
+    "event_recall": 0.40238095238095234,
+    "event_recall_ci95": [
+      0.19047619047619047,
+      0.6024404761904761
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "lstm_ae",
+    "pr_auc": 0.4052246379742053,
+    "pr_auc_ci95": [
+      0.29798128914600835,
+      0.49417592224144113
+    ],
+    "sources": 7,
+    "event_recall": 0.3055555555555555,
+    "event_recall_ci95": [
+      0.10312499999999998,
+      0.5060019841269842
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "mixed__fuse_fisher",
+    "pr_auc": 0.48855978230746994,
+    "pr_auc_ci95": [
+      0.34639134937594485,
+      0.6050011764399071
+    ],
+    "sources": 7,
+    "event_recall": 0.571031746031746,
+    "event_recall_ci95": [
+      0.2591369047619048,
+      0.8285714285714286
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "moving_average",
+    "pr_auc": 0.41585725172383103,
+    "pr_auc_ci95": [
+      0.3121906929092413,
+      0.5082391415487332
+    ],
+    "sources": 7,
+    "event_recall": 0.10714285714285714,
+    "event_recall_ci95": [
+      0.023809523809523808,
+      0.21428571428571427
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "segment_statistics",
+    "pr_auc": 0.3280047038294106,
+    "pr_auc_ci95": [
+      0.2225916892977143,
+      0.41488174228687835
+    ],
+    "sources": 7,
+    "event_recall": 0.03214285714285715,
+    "event_recall_ci95": [
+      0.0,
+      0.06785714285714285
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "calendar_median",
+    "pr_auc": 0.48434418358301956,
+    "pr_auc_ci95": [
+      0.3333342829610731,
+      0.624100484870065
+    ],
+    "sources": 7,
+    "event_recall": 0.5333333333333333,
+    "event_recall_ci95": [
+      0.2354166666666667,
+      0.7690476190476191
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  },
+  {
+    "key": "offpeak_peak",
+    "kind": "Contextual",
+    "model": "context_lstm_calendar",
+    "pr_auc": 0.4566636934794176,
+    "pr_auc_ci95": [
+      0.3074794614047896,
+      0.5847522038157421
+    ],
+    "sources": 7,
+    "event_recall": 0.434920634920635,
+    "event_recall_ci95": [
+      0.18253968253968253,
+      0.6158730158730158
+    ],
+    "recall_sources": 7,
+    "pr_auc_series": 7,
+    "recall_series": 7,
+    "events": 41,
+    "recall_events": 41,
+    "missing_thresholds": 0
+  }
+]

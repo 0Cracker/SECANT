@@ -1,0 +1,4 @@
+EVAL nyc_taxi/seasonal_removal: 14 events; gate PASS
+EVAL purchase-03/seasonal_removal: 10 events; gate PASS
+EVAL outbound-13/seasonal_removal: 5 events; gate FAIL
+PASS contract synth_eval: 31 series, 410 events; schema, bounds, labels, untouched train/val and clean values
